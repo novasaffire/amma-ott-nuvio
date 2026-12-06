@@ -1,22 +1,120 @@
 {
   "metas": [
     {
-      "id": "tt37333137",
+      "id": "tt33334267",
       "type": "movie",
-      "name": "Main Vaapas Aaunga",
-      "poster": "https://images.justwatch.com/poster/346670343/s718/main-vaapas-aaunga.jpg",
+      "name": "Bharat Bhhagya Viddhaata",
+      "poster": "https://images.justwatch.com/poster/346340474/s718/bharat-bhhagya-viddhaata.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "genres": [
+        "Hindi",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.1/10 | Mom Fit: 8.0/10\n🔊 Hindi Audio | 📺 ZEE5\n💬 r/bollywood praises this crisp, moving true-story thriller about Cama Hospital nurses saving 400 lives during 26/11—tense and emotional.\n\nInside Cama Hospital, one of the sites targeted during the 2008 Mumbai terror attacks, nurses, ward boys, cleaners, lift operators, security personnel, and administrative workers keep 400 people alive while armed assailants struck the city around them.",
+      "background": "https://live.metahub.space/background/medium/tt33334267/img",
+      "runtime": "127 min"
+    },
+    {
+      "id": "tt3562110",
+      "type": "movie",
+      "name": "Kesari Chapter 2: The Untold Story of Jallianwala Bagh",
+      "poster": "https://images.justwatch.com/poster/328196375/s718/kesari-chapter-2.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
       "imdbRating": "7.9",
+      "genres": [
+        "Hindi",
+        "Drama",
+        "History"
+      ],
+      "description": "★ Reddit: 8.0/10 | Mom Fit: 8.5/10\n🔊 Hindi Audio | 📺 JioHotstar\n💬 Akshay Kumar & R. Madhavan face off in a gripping, patriotic historical courtroom thriller on JioHotstar about C. Sankaran Nair's Jallianwala Bagh battle.\n\nA dramatization of the life story of C. Sankaran Nair, the lawyer who fought for the truth behind the Jallianwala Bagh massacre.",
+      "runtime": "120 min"
+    },
+    {
+      "id": "tt4430212",
+      "type": "movie",
+      "name": "Drishyam",
+      "poster": "https://images.justwatch.com/poster/14311452/s718/drishyam.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.2",
+      "genres": [
+        "Hindi",
+        "Crime",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.9/10 | Mom Fit: 9.4/10\n🔊 Hindi Audio | 📺 JioHotstar, Prime Video\n💬 Ajay Devgn & Tabu's iconic cat-and-mouse family suspense masterpiece—one of the smartest, most gripping clean thrillers ever made.\n\nWhen his family stares down the barrel of criminal charges, a commoner channels his street smarts and knowledge of action films to tie the long arm of the law into an investigative Gordian knot.",
+      "runtime": "163 min"
+    },
+    {
+      "id": "tt36642456",
+      "type": "movie",
+      "name": "Haq",
+      "poster": "https://images.justwatch.com/poster/337813962/s718/haq-2025.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.7",
+      "genres": [
+        "Hindi",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.1/10 | Mom Fit: 8.4/10\n🔊 Hindi Audio | 📺 Netflix\n💬 r/bollywood hails Yami Gautam's towering performance in this gripping, empowering 1980s women's rights courtroom drama on Netflix.\n\nIn 1980s India, Shazia Bano takes her husband to court after he abandons her and their children, sparking a national battle over faith, women’s rights, and justice.",
+      "runtime": "134 min"
+    },
+    {
+      "id": "tt1821480",
+      "type": "movie",
+      "name": "Kahaani",
+      "poster": "https://images.justwatch.com/poster/355716498/s718/kahaani.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "8.1",
       "genres": [
         "Hindi",
         "Comedy",
         "Drama",
-        "History",
         "Mystery & Thriller"
       ],
-      "description": "★ Reddit: 8.6/10 | Mom Fit: 7.8/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Reddit loved this Imtiaz Ali drama, especially Naseeruddin Shah's acting and strong word-of-mouth from parents; emotionally heavy Partition themes.\n\nHaunted by a childhood romance and recollections of love lost during the 1947 Partition of India, 95-year-old Ishar Singh Grewal shares his story with his grandson Nirvair, the past unfolding through memories of migration, longing, and a romance that endures across generations.",
-      "runtime": "167 min"
+      "description": "★ Reddit: 9.0/10 | Mom Fit: 9.2/10\n🔊 Hindi Audio | 📺 Prime Video\n💬 Vidya Balan searches Durga Puja Kolkata for her missing husband in one of Indian cinema's tightest, most unforgettable twist thrillers.\n\nPregnant and alone in the city of Kolkata, a woman begins a relentless search for her missing husband, only to find that nothing is what it seems.",
+      "runtime": "122 min"
+    },
+    {
+      "id": "tt47657999",
+      "type": "movie",
+      "name": "Reporting Live",
+      "poster": "https://images.justwatch.com/poster/355667414/s718/reporting-live.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "genres": [
+        "Hindi",
+        "Crime",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.6/10 | Mom Fit: 7.7/10\n🔊 Hindi Audio | 📺 Netflix\n💬 r/bollywood appreciates this grounded, no-nonsense Netflix investigative thriller about fearless journalists tackling a sand-mining syndicate.\n\nA young reporter and her reluctant cameraman chase a story, only to get entangled in an illegal sand-mining racket run by a ruthless syndicate.",
+      "runtime": "116 min"
+    },
+    {
+      "id": "tt15501640",
+      "type": "movie",
+      "name": "Drishyam 2",
+      "poster": "https://images.justwatch.com/poster/302274607/s718/drishyam-2-2022.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.2",
+      "genres": [
+        "Hindi",
+        "Crime",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.5/10 | Mom Fit: 9.2/10\n🔊 Hindi Audio | 📺 Amazon MX Player, Amazon Prime Video Free, MX Player\n💬 Ajay Devgn & Tabu return in this razor-sharp family suspense thriller whose genius climax twists keep everyone glued to the screen.\n\n7 years after the case related to Vijay Salgaonkar and his family was closed, a series of unexpected events bring truth to light that threatens to change everything for the Salgaonkars. Can Vijay save his family this time?",
+      "background": "https://images.metahub.space/background/medium/tt15501640/img",
+      "runtime": "140 min"
     },
     {
       "id": "tt8108198",
@@ -34,6 +132,264 @@
       ],
       "description": "★ Reddit: 9.0/10 | Mom Fit: 8.7/10\n🔊 Hindi Audio | 📺 JioHotstar, Prime Video\n💬 Widely celebrated on Reddit as a masterclass in suspense and dark comedy. Keeps you guessing until the final frame with sharp writing and brilliant performances.\n\nA series of mysterious events changes the life of a blind pianist who now must report a crime that was actually never witnessed by him.",
       "runtime": "139 min"
+    },
+    {
+      "id": "tt7098658",
+      "type": "movie",
+      "name": "Raazi",
+      "poster": "https://images.justwatch.com/poster/317365568/s718/raazi.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "7.7",
+      "genres": [
+        "Hindi",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 9.0/10\n🔊 Hindi Audio | 📺 Netflix, Prime Video\n💬 Alia Bhatt shines as a young Indian woman married into a Pakistani military family as an undercover spy in this tense, deeply moving thriller.\n\nAn Indian spy is married to a Pakistani military officer during the Indo-Pakistani War of 1971.",
+      "runtime": "138 min"
+    },
+    {
+      "id": "tt24485052",
+      "type": "movie",
+      "name": "Sirf Ek Bandaa Kaafi Hai",
+      "poster": "https://images.justwatch.com/poster/321205416/s718/sirf-ek-bandaa-kaafi-hai.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.0",
+      "genres": [
+        "Hindi",
+        "Crime",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 8.6/10\n🔊 Hindi Audio | 📺 ZEE5\n💬 Manoj Bajpayee gives an electrifying tour-de-force performance as an ordinary lawyer fighting a powerful godman in this riveting ZEE5 courtroom drama.\n\nAn ordinary lawyer is out to fight an extraordinary case! But can he win against a powerful godman accused of assaulting a minor and deliver justice to the victim?",
+      "background": "https://images.metahub.space/background/medium/tt24485052/img",
+      "runtime": "127 min"
+    },
+    {
+      "id": "tt30970235",
+      "type": "movie",
+      "name": "Article 370",
+      "poster": "https://images.justwatch.com/poster/311291976/s718/article-370.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.8",
+      "genres": [
+        "Hindi",
+        "Action & Adventure",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.1/10 | Mom Fit: 8.4/10\n🔊 Hindi Audio | 📺 Netflix, ZEE5\n💬 Yami Gautam & Priyamani lead a slick, razor-tight political intelligence thriller on Netflix that stays gripping from start to finish.\n\nAhead of a major constitutional decision, special agent Zooni Haksar is tasked with a secret mission to quell violence in a conflict-ridden region.",
+      "runtime": "158 min"
+    },
+    {
+      "id": "tt26229612",
+      "type": "movie",
+      "name": "The Diplomat",
+      "poster": "https://images.justwatch.com/poster/325948388/s718/the-diplomat.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.0",
+      "genres": [
+        "Hindi",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.5/10 | Mom Fit: 8.1/10\n🔊 Hindi Audio | 📺 Netflix\n💬 John Abraham delivers a poised, jingoism-free performance in this tense true-story Netflix rescue thriller about bringing an Indian woman home safely.\n\nFollows an Indian diplomat who tries to repatriate an Indian girl from Pakistan, where she was presumably forced and deceived into marrying against her will.",
+      "runtime": "130 min"
+    },
+    {
+      "id": "tt8291224",
+      "type": "movie",
+      "name": "Uri: The Surgical Strike",
+      "poster": "https://images.justwatch.com/poster/104017941/s718/uri-the-surgical-strike.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.2",
+      "genres": [
+        "Hindi",
+        "Action & Adventure",
+        "Drama",
+        "History",
+        "War & Military"
+      ],
+      "description": "★ Reddit: 8.5/10 | Mom Fit: 8.6/10\n🔊 Hindi Audio | 📺 ZEE5\n💬 Vicky Kaushal's razor-sharp, high-tension tactical action thriller—taut, rousing, and gripping without mindless bloat.\n\nFollowing the roguish terrorist attacks at Uri Army Base camp in Kashmir, India takes the fight to the enemy, in its most successful covert operation till date with one and only one objective of avenging their fallen heroes.",
+      "background": "https://images.metahub.space/background/medium/tt8291224/img",
+      "runtime": "138 min"
+    },
+    {
+      "id": "tt30176955",
+      "type": "movie",
+      "name": "Vadh 2",
+      "poster": "https://images.justwatch.com/poster/344369244/s718/vadh-2-2026.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "genres": [
+        "Hindi",
+        "Crime",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.2/10 | Mom Fit: 7.2/10\n🔊 Hindi Audio | 📺 Netflix\n💬 r/bollywood appreciates the strong performances and cathartic poetic-justice payoff in this engaging Netflix crime mystery.\n\nA police officer's pursuit of truth in a shocking prison crime intertwines with the lives of a widowed prison guard and a soon to be released inmate, unravelling a web of morality and redemption.",
+      "runtime": "131 min"
+    },
+    {
+      "id": "tt14295590",
+      "type": "movie",
+      "name": "Mrs. Chatterjee Vs Norway",
+      "poster": "https://images.justwatch.com/poster/303801251/s718/mrs-chatterjee-v-s-norway.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.3",
+      "genres": [
+        "Hindi",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.8/10 | Mom Fit: 8.8/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Rani Mukerji delivers a fierce, tear-jerking performance as an Indian mother battling a foreign foster-care system to reunite with her children.\n\nAn immigrant Indian mother fights the Norwegian foster care system and legal machinery to win back custody of her children.",
+      "runtime": "135 min"
+    },
+    {
+      "id": "tt29247040",
+      "type": "movie",
+      "name": "Baramulla",
+      "poster": "https://images.justwatch.com/poster/338523494/s718/baramulla.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.0",
+      "genres": [
+        "Hindi",
+        "Crime",
+        "Horror",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.6/10 | Mom Fit: 7.6/10\n🔊 Hindi Audio | 📺 Netflix\n💬 r/bollywood praises Manav Kaul's haunting Kashmir mystery on Netflix for weaving supernatural suspense into a deeply emotional climax.\n\nA police officer investigating missing children cases discovers disturbing truths while supernatural occurrences threaten his family and Baramulla's tranquility.",
+      "runtime": "120 min"
+    },
+    {
+      "id": "tt15128068",
+      "type": "movie",
+      "name": "Monica, O My Darling",
+      "poster": "https://images.justwatch.com/poster/322542494/s718/monica-o-my-darling.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.4",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Crime",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.4/10 | Mom Fit: 8.5/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Rajkummar Rao, Huma Qureshi & Radhika Apte sparkle in Vasan Bala's wickedly funny, stylish murder-mystery caper on Netflix.\n\nA slick robotics expert joins a murderous plot after a passionate affair takes a sudden turn, but nothing — not even death — is what it seems to be.",
+      "runtime": "129 min"
+    },
+    {
+      "id": "tt27930683",
+      "type": "movie",
+      "name": "Agni",
+      "poster": "https://images.justwatch.com/poster/322476076/s718/agni.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.1",
+      "genres": [
+        "Hindi",
+        "Action & Adventure",
+        "Drama"
+      ],
+      "description": "★ Reddit: 7.6/10 | Mom Fit: 8.2/10\n🔊 Hindi Audio | 📺 Prime Video\n💬 r/bollywood praises Pratik Gandhi & Divyenndu's gripping firefighter mystery-drama on Prime Video—fast-paced with the right dose of heart.\n\nIn a city plagued by a strange rise in fires, fireman Vithal and his policeman brother-in-law Samit reluctantly team up to solve the escalating crisis. Battling personal conflicts, they race against time to crack the case and save Mumbai.",
+      "background": "https://images.metahub.space/background/medium/tt27930683/img",
+      "runtime": "122 min"
+    },
+    {
+      "id": "tt27744786",
+      "type": "movie",
+      "name": "Shaitaan",
+      "poster": "https://images.justwatch.com/poster/323617432/s718/black-magic-2024.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "6.5",
+      "genres": [
+        "Hindi",
+        "Drama",
+        "Horror",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.6/10 | Mom Fit: 8.0/10\n🔊 Hindi Audio | 📺 Netflix\n💬 R. Madhavan is chillingly brilliant opposite Ajay Devgn & Jyotika in this nail-biting supernatural home-invasion family thriller on Netflix.\n\nKabir and his family's fun weekend retreat takes terrifying turn when an intruder takes over the control of the  body of his teenage daughter, putting her at the mercy of his increasingly sinister orders.",
+      "runtime": "132 min"
+    },
+    {
+      "id": "tt1787988",
+      "type": "movie",
+      "name": "Talaash",
+      "poster": "https://images.justwatch.com/poster/121235/s718/talaash.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "7.3",
+      "genres": [
+        "Hindi",
+        "Crime",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 8.4/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Aamir Khan, Rani Mukerji & Kareena Kapoor star in Reema Kagti's moody, haunting Mumbai mystery with an unforgettable twist.\n\nA cop, investigating the mysterious death of a filmstar, meets a sex-worker, while he faces some personal problems psychologically. The mystery connects these people in a way, that ultimately changes their lives.",
+      "runtime": "149 min"
+    },
+    {
+      "id": "tt22297828",
+      "type": "movie",
+      "name": "Chor Nikal Ke Bhaga",
+      "poster": "https://images.justwatch.com/poster/321198803/s718/chor-nikal-ke-bhaga.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.2",
+      "genres": [
+        "Hindi",
+        "Crime",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.8/10 | Mom Fit: 8.3/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Yami Gautam & Sunny Kaushal star in a slick, twist-filled mid-air diamond heist thriller on Netflix that stays zippy and fun from start to finish.\n\nA flight attendant and her boyfriend must steal a cache of diamonds to clear an old debt — but the plan spins into a mayhem when the plane gets hijacked.",
+      "runtime": "110 min"
+    },
+    {
+      "id": "tt15073166",
+      "type": "movie",
+      "name": "IB 71",
+      "poster": "https://images.justwatch.com/poster/305341661/s718/ib-71.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.1",
+      "genres": [
+        "Hindi",
+        "Action & Adventure",
+        "Mystery & Thriller",
+        "War & Military"
+      ],
+      "description": "★ Reddit: 7.7/10 | Mom Fit: 8.2/10\n🔊 Hindi Audio | 📺 JioHotstar\n💬 Vidyut Jammwal & Anupam Kher headline a crisp, family-safe 1971 intelligence spy thriller on JioHotstar without gratuitous violence.\n\nA two- front war between Indian intelligence agencies and the Pakistani establishment.",
+      "background": "https://images.metahub.space/background/medium/tt15073166/img",
+      "runtime": "117 min"
+    },
+    {
+      "id": "tt4501268",
+      "type": "movie",
+      "name": "Maharaj",
+      "poster": "https://images.justwatch.com/poster/357268981/s718/maharaj.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "6.6",
+      "genres": [
+        "Hindi",
+        "Crime",
+        "Drama",
+        "History",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.3/10 | Mom Fit: 7.9/10\n🔊 Hindi Audio | 📺 Netflix\n💬 r/bollywood calls this 19th-century Netflix courtroom drama an engaging one-sitting watch powered by Jaideep Ahlawat's commanding performance.\n\nBased on a real-life historic court case, a bold journalist questions a revered leader's immoral behavior.",
+      "runtime": "132 min"
     }
   ]
 }

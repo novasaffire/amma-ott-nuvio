@@ -1,6 +1,40 @@
 {
   "metas": [
     {
+      "id": "tt27540542",
+      "type": "movie",
+      "name": "Lucky Baskhar",
+      "poster": "https://images.justwatch.com/poster/316797635/s718/lucky-baskhar.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.0",
+      "genres": [
+        "Telugu",
+        "Crime",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.9/10 | Mom Fit: 9.4/10\n🔊 Telugu • Kannada Audio Available | 📺 Netflix\n💬 r/tollywood loves Dulquer Salmaan as a clever middle-class banker—edge-of-seat tension blended with warm family heart and a grinning climax.\n\nA cash-strapped cashier working at a bank embarks on a risky investment scheme and soon gets drawn into the murky world of money laundering.",
+      "runtime": "148 min"
+    },
+    {
+      "id": "tt33307144",
+      "type": "movie",
+      "name": "Court: State vs. A Nobody",
+      "poster": "https://images.justwatch.com/poster/324518009/s718/court-state-vs-a-nobody.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.9",
+      "genres": [
+        "Telugu",
+        "Crime",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.4/10 | Mom Fit: 8.5/10\n🔊 Telugu • Kannada Audio Available | 📺 Netflix\n💬 r/tollywood praises Priyadarshi & Sivaji in this riveting Telugu courtroom drama on Netflix that keeps you rooting fiercely for justice.\n\nA passionate defense attorney fights against prejudice and corruption in the justice system while representing a teenage client wrongly presumed guilty of a serious crime.",
+      "runtime": "155 min"
+    },
+    {
       "id": "tt10214826",
       "type": "movie",
       "name": "Agent Sai Srinivasa Athreya",
@@ -36,6 +70,177 @@
       "runtime": "158 min"
     },
     {
+      "id": "tt33291871",
+      "type": "movie",
+      "name": "Mathu Vadalara 2",
+      "poster": "https://images.justwatch.com/poster/320026808/s718/mathu-vadalara-2.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.0",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Comedy",
+        "Crime",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.5/10 | Mom Fit: 8.5/10\n🔊 Telugu • Kannada Audio Available | 📺 Netflix\n💬 r/tollywood raves over Satya's nonstop comic riot in this clever, wildly funny crime-comedy sequel streaming on Netflix.\n\nBabu and Yesu, former delivery agents, embark on a thrilling mission as special agents, facing extraordinary challenges with humor, surprises, and nonstop excitement.",
+      "runtime": "139 min"
+    },
+    {
+      "id": "tt23846482",
+      "type": "movie",
+      "name": "Kuberaa",
+      "poster": "https://images.justwatch.com/poster/326296885/s718/kubera-2025.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.4",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Crime",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.1/10 | Mom Fit: 8.0/10\n🔊 Telugu • Kannada Audio Available | 📺 Prime Video\n💬 r/tollywood praises Sekhar Kammula's high-stakes thriller—Dhanush delivers a career-best performance alongside Nagarjuna and electric DSP BGM.\n\nA ruthless billionaire, Neeraj, uses beggars as benamis to launder money, with the help of a disgraced civil submit servant, Deepak. One of the beggars, Deva, escapes with ₹10,000 crores and becomes the target of a deadly manhunt. He meets Sameera, who joins him in his mission to use the money to uplift society's poor. With Deepak's help, Deva fights back.",
+      "runtime": "185 min"
+    },
+    {
+      "id": "tt9742334",
+      "type": "movie",
+      "name": "Brochevarevarura",
+      "poster": "https://images.justwatch.com/poster/219320302/s718/brochevarevaru-ra.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.0",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Crime",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.7/10 | Mom Fit: 9.1/10\n🔊 Telugu Audio | 📺 Prime Video\n💬 Sree Vishnu, Nivetha Thomas & Satya deliver one of Telugu cinema's cleverest, funniest, clean comedy-of-errors thrillers!\n\nThis is the story of 'R3 batch' consisting of Rocky, Rambo and Rahul, three friends who keep failing every year and are stuck with studying inter.",
+      "runtime": "138 min"
+    },
+    {
+      "id": "tt37895011",
+      "type": "movie",
+      "name": "Rao Bahadur",
+      "poster": "https://images.justwatch.com/poster/341437868/s718/rao-bahadur.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
+      "genres": [
+        "Telugu",
+        "Drama",
+        "Horror",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.8/10 | Mom Fit: 7.3/10\n🔊 Telugu • Kannada Audio Available | 📺 Netflix\n💬 r/tollywood praises Venkatesh Maha & Satyadev's ambitious aristocratic mystery for clever writing and a jaw-dropping final 30-minute reveal.\n\nSet against the backdrop of a fading aristocracy, Made in Telugu, for the world. Remember: Doubt is a Demon.",
+      "runtime": "145 min"
+    },
+    {
+      "id": "tt14176094",
+      "type": "movie",
+      "name": "Drushyam 2",
+      "poster": "https://images.justwatch.com/poster/321391030/s718/drushyam-2.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.1",
+      "genres": [
+        "Telugu",
+        "Crime",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.5/10 | Mom Fit: 9.1/10\n🔊 Telugu Audio | 📺 Amazon Prime Video Free\n💬 Venkatesh returns as Rambabu in this taut, brilliantly plotted family suspense sequel that keeps you guessing right up to the final frame.\n\nSecrets from the past are brought to light due to an unexpected turn of events. Can Rambabu save his family this time?",
+      "background": "https://images.metahub.space/background/medium/tt14176094/img",
+      "runtime": "155 min"
+    },
+    {
+      "id": "tt10545484",
+      "type": "movie",
+      "name": "Evaru",
+      "poster": "https://images.justwatch.com/poster/269710442/s718/evaru.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.1",
+      "genres": [
+        "Telugu",
+        "Crime",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 8.8/10\n🔊 Telugu Audio | 📺 Amazon Prime Video Free, Prime Video\n💬 Adivi Sesh & Regina Cassandra shine in this razor-sharp, mind-bending murder mystery where every revelation flips the entire story.\n\nWhen a high-ranking police officer is killed by his alleged rape victim, Sub-inspector Vikram Vasudev is entrusted with investigating what seems like an open-and-shut case. However, as he delves deeper, Vikram finds the case spiralling into a dark tale filled with unexpected surprises.",
+      "runtime": "118 min"
+    },
+    {
+      "id": "tt15218638",
+      "type": "movie",
+      "name": "Mathu Vadalara",
+      "poster": "https://images.justwatch.com/poster/250871038/s718/mathu-vadalara.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.2",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Crime",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 8.7/10\n🔊 Telugu Audio | 📺 Prime Video\n💬 A hilarious, fast-paced Telugu dark-comedy mystery where a delivery boy's tiny scam snowballs into wild, laugh-out-loud twists.\n\nBabu is a delivery boy living with his friends Yesu and Abhi. Due to his meagre salary, he decides to quit, but then Yesu gives him an idea. The idea, however, soon spirals out of control and Babu finds himself deep in trouble. Will he survive the circumstances of his own actions?",
+      "runtime": "130 min"
+    },
+    {
+      "id": "tt32887285",
+      "type": "movie",
+      "name": "KA",
+      "poster": "https://images.justwatch.com/poster/340974255/s718/ka-2024.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.0",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 8.1/10\n🔊 Telugu Audio | 📺 JioHotstar, Prime Video\n💬 r/tollywood celebrates Kiran Abbavaram's inventive 1970s village mystery for keeping you hooked from frame one to an unforgettable twist climax.\n\nIn a village where the sun sinks below the horizon by 3 PM, darkness creeps in early, bringing with it a chilling wave of inexplicable horrors.",
+      "background": "https://images.metahub.space/background/medium/tt32887285/img",
+      "runtime": "151 min"
+    },
+    {
+      "id": "tt28351127",
+      "type": "movie",
+      "name": "Swag",
+      "poster": "https://images.justwatch.com/poster/323749734/s718/swag.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.3",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 8.1/10\n🔊 Telugu Audio | 📺 Prime Video\n💬 Sree Vishnu plays four unforgettable roles in Hasith Goli's wildly inventive, funny, and emotionally rewarding Telugu comedy-mystery on Prime Video.\n\nFollows the swaganika bloodline which changes the matriarchal society to patriarchal society.",
+      "background": "https://images.metahub.space/background/medium/tt28351127/img",
+      "runtime": "150 min"
+    },
+    {
+      "id": "tt5504168",
+      "type": "movie",
+      "name": "Kshanam",
+      "poster": "https://images.justwatch.com/poster/356135450/s718/kshanam.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.1",
+      "genres": [
+        "Telugu",
+        "Crime",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.5/10 | Mom Fit: 8.7/10\n🔊 Telugu Audio | 📺 Sun NXT, Vi Movies & TV\n💬 A taut, gripping Telugu missing-child mystery thriller that keeps you guessing right up to its knockout finale.\n\nWhen his ex Shwetha asks him for help finding her kidnapped daughter, Rishi returns to India and discovers a web of lies.",
+      "runtime": "110 min"
+    },
+    {
       "id": "tt7392212",
       "type": "movie",
       "name": "Rangasthalam",
@@ -50,6 +255,111 @@
       ],
       "description": "★ Reddit: 8.7/10 | Mom Fit: 8.5/10\n🔊 Telugu • Kannada Audio Available | 📺 Goldmines Play, JioHotstar, Prime Video\n💬 Widely praised as Ram Charan's career-best performance. A rich 1980s village drama packed with charm, emotional brotherly bonds, foot-tapping music, and a gripping mystery twist.\n\nChitti Babu begins to suspect his elder brother's life is in danger after they team up to lock horns with their village president and overthrow his unlawful 30 year old regime.",
       "runtime": "179 min"
+    },
+    {
+      "id": "tt27757690",
+      "type": "movie",
+      "name": "Zebra",
+      "poster": "https://images.justwatch.com/poster/322140762/s718/zebra.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.0",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Crime",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.9/10 | Mom Fit: 8.1/10\n🔊 Telugu Audio | 📺 JioHotstar, Prime Video\n💬 r/tollywood praises Satyadev, Dhananjaya & Satya in this crisp, cleverly plotted banking scam thriller with seamless setups and payoffs.\n\nSurya is a street-smart bank employee, in a bid to protect his loved one, gets entangled in a complex multi-crore scam. He must do whatever it takes to prove his innocence.",
+      "runtime": "164 min"
+    },
+    {
+      "id": "tt7758160",
+      "type": "movie",
+      "name": "Goodachari",
+      "poster": "https://images.justwatch.com/poster/343825571/s718/goodachari.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "7.8",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Crime",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.5/10 | Mom Fit: 8.5/10\n🔊 Telugu Audio | 📺 Prime Video\n💬 Adivi Sesh's slick, tightly plotted Indian spy thriller—smart twists, crisp action, and high entertainment value without over-the-top fluff.\n\nGopi, is the son of an ex-RAW agent Raghuveer. Brought up by his uncle Sathya, he wants to be an agent just like his father and uncle. But Satya wants him to lead a normal life and not be killed like his father was. What happens in Gopi’s life that turns everything upside down?",
+      "runtime": "147 min"
+    },
+    {
+      "id": "tt13664684",
+      "type": "movie",
+      "name": "Karthikeya 2",
+      "poster": "https://images.justwatch.com/poster/275566972/s718/karthikeya-2.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.8",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Fantasy",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.1/10 | Mom Fit: 8.8/10\n🔊 Telugu Audio | 📺 Prime Video, Ultraplaybox, ZEE5\n💬 Nikhil Siddhartha & Anupam Kher headline a fast-paced, devotional mythological treasure-hunt adventure that families adored across India.\n\nBefore the Kalyug begins, Lord Krishna hands over an anklet that holds the answer to all of world’s miseries. Years later a doctor finds himself in the thick of things when the pursuit for the anklet carries on. A doctor with a curious mind, Karthikeya, aka Karthik, believes in pursuing the truth. The quest leads Karthik to discover the power of the ancient Indian belief system and the essence of Krishna.",
+      "runtime": "145 min"
+    },
+    {
+      "id": "tt13349716",
+      "type": "movie",
+      "name": "Shyam Singha Roy",
+      "poster": "https://images.justwatch.com/poster/267208424/s718/shyam-singha-roy.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.6",
+      "genres": [
+        "Telugu",
+        "Drama",
+        "Fantasy",
+        "Mystery & Thriller",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 8.7/10\n🔊 Telugu Audio | 📺 Netflix\n💬 Nani & Sai Pallavi shine in this sweeping, emotionally rich Kolkata reincarnation drama on Netflix.\n\nA young filmmaker is in a soup right when he’s about to find his footing in the film industry. When he sets out to find an answer, turns out it’s in the past.",
+      "runtime": "157 min"
+    },
+    {
+      "id": "tt25376056",
+      "type": "movie",
+      "name": "Keedaa Cola",
+      "poster": "https://images.justwatch.com/poster/320301095/s718/keedaa-cola.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.3",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Comedy",
+        "Crime"
+      ],
+      "description": "★ Reddit: 8.0/10 | Mom Fit: 8.0/10\n🔊 Telugu Audio | 📺 Prime Video, aha\n💬 r/tollywood loves Tharun Bhascker's insanely quirky, laugh-out-loud cockroach-in-soda crime caper with Vivek Sagar's killer music.\n\nA hilarious group takes on a challenge of a lifetime when they decide to make quick money by planting a cockroach into a soft drink bottle. Will they hit the jackpot?",
+      "background": "https://images.metahub.space/background/medium/tt25376056/img",
+      "runtime": "120 min"
+    },
+    {
+      "id": "tt11773456",
+      "type": "movie",
+      "name": "Naandhi",
+      "poster": "https://images.justwatch.com/poster/173451795/s718/naandhi.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.8",
+      "genres": [
+        "Telugu",
+        "Crime",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 8.2/10\n🔊 Telugu • Kannada Audio Available | 📺 Vi Movies & TV\n💬 Allari Naresh's powerful dramatic turn in a gripping courtroom battle for an innocent undertrial prisoner (with Kannada audio).\n\nRevolving around undertrial prisoners who languish in jails while awaiting a judgement, the movie follows Surya Prakash who gets caught in a similar situation while being on trial for the murder of a powerful man.",
+      "background": "https://live.metahub.space/background/medium/tt11773456/img",
+      "runtime": "146 min"
     }
   ]
 }

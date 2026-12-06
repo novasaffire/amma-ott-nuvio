@@ -15,7 +15,7 @@ from .catalog_builder import build_static_addon
 from .discover import MovieDiscoverer, check_audio_eligibility, merge_candidate, normalize_title
 from .http_utils import PoliteSession
 from .models import MovieCandidate
-from .reddit import RedditCollector, is_promo_or_noise_post
+from .reddit import RedditCollector, is_official_review_megathread, is_promo_or_noise_post
 from .scorer import MovieScorer
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -83,23 +83,46 @@ def _needs_scoring(
     ):
         return True
 
-    # 3. Re-score if previously evaluated WITHOUT an official main review megathread (0 threads,
-    #    thin <5 comments, low confidence, wrong-language subreddit, or a now-filtered promo/re-release post)
+    # 3. Re-score if previously REJECTED (or low-confidence) WITHOUT an official main review megathread
+    #    (0 threads, thin <5 comments, low confidence, wrong-language subreddit, or a now-filtered promo/re-release post)
     #    and we now have an official megathread or real community discussion!
+    #    Never burn free Gemini API quota re-scoring an already-approved high/medium-confidence movie or a
+    #    solidly-rejected movie that already had real Reddit comment evidence.
     cached_threads = cached_entry.get("reddit_threads") or []
-    had_official = any(bool(t.get("is_official_megathread")) for t in cached_threads)
+    had_official = any(
+        bool(t.get("is_official_megathread")) or is_official_review_megathread(t)
+        for t in cached_threads
+    )
     had_noise_thread = any(is_promo_or_noise_post(t) for t in cached_threads)
     ev_threads = int(score.get("evidence_threads") or 0)
     ev_comments = int(score.get("evidence_comments") or 0)
+    is_low_conf = score.get("confidence") == "low"
+    has_hard_dealbreaker = bool(
+        score.get("has_heavy_gore_or_extreme_violence")
+        or score.get("has_explicit_or_vulgar_content")
+        or score.get("is_slow_depressing_arthouse")
+        or score.get("is_mindless_action_only")
+    )
+    needs_better_evidence = (
+        not score.get("approved")
+        and not has_hard_dealbreaker
+        and (
+            ev_threads == 0
+            or ev_comments < 5
+            or had_noise_thread
+            or is_low_conf
+            or "insufficient reddit evidence" in reject_reason_l
+        )
+    )
 
-    if using_llm and not had_official:
+    if using_llm and not had_official and (needs_better_evidence or is_low_conf):
         if has_new_official_thread:
             return True
         if (
             ev_threads == 0
             or ev_comments < 5
             or had_noise_thread
-            or score.get("confidence") == "low"
+            or is_low_conf
         ) and live_buzz_comments >= 10:
             return True
         # Wrong-subreddit repair (e.g. Malayalam movie previously scraped on r/kollywood with 2 comments)
@@ -121,8 +144,18 @@ def _needs_scoring(
     low_evidence_days = int(scfg.get("rescore_after_days_if_low_evidence", 14))
     general_days = int(scfg.get("rescore_after_days_general", 120))
 
-    # Re-check recent movies that had sparse Reddit reviews once OTT discussions mature
-    if candidate.is_recent_ott and ev_threads < 1 and age_days >= low_evidence_days:
+    # Re-check brand-new / low-confidence recent movies once OTT Reddit discussions mature,
+    # without wasting free Gemini quota re-scoring already-approved high-confidence 2024/2025 hits every 14 days!
+    now_year = datetime.datetime.now(datetime.timezone.utc).year
+    if (
+        candidate.is_recent_ott
+        and ev_threads < 1
+        and age_days >= low_evidence_days
+        and (
+            score.get("confidence") == "low"
+            or (not score.get("approved") and int(candidate.year or 0) >= now_year)
+        )
+    ):
         return True
     if age_days >= general_days:
         return True

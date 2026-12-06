@@ -1,12 +1,115 @@
 {
   "metas": [
     {
-      "id": "tt21626284",
+      "id": "tt34365591",
       "type": "movie",
-      "name": "Laapataa Ladies",
-      "poster": "https://images.justwatch.com/poster/322129290/s718/laapataa-ladies.jpg",
+      "name": "Mahavatar Narsimha",
+      "poster": "https://images.justwatch.com/poster/357155455/s718/raid-2-2025.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2024",
+      "releaseInfo": "2025",
+      "imdbRating": "8.5",
+      "genres": [
+        "Hindi",
+        "Action & Adventure",
+        "Animation",
+        "Drama",
+        "Fantasy"
+      ],
+      "description": "★ Reddit: 8.8/10 | Mom Fit: 9.5/10\n🔊 Hindi • Kannada Audio Available | 📺 Netflix\n💬 Hombale Films' ₹325cr animated mythological sensation on Netflix (with Kannada audio)—deeply devotional, emotional, and thrilling for all generations.\n\nThe demon Hiranyakashyap seeks revenge on Vishnu and declares himself a god. His son Prahlad remains devoted to Vishnu. Vishnu manifests as Narsimha to defeat the demon and restore balance.",
+      "runtime": "130 min"
+    },
+    {
+      "id": "tt36626888",
+      "type": "movie",
+      "name": "Ohh My Dog",
+      "poster": "https://images.justwatch.com/poster/348029327/s718/ohh-my-dog.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "genres": [
+        "Hindi",
+        "Drama",
+        "Kids & Family",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 9.2/10\n🔊 Hindi Audio | 📺 Netflix\n💬 r/bollywood families adore this tender Netflix story of a child and stray dog—clean, heartfelt, tear-jerking, and refreshing without fluff.\n\nA young child forms an unexpected bond with a stray dog, embarking on an adventure that reveals the profound ways animals and humans can heal each other's hearts.",
+      "runtime": "141 min"
+    },
+    {
+      "id": "tt28007064",
+      "type": "movie",
+      "name": "Superboys of Malegaon",
+      "poster": "https://images.justwatch.com/poster/327182528/s718/superboys-of-malegaon.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.7",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.7/10 | Mom Fit: 9.2/10\n🔊 Hindi • Kannada Audio Available | 📺 Prime Video\n💬 Adarsh Gourav & Vineet Kumar Singh light up Reema Kagti's universally acclaimed, laugh-and-cry tribute to small-town filmmakers (with Kannada audio).\n\nThe residents of Malegaon look to Bollywood cinema for a much-needed escape from daily drudgery. Amateur filmmaker Nasir Shaikh gets inspired to make a film for the people of Malegaon, by the people of Malegaon. He bands together his ragtag group of friends to bring his vision to life, thereby bringing a fresh lease of life into the town.",
+      "background": "https://live.metahub.space/background/medium/tt28007064/img",
+      "runtime": "128 min"
+    },
+    {
+      "id": "tt3863552",
+      "type": "movie",
+      "name": "Bajrangi Bhaijaan",
+      "poster": "https://images.justwatch.com/poster/339073421/s718/bajrangi-bhaijaan.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.1",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 9.0/10 | Mom Fit: 9.8/10\n🔊 Hindi Audio | 📺 Netflix\n💬 One of Indian cinema's most heartwarming masterpieces—a pure-hearted devotee risks everything to reunite a mute little girl with her family.\n\nA young mute girl from Pakistan loses herself in India with no way to head back. A devoted man with a magnanimous spirit undertakes the task to get her back to her motherland and unite her with her family.",
+      "runtime": "163 min"
+    },
+    {
+      "id": "tt0242519",
+      "type": "movie",
+      "name": "Hera Pheri",
+      "poster": "https://images.justwatch.com/poster/301914741/s718/hera-pheri-2000.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000",
+      "imdbRating": "8.2",
+      "genres": [
+        "Hindi",
+        "Action & Adventure",
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "description": "★ Reddit: 9.3/10 | Mom Fit: 9.6/10\n🔊 Hindi Audio | 📺 Goldmines Play, Prime Video\n💬 Akshay Kumar, Suniel Shetty & Paresh Rawal's unmatched comedy masterpiece—pure, clean, laugh-till-your-stomach-hurts gold.\n\nTwo tenants and a landlord, in desperate need of money, chance upon a ransom call via a cross connection. They hatch a plan to claim the ransom for themselves.",
+      "runtime": "156 min"
+    },
+    {
+      "id": "tt2181931",
+      "type": "movie",
+      "name": "English Vinglish",
+      "poster": "https://images.justwatch.com/poster/238405852/s718/english-vinglish.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "7.8",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Drama",
+        "Kids & Family"
+      ],
+      "description": "★ Reddit: 8.9/10 | Mom Fit: 9.8/10\n🔊 Hindi Audio | 📺 Eros Now Select, Netflix, Ultraplaybox\n💬 Sridevi's radiant, unforgettable masterpiece about a loving homemaker reclaiming her confidence in New York—literally made for Mom!\n\nIn the United States for the first time, an Indian housewife with a limited command of English turns Manhattan into her personal language school.",
+      "runtime": "134 min"
+    },
+    {
+      "id": "tt9052870",
+      "type": "movie",
+      "name": "Chhichhore",
+      "poster": "https://images.justwatch.com/poster/249708931/s718/chhichhore.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
       "imdbRating": "8.3",
       "genres": [
         "Hindi",
@@ -14,75 +117,8 @@
         "Drama",
         "Romance"
       ],
-      "description": "★ Reddit: 8.8/10 | Mom Fit: 9.5/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Universally praised on Indian film subreddits for its effortless humor, lovable performances, and sweet message. Completely clean, uplifting, and an ideal living-room watch for Mom.\n\nThe misadventures of two young brides who get lost from the same train. From mistaken identities to laugh-out-aloud escapades, the ensuing chaos guarantees laughter galore and heartwarming moments.",
-      "runtime": "122 min"
-    },
-    {
-      "id": "tt37333137",
-      "type": "movie",
-      "name": "Main Vaapas Aaunga",
-      "poster": "https://images.justwatch.com/poster/346670343/s718/main-vaapas-aaunga.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.9",
-      "genres": [
-        "Hindi",
-        "Comedy",
-        "Drama",
-        "History",
-        "Mystery & Thriller"
-      ],
-      "description": "★ Reddit: 8.6/10 | Mom Fit: 7.8/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Reddit loved this Imtiaz Ali drama, especially Naseeruddin Shah's acting and strong word-of-mouth from parents; emotionally heavy Partition themes.\n\nHaunted by a childhood romance and recollections of love lost during the 1947 Partition of India, 95-year-old Ishar Singh Grewal shares his story with his grandson Nirvair, the past unfolding through memories of migration, longing, and a romance that endures across generations.",
-      "runtime": "167 min"
-    },
-    {
-      "id": "tt1187043",
-      "type": "movie",
-      "name": "3 Idiots",
-      "poster": "https://images.justwatch.com/poster/115370120/s718/3-idiots.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2009",
-      "imdbRating": "8.4",
-      "genres": [
-        "Hindi",
-        "Comedy",
-        "Drama"
-      ],
-      "description": "★ Reddit: 9.2/10 | Mom Fit: 9.5/10\n🔊 Hindi Audio | 📺 JioHotstar\n💬 An undisputed crowd-pleasing classic. Reddit loves its timeless humor, relatable friendships, and heartwarming emotional beats, making it the ultimate living-room family movie.\n\nRascal. Joker. Dreamer. Genius... You've never met a college student quite like \"Rancho.\" From the moment he arrives at India's most prestigious university, Rancho's outlandish schemes turn the campus upside down—along with the lives of his two newfound best friends. Together, they make life miserable for \"Virus,\" the school’s uptight and heartless dean. But when Rancho catches the eye of the dean's daughter, Virus sets his sights on flunking out the \"3 idiots\" once and for all.",
-      "runtime": "170 min"
-    },
-    {
-      "id": "tt23849204",
-      "type": "movie",
-      "name": "12th Fail",
-      "poster": "https://images.justwatch.com/poster/309089240/s718/12th-fail.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "8.6",
-      "genres": [
-        "Hindi",
-        "Drama"
-      ],
-      "description": "★ Reddit: 9.0/10 | Mom Fit: 9.4/10\n🔊 Hindi • Kannada Audio Available | 📺 JioHotstar\n💬 Universally praised on Indian Reddit as an inspiring, gripping true story. Clean, fast-paced, and deeply uplifting without melodrama, making it an ideal living-room family watch.\n\nBased on the true story of IPS officer Manoj Kumar Sharma, 12th Fail sheds limelight on fearlessly embracing the idea of restarting the academic journey despite the setbacks and challenges and reclaiming one's destiny at a place where millions of students attempt the world's toughest competitive exam: UPSC.",
-      "runtime": "147 min"
-    },
-    {
-      "id": "tt5074352",
-      "type": "movie",
-      "name": "Dangal",
-      "poster": "https://images.justwatch.com/poster/244662457/s718/dangal.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "8.3",
-      "genres": [
-        "Hindi",
-        "Action & Adventure",
-        "Comedy",
-        "Drama",
-        "Sport"
-      ],
-      "description": "★ Reddit: 8.9/10 | Mom Fit: 9.4/10\n🔊 Hindi Audio | 📺 JioHotstar, Netflix\n💬 Widely celebrated as an all-time crowd-pleaser with heart, humor, and edge-of-the-seat wrestling drama. Clean, uplifting, and deeply satisfying for a living-room family watch.\n\nDangal is an extraordinary true story based on the life of Mahavir Singh and his two daughters, Geeta and Babita Phogat. The film traces the inspirational journey of a father who trains his daughters to become world class wrestlers.",
-      "runtime": "161 min"
+      "description": "★ Reddit: 8.9/10 | Mom Fit: 9.6/10\n🔊 Hindi Audio | 📺 JioHotstar, Vi Movies & TV\n💬 Nitesh Tiwari's joyful, tear-jerking college-reunion comedy-drama celebrating friendship, resilience, and never giving up.\n\nA young man who is hospitalized learns about his parents' college life.",
+      "runtime": "146 min"
     }
   ]
 }

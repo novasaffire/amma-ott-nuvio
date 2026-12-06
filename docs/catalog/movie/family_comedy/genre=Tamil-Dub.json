@@ -1,6 +1,58 @@
 {
   "metas": [
     {
+      "id": "tt44090278",
+      "type": "movie",
+      "name": "Baththa",
+      "poster": "https://images.justwatch.com/poster/357718475/s718/baththa.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.5",
+      "genres": [
+        "Tamil-Dub",
+        "Action & Adventure",
+        "Comedy",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 9.0/10 | Mom Fit: 9.5/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 r/kollywood raves over Vijay Sethupathi's 1986 gem—a hilarious, deeply heartwarming crowd-pleaser compared to Meiyazhagan that families are loving.\n\nIn 1986 Madras, a timid eight-year-old boy accidentally locks a feared criminal inside a school restroom. As the man faces hunger and isolation, an unexpected friendship forms between them, transforming both their lives.",
+      "runtime": "157 min"
+    },
+    {
+      "id": "tt34915705",
+      "type": "movie",
+      "name": "Tourist Family",
+      "poster": "https://images.justwatch.com/poster/326196743/s718/tourist-family-2025.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.1",
+      "genres": [
+        "Tamil-Dub",
+        "Comedy",
+        "Drama",
+        "Kids & Family"
+      ],
+      "description": "★ Reddit: 9.0/10 | Mom Fit: 9.6/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 JioHotstar\n💬 r/kollywood calls Sasikumar & Simran's feel-good gem the best family entertainer since Meiyazhagan—whole theaters erupting with laughter and warmth.\n\nA quirky Sri Lankan family seeking a fresh start in India transforms a disconnected neighborhood into a vibrant community with their infectious love and kindness.",
+      "runtime": "128 min"
+    },
+    {
+      "id": "tt36926733",
+      "type": "movie",
+      "name": "Thalaivar Thambi Thalaimaiyil",
+      "poster": "https://images.justwatch.com/poster/341955418/s718/thalaivar-thambi-thalaimaiyil.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.9",
+      "genres": [
+        "Tamil-Dub",
+        "Action & Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.3/10 | Mom Fit: 9.0/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 From the makers of Falimy, r/kollywood hails Jiiva's wedding chaos comedy as a super-funny, never-dull Pongal family entertainer.\n\nA village official attending a wedding becomes entangled in an escalating family dispute over power and old resentments, testing his leadership as he tries to contain the situation.",
+      "runtime": "115 min"
+    },
+    {
       "id": "tt38192494",
       "type": "movie",
       "name": "Scene",
@@ -17,6 +69,228 @@
       ],
       "description": "★ Reddit: 8.6/10 | Mom Fit: 8.7/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 Huge r/kollywood favorite praised for smart writing, great songs, zero brainless fluff, and Naslen-Suriya's electric dynamic. A witty, engaging crime-comedy ride that fits Mom's taste wonderfully.\n\nInbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
       "runtime": "149 min"
+    },
+    {
+      "id": "tt26758372",
+      "type": "movie",
+      "name": "Meiyazhagan",
+      "poster": "https://images.justwatch.com/poster/321819302/s718/meiyazhagan.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.5",
+      "genres": [
+        "Tamil-Dub",
+        "Drama",
+        "Kids & Family"
+      ],
+      "description": "★ Reddit: 9.2/10 | Mom Fit: 9.7/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 r/kollywood reveres Karthi & Arvind Swamy's warm, soul-soothing homecoming drama—like a comforting childhood story you never want to end.\n\nA man's life is changed when he bumps into someone from his hometown in this moving Tamil-language drama; gentle scenes are occasionally punctuated by sporting threat and recollections of violence.",
+      "runtime": "177 min"
+    },
+    {
+      "id": "tt27007466",
+      "type": "movie",
+      "name": "Lubber Pandhu",
+      "poster": "https://images.justwatch.com/poster/323415204/s718/lubber-pandhu.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.1",
+      "genres": [
+        "Tamil-Dub",
+        "Comedy",
+        "Drama",
+        "Kids & Family",
+        "Sport"
+      ],
+      "description": "★ Reddit: 9.0/10 | Mom Fit: 9.5/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 JioHotstar\n💬 r/kollywood calls this rural gully-cricket rivalry and family comedy-drama truly exceptional—bursting with charm, laughs, and heart.\n\nSet against the rural backdrop, explores gully cricket stars Gethu and Anbu's intense rivalry. Anbu's romantic involvement with Gethu's daughter escalates the clash. Their skills and emotions are put to the ultimate test.",
+      "runtime": "146 min"
+    },
+    {
+      "id": "tt31958285",
+      "type": "movie",
+      "name": "Kudumbasthan",
+      "poster": "https://images.justwatch.com/poster/327048151/s718/kudumbasthan.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.3",
+      "genres": [
+        "Tamil-Dub",
+        "Comedy",
+        "Drama",
+        "Kids & Family"
+      ],
+      "description": "★ Reddit: 8.4/10 | Mom Fit: 9.2/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 ZEE5\n💬 r/kollywood celebrates Manikandan's hat-trick hit—a relatable, laugh-out-loud middle-class family comedy with a deeply touching climax.\n\nNaveen's relationship with his parents becomes strained after he marries a oppressed-caste girl. Though they eventually reconcile, his sudden unemployment puts him in a difficult position. As financial pressures mount, Naveen must navigate societal challenges and personal struggles to regain stability and rebuild harmony within his middle-class family.",
+      "runtime": "153 min"
+    },
+    {
+      "id": "tt39255646",
+      "type": "movie",
+      "name": "Thaai Kizhavi",
+      "poster": "https://images.justwatch.com/poster/344282926/s718/thaai-kizhavi.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "genres": [
+        "Tamil-Dub",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.0/10 | Mom Fit: 8.6/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 JioHotstar\n💬 r/kollywood applauds Radikaa Sarathkumar's terrific performance in this rooted village family satire full of witty, grounded humor.\n\nAn elderly and feared moneylender from a village near Madurai falls seriously ill, prompting her estranged sons and extended family to reunite after years of separation. As tensions rise inside the household, hidden motives, family conflicts, and expectations over her wealth turn her uncertain condition into the center of a chaotic family drama.",
+      "runtime": "144 min"
+    },
+    {
+      "id": "tt36931506",
+      "type": "movie",
+      "name": "Parandhu Po",
+      "poster": "https://images.justwatch.com/poster/334081391/s718/fly-away-2025.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.1",
+      "genres": [
+        "Tamil-Dub",
+        "Comedy",
+        "Drama",
+        "Kids & Family",
+        "Music & Musical"
+      ],
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 9.2/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 JioHotstar\n💬 Director Ram & Mirchi Shiva deliver a delightful, subtle middle-class father-son road-trip comedy streaming with Kannada audio on JioHotstar.\n\nGokul’s financial reach far exceeds his reality, but juggling unpayable loans and dodging debt collectors, he tries his best to provide for his pampered son, Anbu. With his mother away on business, Anbu persuades his father to go on a motorcycle trip through the countryside – a welcome break from everyday hustle, that helps Gokul realise that his son’s tantrums have a far deeper root than he thought.",
+      "runtime": "130 min"
+    },
+    {
+      "id": "tt26691319",
+      "type": "movie",
+      "name": "Good Night",
+      "poster": "https://images.justwatch.com/poster/305290768/s718/good-night-2023.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.7",
+      "genres": [
+        "Tamil-Dub",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.8/10 | Mom Fit: 9.6/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 JioHotstar, Sun NXT\n💬 A beloved r/kollywood gem streaming with Kannada dub on JioHotstar—Manikandan's sweet, hilarious, zero-vulgarity newlywed snoring rom-com.\n\nMohan, an IT youngster with a snoring issue starts his life with Anu, the girl of his dreams, hiding his issue. However, trouble begins, when his snoring starts affecting his life and the health of his partner.",
+      "runtime": "144 min"
+    },
+    {
+      "id": "tt38123566",
+      "type": "movie",
+      "name": "With Love",
+      "poster": "https://images.justwatch.com/poster/344088884/s718/with-love-2026-1.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "genres": [
+        "Tamil-Dub",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 7.7/10 | Mom Fit: 8.4/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 r/kollywood enjoys Anaswara Rajan and Abishan Jeevinth in this light, charming school-crush rom-com on Netflix with sweet nostalgia.\n\nSathya reluctantly agrees to a blind date arranged by his sister and meets Monisha. They discover they attended the same school years ago. Bonding over shared memories and old crushes, they reconnect with their past and grow closer.",
+      "runtime": "141 min"
+    },
+    {
+      "id": "tt29383191",
+      "type": "movie",
+      "name": "Maareesan",
+      "poster": "https://images.justwatch.com/poster/331753241/s718/maareesan.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4",
+      "genres": [
+        "Tamil-Dub",
+        "Action & Adventure",
+        "Comedy",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.4/10 | Mom Fit: 8.4/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 r/kollywood calls Fahadh Faasil & Vadivelu's road-trip mystery a sleeper hit packed with smart twists, heart, and standout Yuvan BGM.\n\nA petty thief embarks on a road trip with an elderly man suffering from memory loss under deceptive pretenses. As they journey across Tamil Nadu, the promise of an easy con unravels into a quietly shifting connection, with both men hiding secrets of their own.",
+      "runtime": "152 min"
+    },
+    {
+      "id": "tt38267486",
+      "type": "movie",
+      "name": "Nooru Sami",
+      "poster": "https://images.justwatch.com/poster/347621778/s718/nooru-saami-2026.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "genres": [
+        "Tamil-Dub",
+        "Drama",
+        "Kids & Family"
+      ],
+      "description": "★ Reddit: 7.4/10 | Mom Fit: 8.4/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 ZEE5\n💬 r/kollywood praises Swasika's moving performance in this clean Sasi family drama about two sons championing their widowed mother's happiness.\n\nSelvi, a widowed mother, devotes her life to raising her two sons in a conservative village. Years later, unfulfilled life comes back into focus, challenging deep-rooted traditions. As family and society strongly oppose change, Selvi must choose between societal expectations and her own happiness.",
+      "runtime": "131 min"
+    },
+    {
+      "id": "tt11772746",
+      "type": "movie",
+      "name": "Thiruchitrambalam",
+      "poster": "https://images.justwatch.com/poster/300575904/s718/thiruchitrambalam.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.9",
+      "genres": [
+        "Tamil-Dub",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.8/10 | Mom Fit: 9.6/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Amazon MX Player, Amazon Prime Video Free, MX Player\n💬 Universally adored feel-good classic with Kannada dub—Dhanush, Nithya Menen & Prakash Raj shine in this warm, funny slice-of-life rom-com.\n\nA guy-next-door tries to find romance in his life while also dealing with his personal problems. How long will it be before he realises what he is looking for is right next to him?",
+      "runtime": "133 min"
+    },
+    {
+      "id": "tt27118357",
+      "type": "movie",
+      "name": "Amaran",
+      "poster": "https://images.justwatch.com/poster/321829305/s718/amaran-2024.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.1",
+      "genres": [
+        "Tamil-Dub",
+        "Action & Adventure",
+        "Drama",
+        "War & Military"
+      ],
+      "description": "★ Reddit: 8.7/10 | Mom Fit: 8.6/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 r/kollywood praises Sivakarthikeyan & Sai Pallavi's career-best performances in this stirring, heartfelt true story of Major Mukund Varadarajan.\n\nThe life of Major Mukund Varadarajan and is set against the backdrop of the Qazipathri Operation in Shopian, Kashmir, which took place back in 2014.",
+      "runtime": "167 min"
+    },
+    {
+      "id": "tt28508934",
+      "type": "movie",
+      "name": "Kaantha",
+      "poster": "https://images.justwatch.com/poster/333746953/s718/kaantha.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.5",
+      "genres": [
+        "Tamil-Dub",
+        "Crime",
+        "Drama",
+        "History"
+      ],
+      "description": "★ Reddit: 8.5/10 | Mom Fit: 8.0/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 r/kollywood hails Dulquer Salmaan's 1950s Madras film-studio drama as one of 2025's best Tamil films with stunning craft and a killer ending.\n\nSet in the backdrop of a film set, in the 1950’s in post colonial Madras, the film is centred around the professional rivalry between a film-maker trying to make his seminal film and the top reigning actor who the director once introduced. The rivalry spirals around the leading actress, a debutante and as the relationship between the three.",
+      "runtime": "150 min"
+    },
+    {
+      "id": "tt38693888",
+      "type": "movie",
+      "name": "Youth",
+      "poster": "https://images.justwatch.com/poster/343548159/s718/youth-2026.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "genres": [
+        "Tamil-Dub",
+        "Comedy",
+        "Drama",
+        "Kids & Family",
+        "Romance"
+      ],
+      "description": "★ Reddit: 7.5/10 | Mom Fit: 8.0/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 r/kollywood enjoys Ken Karunas's debut for its hilarious first half and warm, relatable parent-child emotional beats in the second half.\n\n15-year-old Praveen enters adolescence determined to find true love before school ends. Through relationships and heartbreaks, he discovers love's real meaning, shaping his maturity and outlook on life.",
+      "runtime": "140 min"
     },
     {
       "id": "tt39300072",
@@ -55,6 +329,24 @@
       "runtime": "161 min"
     },
     {
+      "id": "tt14989778",
+      "type": "movie",
+      "name": "Kanam",
+      "poster": "https://images.justwatch.com/poster/301294261/s718/kanam.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.8",
+      "genres": [
+        "Tamil-Dub",
+        "Drama",
+        "Fantasy",
+        "Mystery & Thriller",
+        "Science-Fiction"
+      ],
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 9.5/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 SonyLIV\n💬 A hidden masterpiece (Oke Oka Jeevitham / Kanam) with Kannada audio on SonyLIV—hilarious sci-fi time travel wrapped around an unforgettable mother-son bond!\n\nA struggling young musician, along with his two friends, with the help of a quantum physicist goes back in time to prevent the death of his mother. What happens next?",
+      "runtime": "154 min"
+    },
+    {
       "id": "tt32080876",
       "type": "movie",
       "name": "Dragon",
@@ -72,6 +364,74 @@
       "runtime": "157 min"
     },
     {
+      "id": "tt15097358",
+      "type": "movie",
+      "name": "Bison Kaalamaadan",
+      "poster": "https://images.justwatch.com/poster/338870067/s718/bison-kaalamaadan.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.6",
+      "genres": [
+        "Tamil-Dub",
+        "Action & Adventure",
+        "Drama",
+        "Sport"
+      ],
+      "description": "★ Reddit: 8.4/10 | Mom Fit: 8.0/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 r/kollywood calls Mari Selvaraj's kabaddi drama on Netflix a brilliant, mature sports entertainer anchored by Pasupathy's towering father role.\n\nA young man fights to overcome violence plaguing his village and succeed as a professional kabaddi player.",
+      "runtime": "169 min"
+    },
+    {
+      "id": "tt35723557",
+      "type": "movie",
+      "name": "Idhayam Murali",
+      "poster": "https://images.justwatch.com/poster/355198574/s718/idhayam-murali.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.9",
+      "genres": [
+        "Tamil-Dub",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 7.3/10 | Mom Fit: 7.9/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 r/kollywood finds Atharvaa's nostalgic romance a fun, easy OTT watch on Netflix with laugh-out-loud moments and good music.\n\nA young man navigates the complexities of unrequited love, finding that even as years pass and life takes unexpected turns, certain emotions remain deeply embedded in his heart.",
+      "runtime": "164 min"
+    },
+    {
+      "id": "tt27744719",
+      "type": "movie",
+      "name": "Thiru.Manickam",
+      "poster": "https://images.justwatch.com/poster/322814862/s718/thiru-manickam.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.9",
+      "genres": [
+        "Tamil-Dub",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.9/10 | Mom Fit: 8.9/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Vi Movies & TV\n💬 Samuthirakani shines in a warm, old-school feel-good Tamil drama (with Kannada audio) about an honest family man whose kindness transforms lives.\n\nIn today's digital world, Manickam, a man determined to live an honest life, is tested and troubled by his family, relatives and many others. What did Manickam do to find himself in such a situation? How does he overcome the trials that question his integrity? This story unfolds in a simple yet engaging and thrilling way, keeping you hooked till the very end",
+      "runtime": "122 min"
+    },
+    {
+      "id": "tt11374902",
+      "type": "movie",
+      "name": "Doctor",
+      "poster": "https://images.justwatch.com/poster/242620509/s718/doctor.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.4",
+      "genres": [
+        "Tamil-Dub",
+        "Action & Adventure",
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 9.1/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Goldmines Play, Netflix, Sun NXT\n💬 Sivakarthikeyan & Nelson's deadpan dark-comedy rescue thriller on Netflix (with Kannada audio)—one of the funniest, smartest entertainers ever made.\n\nAn army doctor helps his love interest's family to find their kidnapped daughter using a unique strategy: conducting a kidnapping of their own.",
+      "runtime": "150 min"
+    },
+    {
       "id": "tt41101621",
       "type": "movie",
       "name": "Habeebi",
@@ -86,6 +446,111 @@
       ],
       "description": "★ Reddit: 7.4/10 | Mom Fit: 7.5/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 SonyLIV\n💬 A heartfelt, poetic romance drama praised by viewers for genuine emotion, good writing, and a refreshing change of pace from loud commercial films.\n\nFollows a boy and girl in a Muslim neighbourhood in southern Tamil Nadu whose romance divides their community.",
       "runtime": "150 min"
+    },
+    {
+      "id": "tt32402578",
+      "type": "movie",
+      "name": "Pogumidam Vegu Thooramillai",
+      "poster": "https://images.justwatch.com/poster/319873978/s718/pogumidam-vegu-thooramillai.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.3",
+      "genres": [
+        "Tamil-Dub",
+        "Drama"
+      ],
+      "description": "★ Reddit: 7.9/10 | Mom Fit: 8.6/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Prime Video\n💬 A touching, humane U-rated Tamil road drama on Prime Video (with Kannada audio) filled with quiet humor and kindness.\n\nRevolves around a unique story of transporting a body due to financial issues and the problems entrailed when humanitarian concerns dominate selfishness.",
+      "background": "https://live.metahub.space/background/medium/tt32402578/img",
+      "runtime": "133 min"
+    },
+    {
+      "id": "tt27802912",
+      "type": "movie",
+      "name": "Ace",
+      "poster": "https://images.justwatch.com/poster/331453669/s718/ace-2025.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.5",
+      "genres": [
+        "Tamil-Dub",
+        "Action & Adventure",
+        "Comedy",
+        "Crime",
+        "Romance"
+      ],
+      "description": "★ Reddit: 7.6/10 | Mom Fit: 8.0/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Prime Video\n💬 r/kollywood loves the Vijay Sethupathi + Yogi Babu combo in this breezy, no-cringe Malaysian heist comedy full of genuinely funny moments.\n\nKannan seeks a new life in a foreign country but gets dragged into a shark circle. A daring heist turns their hope into a curse, forcing him to outsmart fate itself.",
+      "background": "https://live.metahub.space/background/medium/tt27802912/img",
+      "runtime": "157 min"
+    },
+    {
+      "id": "tt36388163",
+      "type": "movie",
+      "name": "Dude",
+      "poster": "https://images.justwatch.com/poster/356440850/s718/dude-2025.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.3",
+      "genres": [
+        "Tamil-Dub",
+        "Action & Adventure",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 7.7/10 | Mom Fit: 7.8/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 r/kollywood enjoys Pradeep Ranganathan & Mamitha Baiju's brisk, energetic commercial rom-com on Netflix that keeps the laughs and heart flowing.\n\nChildhood friends Agan and Kural are inseparable. When Kural encounters romantic troubles, Agan must balance his hidden feelings for her with his desire to ensure her happiness.",
+      "runtime": "140 min"
+    },
+    {
+      "id": "tt24226474",
+      "type": "movie",
+      "name": "Jigarthanda DoubleX",
+      "poster": "https://images.justwatch.com/poster/309388953/s718/jigarthanda-doublex.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.0",
+      "genres": [
+        "Tamil-Dub",
+        "Action & Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 8.3/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix, Sun NXT\n💬 Karthik Subbaraj's acclaimed 1975 gangster-meets-filmmaker spectacle on Netflix (with Kannada audio)—funny, moving, and visually dazzling.\n\nIn 1975, a filmmaker agrees to collaborate on a film with a gangster who wishes to become a famous actor.",
+      "background": "https://images.metahub.space/background/medium/tt24226474/img",
+      "runtime": "172 min"
+    },
+    {
+      "id": "tt16103606",
+      "type": "movie",
+      "name": "Irugapatru",
+      "poster": "https://images.justwatch.com/poster/306862775/s718/irugapatru.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.1",
+      "genres": [
+        "Tamil-Dub",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.1/10 | Mom Fit: 8.7/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 Warmly praised on r/kollywood—a mature, relatable, U-rated Tamil drama on Netflix (with Kannada audio) about three couples repairing their marriages.\n\nFollows three couples, navigating inevitable challenges, and seeking self-discovery to salvage their relationships",
+      "runtime": "153 min"
+    },
+    {
+      "id": "tt11947256",
+      "type": "movie",
+      "name": "Oh Manapenne",
+      "poster": "https://images.justwatch.com/poster/247544550/s718/oh-manapenne.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.1",
+      "genres": [
+        "Tamil-Dub",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 7.9/10 | Mom Fit: 8.8/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 JioHotstar\n💬 Harish Kalyan & Priya Bhavani Shankar charm in this breezy Tamil remake of Pelli Choopulu streaming with Kannada audio on JioHotstar.\n\nA wannabe businesswoman and a happy-go-lucky guy meet each other during an arranged marriage blind date but eventually team up to start a food truck on their own.",
+      "background": "https://images.metahub.space/background/medium/tt11947256/img",
+      "runtime": "140 min"
     }
   ]
 }

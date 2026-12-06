@@ -1,166 +1,1115 @@
 {
   "_help": "Curated pool of widely Reddit-beloved, entertaining Indian movies (2000-2026). Every title is still verified live against JustWatch India for OTT streaming availability, Kannada-dub audio (for Malayalam/Tamil), and Reddit consensus.",
   "seeds": [
-    {"title": "Premada Oorali", "year": 2026, "original_language": "kn"},
-    {"title": "Seat Edge", "year": 2026, "original_language": "kn"},
-    {"title": "Rakkasapuradhol", "year": 2026, "original_language": "kn"},
-    {"title": "Su from So", "year": 2025, "original_language": "kn"},
-    {"title": "Kantara - A Legend: Chapter 1", "year": 2025, "original_language": "kn"},
-    {"title": "Gatha Vaibhava", "year": 2025, "original_language": "kn"},
-    {"title": "Elumale", "year": 2025, "original_language": "kn"},
-    {"title": "Agnyathavasi", "year": 2025, "original_language": "kn"},
-    {"title": "Ondu Sarala Prema Kathe", "year": 2024, "original_language": "kn"},
-    {"title": "Krishnam Pranaya Sakhi", "year": 2024, "original_language": "kn"},
-    {"title": "Laughing Buddha", "year": 2024, "original_language": "kn"},
-    {"title": "Bagheera", "year": 2024, "original_language": "kn"},
-    {"title": "Murphy", "year": 2024, "original_language": "kn"},
-    {"title": "Shakhahaari", "year": 2024, "original_language": "kn"},
-    {"title": "Blink", "year": 2024, "original_language": "kn"},
-    {"title": "Ibbani Tabbida Ileyali", "year": 2024, "original_language": "kn"},
-    {"title": "Kantara", "year": 2022, "original_language": "kn"},
-    {"title": "777 Charlie", "year": 2022, "original_language": "kn"},
-    {"title": "Kirik Party", "year": 2016, "original_language": "kn"},
-    {"title": "Sarkari Hi. Pra. Shaale, Kasaragodu, Koduge: Ramanna Rai", "year": 2018, "original_language": "kn"},
-    {"title": "Bell Bottom", "year": 2019, "original_language": "kn"},
-    {"title": "Kavaludaari", "year": 2019, "original_language": "kn"},
-    {"title": "RangiTaranga", "year": 2015, "original_language": "kn"},
-    {"title": "U Turn", "year": 2016, "original_language": "kn"},
-    {"title": "Mungaru Male", "year": 2006, "original_language": "kn"},
-    {"title": "Gaalipata", "year": 2008, "original_language": "kn"},
-    {"title": "Raajakumara", "year": 2017, "original_language": "kn"},
-    {"title": "Love Mocktail", "year": 2020, "original_language": "kn"},
-    {"title": "Achar & Co", "year": 2023, "original_language": "kn"},
-    {"title": "Hostel Hudugaru Bekagiddare", "year": 2023, "original_language": "kn"},
-    {"title": "Avane Srimannarayana", "year": 2019, "original_language": "kn"},
-    {"title": "Godhi Banna Sadharana Mykattu", "year": 2016, "original_language": "kn"},
-    {"title": "Apthamitra", "year": 2004, "original_language": "kn"},
-    {"title": "Rama Shama Bhama", "year": 2005, "original_language": "kn"},
-    {"title": "Googly", "year": 2013, "original_language": "kn"},
-    {"title": "Mr. and Mrs. Ramachari", "year": 2014, "original_language": "kn"},
-    {"title": "Lucia", "year": 2013, "original_language": "kn"},
-    {"title": "Pancharangi", "year": 2010, "original_language": "kn"},
-
-    {"title": "Rao Bahadur", "year": 2026, "original_language": "te"},
-    {"title": "Maa Inti Bangaram", "year": 2026, "original_language": "te"},
-    {"title": "Couple Friendly", "year": 2026, "original_language": "te"},
-    {"title": "Sankrathiki Vasthunam", "year": 2025, "original_language": "te"},
-    {"title": "Lucky Baskhar", "year": 2024, "original_language": "te"},
-    {"title": "35-Chinna Katha Kaadu", "year": 2024, "original_language": "te"},
-    {"title": "Mathu Vadalara 2", "year": 2024, "original_language": "te"},
-    {"title": "Hanu-Man", "year": 2024, "original_language": "te"},
-    {"title": "Hi Nanna", "year": 2023, "original_language": "te"},
-    {"title": "Sita Ramam", "year": 2022, "original_language": "te"},
-    {"title": "Eega", "year": 2012, "original_language": "te"},
-    {"title": "Pelli Choopulu", "year": 2016, "original_language": "te"},
-    {"title": "Agent Sai Srinivasa Athreya", "year": 2019, "original_language": "te"},
-    {"title": "Brochevarevarura", "year": 2019, "original_language": "te"},
-    {"title": "Jathi Ratnalu", "year": 2021, "original_language": "te"},
-    {"title": "Mathu Vadalara", "year": 2019, "original_language": "te"},
-    {"title": "Evaru", "year": 2019, "original_language": "te"},
-    {"title": "Goodachari", "year": 2018, "original_language": "te"},
-    {"title": "Kshanam", "year": 2016, "original_language": "te"},
-    {"title": "Ala Vaikunthapurramuloo", "year": 2020, "original_language": "te"},
-    {"title": "Athadu", "year": 2005, "original_language": "te"},
-    {"title": "Nuvvu Naaku Nachav", "year": 2001, "original_language": "te"},
-    {"title": "Bommarillu", "year": 2006, "original_language": "te"},
-    {"title": "Manam", "year": 2014, "original_language": "te"},
-    {"title": "Mahanati", "year": 2018, "original_language": "te"},
-    {"title": "Jersey", "year": 2019, "original_language": "te"},
-    {"title": "Ante Sundaraniki", "year": 2022, "original_language": "te"},
-    {"title": "Balagam", "year": 2023, "original_language": "te"},
-    {"title": "Virupaksha", "year": 2023, "original_language": "te"},
-    {"title": "Masooda", "year": 2022, "original_language": "te"},
-    {"title": "Arundhati", "year": 2009, "original_language": "te"},
-    {"title": "Race Gurram", "year": 2014, "original_language": "te"},
-    {"title": "Baahubali: The Beginning", "year": 2015, "original_language": "te"},
-    {"title": "RRR", "year": 2022, "original_language": "te"},
-
-    {"title": "Main Vaapas Aaunga", "year": 2026, "original_language": "hi"},
-    {"title": "Ohh My Dog", "year": 2026, "original_language": "hi"},
-    {"title": "Mahavatar Narsimha", "year": 2025, "original_language": "hi"},
-    {"title": "Sitaare Zameen Par", "year": 2025, "original_language": "hi"},
-    {"title": "Kesari Chapter 2: The Untold Story of Jallianwala Bagh", "year": 2025, "original_language": "hi"},
-    {"title": "Haq", "year": 2025, "original_language": "hi"},
-    {"title": "Chhaava", "year": 2025, "original_language": "hi"},
-    {"title": "Stree 2", "year": 2024, "original_language": "hi"},
-    {"title": "Madgaon Express", "year": 2024, "original_language": "hi"},
-    {"title": "Chandu Champion", "year": 2024, "original_language": "hi"},
-    {"title": "Article 370", "year": 2024, "original_language": "hi"},
-    {"title": "Munjya", "year": 2024, "original_language": "hi"},
-    {"title": "Shaitaan", "year": 2024, "original_language": "hi"},
-    {"title": "Laapataa Ladies", "year": 2023, "original_language": "hi"},
-    {"title": "12th Fail", "year": 2023, "original_language": "hi"},
-    {"title": "3 Idiots", "year": 2009, "original_language": "hi"},
-    {"title": "Munna Bhai M.B.B.S.", "year": 2003, "original_language": "hi"},
-    {"title": "Hera Pheri", "year": 2000, "original_language": "hi"},
-    {"title": "Drishyam", "year": 2015, "original_language": "hi"},
-    {"title": "Andhadhun", "year": 2018, "original_language": "hi"},
-    {"title": "Stree", "year": 2018, "original_language": "hi"},
-    {"title": "Chhichhore", "year": 2019, "original_language": "hi"},
-    {"title": "Dangal", "year": 2016, "original_language": "hi"},
-    {"title": "PK", "year": 2014, "original_language": "hi"},
-    {"title": "Bajrangi Bhaijaan", "year": 2015, "original_language": "hi"},
-    {"title": "Queen", "year": 2013, "original_language": "hi"},
-    {"title": "Piku", "year": 2015, "original_language": "hi"},
-    {"title": "English Vinglish", "year": 2012, "original_language": "hi"},
-    {"title": "Badhaai Ho", "year": 2018, "original_language": "hi"},
-    {"title": "Bhool Bhulaiyaa", "year": 2007, "original_language": "hi"},
-    {"title": "Special 26", "year": 2013, "original_language": "hi"},
-    {"title": "Kahaani", "year": 2012, "original_language": "hi"},
-    {"title": "Talaash", "year": 2012, "original_language": "hi"},
-    {"title": "Monica, O My Darling", "year": 2022, "original_language": "hi"},
-    {"title": "Zindagi Na Milegi Dobara", "year": 2011, "original_language": "hi"},
-    {"title": "Jab We Met", "year": 2007, "original_language": "hi"},
-    {"title": "Barfi!", "year": 2012, "original_language": "hi"},
-    {"title": "OMG: Oh My God!", "year": 2012, "original_language": "hi"},
-    {"title": "Tumbbad", "year": 2018, "original_language": "hi"},
-
-    {"title": "Vaazha II: Biopic of a Billion Bros", "year": 2026, "original_language": "ml"},
-    {"title": "Bethlehem Kudumba Unit", "year": 2026, "original_language": "ml"},
-    {"title": "Mollywood Times", "year": 2026, "original_language": "ml"},
-    {"title": "Sambhavam Adhyayam Onnu", "year": 2026, "original_language": "ml"},
-    {"title": "Lokah Chapter 1: Chandra", "year": 2025, "original_language": "ml"},
-    {"title": "Rekhachithram", "year": 2025, "original_language": "ml"},
-    {"title": "Manjummel Boys", "year": 2024, "original_language": "ml"},
-    {"title": "Kishkindha Kaandam", "year": 2024, "original_language": "ml"},
-    {"title": "Sookshmadarshini", "year": 2024, "original_language": "ml"},
-    {"title": "A.R.M", "year": 2024, "original_language": "ml"},
-    {"title": "Vaazha", "year": 2024, "original_language": "ml"},
-    {"title": "Premalu", "year": 2024, "original_language": "ml"},
-    {"title": "Aavesham", "year": 2024, "original_language": "ml"},
-    {"title": "2018", "year": 2023, "original_language": "ml"},
-    {"title": "Minnal Murali", "year": 2021, "original_language": "ml"},
-    {"title": "Drishyam", "year": 2013, "original_language": "ml"},
-    {"title": "Drishyam 2", "year": 2021, "original_language": "ml"},
-    {"title": "Romancham", "year": 2023, "original_language": "ml"},
-    {"title": "Jaya Jaya Jaya Jaya Hey", "year": 2022, "original_language": "ml"},
-    {"title": "Falimy", "year": 2023, "original_language": "ml"},
-    {"title": "Kannur Squad", "year": 2023, "original_language": "ml"},
-
-    {"title": "Scene", "year": 2026, "original_language": "ta"},
-    {"title": "Jailer 2", "year": 2026, "original_language": "ta"},
-    {"title": "Baththa", "year": 2026, "original_language": "ta"},
-    {"title": "Mandaadi", "year": 2026, "original_language": "ta"},
-    {"title": "Vishwanath & Sons", "year": 2026, "original_language": "ta"},
-    {"title": "With Love", "year": 2026, "original_language": "ta"},
-    {"title": "Leader", "year": 2026, "original_language": "ta"},
-    {"title": "Blast", "year": 2026, "original_language": "ta"},
-    {"title": "Hi :)", "year": 2026, "original_language": "ta"},
-    {"title": "Tourist Family", "year": 2025, "original_language": "ta"},
-    {"title": "Dragon", "year": 2025, "original_language": "ta"},
-    {"title": "Maharaja", "year": 2024, "original_language": "ta"},
-    {"title": "Meiyazhagan", "year": 2024, "original_language": "ta"},
-    {"title": "Lubber Pandhu", "year": 2024, "original_language": "ta"},
-    {"title": "Amaran", "year": 2024, "original_language": "ta"},
-    {"title": "Jailer", "year": 2023, "original_language": "ta"},
-    {"title": "Vikram", "year": 2022, "original_language": "ta"},
-    {"title": "Kaithi", "year": 2019, "original_language": "ta"},
-    {"title": "Ratsasan", "year": 2018, "original_language": "ta"},
-    {"title": "96", "year": 2018, "original_language": "ta"},
-    {"title": "Soorarai Pottru", "year": 2020, "original_language": "ta"},
-    {"title": "Maanaadu", "year": 2021, "original_language": "ta"},
-    {"title": "Doctor", "year": 2021, "original_language": "ta"},
-    {"title": "Good Night", "year": 2023, "original_language": "ta"},
-    {"title": "Por Thozhil", "year": 2023, "original_language": "ta"}
+    {
+      "title": "Love Mocktail 3",
+      "year": 2026,
+      "original_language": "kn"
+    },
+    {
+      "title": "Premada Oorali",
+      "year": 2026,
+      "original_language": "kn"
+    },
+    {
+      "title": "Rakkasapuradhol",
+      "year": 2026,
+      "original_language": "kn"
+    },
+    {
+      "title": "Seat Edge",
+      "year": 2026,
+      "original_language": "kn"
+    },
+    {
+      "title": "Agnyathavasi",
+      "year": 2025,
+      "original_language": "kn"
+    },
+    {
+      "title": "Choo Mantar",
+      "year": 2025,
+      "original_language": "kn"
+    },
+    {
+      "title": "Elumale",
+      "year": 2025,
+      "original_language": "kn"
+    },
+    {
+      "title": "Gatha Vaibhava",
+      "year": 2025,
+      "original_language": "kn"
+    },
+    {
+      "title": "Kantara - A Legend: Chapter 1",
+      "year": 2025,
+      "original_language": "kn"
+    },
+    {
+      "title": "Su from So",
+      "year": 2025,
+      "original_language": "kn"
+    },
+    {
+      "title": "Valavaara",
+      "year": 2025,
+      "original_language": "kn"
+    },
+    {
+      "title": "Bagheera",
+      "year": 2024,
+      "original_language": "kn"
+    },
+    {
+      "title": "Blink",
+      "year": 2024,
+      "original_language": "kn"
+    },
+    {
+      "title": "Ibbani Tabbida Ileyali",
+      "year": 2024,
+      "original_language": "kn"
+    },
+    {
+      "title": "Krishnam Pranaya Sakhi",
+      "year": 2024,
+      "original_language": "kn"
+    },
+    {
+      "title": "Laughing Buddha",
+      "year": 2024,
+      "original_language": "kn"
+    },
+    {
+      "title": "Max",
+      "year": 2024,
+      "original_language": "kn"
+    },
+    {
+      "title": "Moorane Krishnappa",
+      "year": 2024,
+      "original_language": "kn"
+    },
+    {
+      "title": "Murphy",
+      "year": 2024,
+      "original_language": "kn"
+    },
+    {
+      "title": "Ondu Sarala Prema Kathe",
+      "year": 2024,
+      "original_language": "kn"
+    },
+    {
+      "title": "Shakhahaari",
+      "year": 2024,
+      "original_language": "kn"
+    },
+    {
+      "title": "Achar & Co",
+      "year": 2023,
+      "original_language": "kn"
+    },
+    {
+      "title": "Hostel Hudugaru Bekagiddare",
+      "year": 2023,
+      "original_language": "kn"
+    },
+    {
+      "title": "777 Charlie",
+      "year": 2022,
+      "original_language": "kn"
+    },
+    {
+      "title": "K.G.F: Chapter 2",
+      "year": 2022,
+      "original_language": "kn"
+    },
+    {
+      "title": "Kantara",
+      "year": 2022,
+      "original_language": "kn"
+    },
+    {
+      "title": "Love Mocktail 2",
+      "year": 2022,
+      "original_language": "kn"
+    },
+    {
+      "title": "Badava Rascal",
+      "year": 2021,
+      "original_language": "kn"
+    },
+    {
+      "title": "Love Mocktail",
+      "year": 2020,
+      "original_language": "kn"
+    },
+    {
+      "title": "Avane Srimannarayana",
+      "year": 2019,
+      "original_language": "kn"
+    },
+    {
+      "title": "Bell Bottom",
+      "year": 2019,
+      "original_language": "kn"
+    },
+    {
+      "title": "Kavaludaari",
+      "year": 2019,
+      "original_language": "kn"
+    },
+    {
+      "title": "Sarkari Hi. Pra. Shaale, Kasaragodu, Koduge: Ramanna Rai",
+      "year": 2018,
+      "original_language": "kn"
+    },
+    {
+      "title": "Raajakumara",
+      "year": 2017,
+      "original_language": "kn"
+    },
+    {
+      "title": "Godhi Banna Sadharana Mykattu",
+      "year": 2016,
+      "original_language": "kn"
+    },
+    {
+      "title": "Kirik Party",
+      "year": 2016,
+      "original_language": "kn"
+    },
+    {
+      "title": "U Turn",
+      "year": 2016,
+      "original_language": "kn"
+    },
+    {
+      "title": "RangiTaranga",
+      "year": 2015,
+      "original_language": "kn"
+    },
+    {
+      "title": "Mr. and Mrs. Ramachari",
+      "year": 2014,
+      "original_language": "kn"
+    },
+    {
+      "title": "Googly",
+      "year": 2013,
+      "original_language": "kn"
+    },
+    {
+      "title": "Lucia",
+      "year": 2013,
+      "original_language": "kn"
+    },
+    {
+      "title": "Pancharangi",
+      "year": 2010,
+      "original_language": "kn"
+    },
+    {
+      "title": "Gaalipata",
+      "year": 2008,
+      "original_language": "kn"
+    },
+    {
+      "title": "Mungaru Male",
+      "year": 2006,
+      "original_language": "kn"
+    },
+    {
+      "title": "Rama Shama Bhama",
+      "year": 2005,
+      "original_language": "kn"
+    },
+    {
+      "title": "Apthamitra",
+      "year": 2004,
+      "original_language": "kn"
+    },
+    {
+      "title": "Couple Friendly",
+      "year": 2026,
+      "original_language": "te"
+    },
+    {
+      "title": "Irumudi",
+      "year": 2026,
+      "original_language": "te"
+    },
+    {
+      "title": "Maa Inti Bangaram",
+      "year": 2026,
+      "original_language": "te"
+    },
+    {
+      "title": "Rao Bahadur",
+      "year": 2026,
+      "original_language": "te"
+    },
+    {
+      "title": "Sing Geetham",
+      "year": 2026,
+      "original_language": "te"
+    },
+    {
+      "title": "Summer Holidays",
+      "year": 2026,
+      "original_language": "te"
+    },
+    {
+      "title": "Court: State vs. A Nobody",
+      "year": 2025,
+      "original_language": "te"
+    },
+    {
+      "title": "Kuberaa",
+      "year": 2025,
+      "original_language": "te"
+    },
+    {
+      "title": "Little Hearts",
+      "year": 2025,
+      "original_language": "te"
+    },
+    {
+      "title": "Mirai",
+      "year": 2025,
+      "original_language": "te"
+    },
+    {
+      "title": "Sankrathiki Vasthunam",
+      "year": 2025,
+      "original_language": "te"
+    },
+    {
+      "title": "Subham",
+      "year": 2025,
+      "original_language": "te"
+    },
+    {
+      "title": "The Great Pre-Wedding Show",
+      "year": 2025,
+      "original_language": "te"
+    },
+    {
+      "title": "35-Chinna Katha Kaadu",
+      "year": 2024,
+      "original_language": "te"
+    },
+    {
+      "title": "Hanu-Man",
+      "year": 2024,
+      "original_language": "te"
+    },
+    {
+      "title": "KA",
+      "year": 2024,
+      "original_language": "te"
+    },
+    {
+      "title": "Kalki 2898-AD",
+      "year": 2024,
+      "original_language": "te"
+    },
+    {
+      "title": "Lucky Baskhar",
+      "year": 2024,
+      "original_language": "te"
+    },
+    {
+      "title": "Maruthi Nagar Subramanyam",
+      "year": 2024,
+      "original_language": "te"
+    },
+    {
+      "title": "Mathu Vadalara 2",
+      "year": 2024,
+      "original_language": "te"
+    },
+    {
+      "title": "Music Shop Murthy",
+      "year": 2024,
+      "original_language": "te"
+    },
+    {
+      "title": "Saripodhaa Sanivaaram",
+      "year": 2024,
+      "original_language": "te"
+    },
+    {
+      "title": "Balagam",
+      "year": 2023,
+      "original_language": "te"
+    },
+    {
+      "title": "Hi Nanna",
+      "year": 2023,
+      "original_language": "te"
+    },
+    {
+      "title": "Miss. Shetty Mr. Polishetty",
+      "year": 2023,
+      "original_language": "te"
+    },
+    {
+      "title": "Samajavaragamana",
+      "year": 2023,
+      "original_language": "te"
+    },
+    {
+      "title": "Virupaksha",
+      "year": 2023,
+      "original_language": "te"
+    },
+    {
+      "title": "Writer Padmabhushan",
+      "year": 2023,
+      "original_language": "te"
+    },
+    {
+      "title": "Ante Sundaraniki",
+      "year": 2022,
+      "original_language": "te"
+    },
+    {
+      "title": "Masooda",
+      "year": 2022,
+      "original_language": "te"
+    },
+    {
+      "title": "RRR",
+      "year": 2022,
+      "original_language": "te"
+    },
+    {
+      "title": "Sita Ramam",
+      "year": 2022,
+      "original_language": "te"
+    },
+    {
+      "title": "Cinema Bandi",
+      "year": 2021,
+      "original_language": "te"
+    },
+    {
+      "title": "Jathi Ratnalu",
+      "year": 2021,
+      "original_language": "te"
+    },
+    {
+      "title": "Ala Vaikunthapurramuloo",
+      "year": 2020,
+      "original_language": "te"
+    },
+    {
+      "title": "Agent Sai Srinivasa Athreya",
+      "year": 2019,
+      "original_language": "te"
+    },
+    {
+      "title": "Brochevarevarura",
+      "year": 2019,
+      "original_language": "te"
+    },
+    {
+      "title": "Evaru",
+      "year": 2019,
+      "original_language": "te"
+    },
+    {
+      "title": "Jersey",
+      "year": 2019,
+      "original_language": "te"
+    },
+    {
+      "title": "Mathu Vadalara",
+      "year": 2019,
+      "original_language": "te"
+    },
+    {
+      "title": "Goodachari",
+      "year": 2018,
+      "original_language": "te"
+    },
+    {
+      "title": "Mahanati",
+      "year": 2018,
+      "original_language": "te"
+    },
+    {
+      "title": "Baahubali 2: The Conclusion",
+      "year": 2017,
+      "original_language": "te"
+    },
+    {
+      "title": "Kshanam",
+      "year": 2016,
+      "original_language": "te"
+    },
+    {
+      "title": "Pelli Choopulu",
+      "year": 2016,
+      "original_language": "te"
+    },
+    {
+      "title": "Baahubali: The Beginning",
+      "year": 2015,
+      "original_language": "te"
+    },
+    {
+      "title": "Manam",
+      "year": 2014,
+      "original_language": "te"
+    },
+    {
+      "title": "Race Gurram",
+      "year": 2014,
+      "original_language": "te"
+    },
+    {
+      "title": "Eega",
+      "year": 2012,
+      "original_language": "te"
+    },
+    {
+      "title": "Arundhati",
+      "year": 2009,
+      "original_language": "te"
+    },
+    {
+      "title": "Bommarillu",
+      "year": 2006,
+      "original_language": "te"
+    },
+    {
+      "title": "Athadu",
+      "year": 2005,
+      "original_language": "te"
+    },
+    {
+      "title": "Nuvvu Naaku Nachav",
+      "year": 2001,
+      "original_language": "te"
+    },
+    {
+      "title": "Bharat Bhhagya Viddhaata",
+      "year": 2026,
+      "original_language": "hi"
+    },
+    {
+      "title": "Daadi Ki Shaadi",
+      "year": 2026,
+      "original_language": "hi"
+    },
+    {
+      "title": "Main Vaapas Aaunga",
+      "year": 2026,
+      "original_language": "hi"
+    },
+    {
+      "title": "Meethe Mein Kya Hai",
+      "year": 2026,
+      "original_language": "hi"
+    },
+    {
+      "title": "Ohh My Dog",
+      "year": 2026,
+      "original_language": "hi"
+    },
+    {
+      "title": "Chhaava",
+      "year": 2025,
+      "original_language": "hi"
+    },
+    {
+      "title": "Haq",
+      "year": 2025,
+      "original_language": "hi"
+    },
+    {
+      "title": "Homebound",
+      "year": 2025,
+      "original_language": "hi"
+    },
+    {
+      "title": "Kaalidhar Laapata",
+      "year": 2025,
+      "original_language": "hi"
+    },
+    {
+      "title": "Kesari Chapter 2: The Untold Story of Jallianwala Bagh",
+      "year": 2025,
+      "original_language": "hi"
+    },
+    {
+      "title": "Mahavatar Narsimha",
+      "year": 2025,
+      "original_language": "hi"
+    },
+    {
+      "title": "Sitaare Zameen Par",
+      "year": 2025,
+      "original_language": "hi"
+    },
+    {
+      "title": "Superboys of Malegaon",
+      "year": 2025,
+      "original_language": "hi"
+    },
+    {
+      "title": "The Diplomat",
+      "year": 2025,
+      "original_language": "hi"
+    },
+    {
+      "title": "Article 370",
+      "year": 2024,
+      "original_language": "hi"
+    },
+    {
+      "title": "Chandu Champion",
+      "year": 2024,
+      "original_language": "hi"
+    },
+    {
+      "title": "Madgaon Express",
+      "year": 2024,
+      "original_language": "hi"
+    },
+    {
+      "title": "Maidaan",
+      "year": 2024,
+      "original_language": "hi"
+    },
+    {
+      "title": "Munjya",
+      "year": 2024,
+      "original_language": "hi"
+    },
+    {
+      "title": "Shaitaan",
+      "year": 2024,
+      "original_language": "hi"
+    },
+    {
+      "title": "Srikanth",
+      "year": 2024,
+      "original_language": "hi"
+    },
+    {
+      "title": "Stree 2",
+      "year": 2024,
+      "original_language": "hi"
+    },
+    {
+      "title": "12th Fail",
+      "year": 2023,
+      "original_language": "hi"
+    },
+    {
+      "title": "Laapataa Ladies",
+      "year": 2023,
+      "original_language": "hi"
+    },
+    {
+      "title": "Sirf Ek Bandaa Kaafi Hai",
+      "year": 2023,
+      "original_language": "hi"
+    },
+    {
+      "title": "Drishyam 2",
+      "year": 2022,
+      "original_language": "hi"
+    },
+    {
+      "title": "Monica, O My Darling",
+      "year": 2022,
+      "original_language": "hi"
+    },
+    {
+      "title": "Sharmaji Namkeen",
+      "year": 2022,
+      "original_language": "hi"
+    },
+    {
+      "title": "Mimi",
+      "year": 2021,
+      "original_language": "hi"
+    },
+    {
+      "title": "Chhichhore",
+      "year": 2019,
+      "original_language": "hi"
+    },
+    {
+      "title": "Andhadhun",
+      "year": 2018,
+      "original_language": "hi"
+    },
+    {
+      "title": "Badhaai Ho",
+      "year": 2018,
+      "original_language": "hi"
+    },
+    {
+      "title": "Stree",
+      "year": 2018,
+      "original_language": "hi"
+    },
+    {
+      "title": "Tumbbad",
+      "year": 2018,
+      "original_language": "hi"
+    },
+    {
+      "title": "Dangal",
+      "year": 2016,
+      "original_language": "hi"
+    },
+    {
+      "title": "Bajrangi Bhaijaan",
+      "year": 2015,
+      "original_language": "hi"
+    },
+    {
+      "title": "Drishyam",
+      "year": 2015,
+      "original_language": "hi"
+    },
+    {
+      "title": "Piku",
+      "year": 2015,
+      "original_language": "hi"
+    },
+    {
+      "title": "PK",
+      "year": 2014,
+      "original_language": "hi"
+    },
+    {
+      "title": "Queen",
+      "year": 2013,
+      "original_language": "hi"
+    },
+    {
+      "title": "Special 26",
+      "year": 2013,
+      "original_language": "hi"
+    },
+    {
+      "title": "Barfi!",
+      "year": 2012,
+      "original_language": "hi"
+    },
+    {
+      "title": "English Vinglish",
+      "year": 2012,
+      "original_language": "hi"
+    },
+    {
+      "title": "Kahaani",
+      "year": 2012,
+      "original_language": "hi"
+    },
+    {
+      "title": "OMG: Oh My God!",
+      "year": 2012,
+      "original_language": "hi"
+    },
+    {
+      "title": "Talaash",
+      "year": 2012,
+      "original_language": "hi"
+    },
+    {
+      "title": "Zindagi Na Milegi Dobara",
+      "year": 2011,
+      "original_language": "hi"
+    },
+    {
+      "title": "3 Idiots",
+      "year": 2009,
+      "original_language": "hi"
+    },
+    {
+      "title": "Bhool Bhulaiyaa",
+      "year": 2007,
+      "original_language": "hi"
+    },
+    {
+      "title": "Jab We Met",
+      "year": 2007,
+      "original_language": "hi"
+    },
+    {
+      "title": "Munna Bhai M.B.B.S.",
+      "year": 2003,
+      "original_language": "hi"
+    },
+    {
+      "title": "Hera Pheri",
+      "year": 2000,
+      "original_language": "hi"
+    },
+    {
+      "title": "Bethlehem Kudumba Unit",
+      "year": 2026,
+      "original_language": "ml"
+    },
+    {
+      "title": "Bharathanyam 2 Mohiniyattam",
+      "year": 2026,
+      "original_language": "ml"
+    },
+    {
+      "title": "Dhoomakethu",
+      "year": 2026,
+      "original_language": "ml"
+    },
+    {
+      "title": "Mollywood Times",
+      "year": 2026,
+      "original_language": "ml"
+    },
+    {
+      "title": "Sambhavam Adhyayam Onnu",
+      "year": 2026,
+      "original_language": "ml"
+    },
+    {
+      "title": "Vaazha II: Biopic of a Billion Bros",
+      "year": 2026,
+      "original_language": "ml"
+    },
+    {
+      "title": "Eko",
+      "year": 2025,
+      "original_language": "ml"
+    },
+    {
+      "title": "Lokah Chapter 1: Chandra",
+      "year": 2025,
+      "original_language": "ml"
+    },
+    {
+      "title": "Padakkalam",
+      "year": 2025,
+      "original_language": "ml"
+    },
+    {
+      "title": "Ponman",
+      "year": 2025,
+      "original_language": "ml"
+    },
+    {
+      "title": "Rekhachithram",
+      "year": 2025,
+      "original_language": "ml"
+    },
+    {
+      "title": "Sarvam Maya",
+      "year": 2025,
+      "original_language": "ml"
+    },
+    {
+      "title": "Thudarum",
+      "year": 2025,
+      "original_language": "ml"
+    },
+    {
+      "title": "A.R.M",
+      "year": 2024,
+      "original_language": "ml"
+    },
+    {
+      "title": "Aavesham",
+      "year": 2024,
+      "original_language": "ml"
+    },
+    {
+      "title": "Anweshippin Kandethum",
+      "year": 2024,
+      "original_language": "ml"
+    },
+    {
+      "title": "Guruvayoor Ambalanadayil",
+      "year": 2024,
+      "original_language": "ml"
+    },
+    {
+      "title": "Kishkindha Kaandam",
+      "year": 2024,
+      "original_language": "ml"
+    },
+    {
+      "title": "Manjummel Boys",
+      "year": 2024,
+      "original_language": "ml"
+    },
+    {
+      "title": "Premalu",
+      "year": 2024,
+      "original_language": "ml"
+    },
+    {
+      "title": "Sookshmadarshini",
+      "year": 2024,
+      "original_language": "ml"
+    },
+    {
+      "title": "Thalavan",
+      "year": 2024,
+      "original_language": "ml"
+    },
+    {
+      "title": "Vaazha",
+      "year": 2024,
+      "original_language": "ml"
+    },
+    {
+      "title": "2018",
+      "year": 2023,
+      "original_language": "ml"
+    },
+    {
+      "title": "Falimy",
+      "year": 2023,
+      "original_language": "ml"
+    },
+    {
+      "title": "Kannur Squad",
+      "year": 2023,
+      "original_language": "ml"
+    },
+    {
+      "title": "Neru",
+      "year": 2023,
+      "original_language": "ml"
+    },
+    {
+      "title": "Romancham",
+      "year": 2023,
+      "original_language": "ml"
+    },
+    {
+      "title": "Jana Gana Mana",
+      "year": 2022,
+      "original_language": "ml"
+    },
+    {
+      "title": "Jaya Jaya Jaya Jaya Hey",
+      "year": 2022,
+      "original_language": "ml"
+    },
+    {
+      "title": "#Home",
+      "year": 2021,
+      "original_language": "ml"
+    },
+    {
+      "title": "Drishyam 2",
+      "year": 2021,
+      "original_language": "ml"
+    },
+    {
+      "title": "Minnal Murali",
+      "year": 2021,
+      "original_language": "ml"
+    },
+    {
+      "title": "Drishyam",
+      "year": 2013,
+      "original_language": "ml"
+    },
+    {
+      "title": "Baththa",
+      "year": 2026,
+      "original_language": "ta"
+    },
+    {
+      "title": "Blast",
+      "year": 2026,
+      "original_language": "ta"
+    },
+    {
+      "title": "Hi :)",
+      "year": 2026,
+      "original_language": "ta"
+    },
+    {
+      "title": "Jailer 2",
+      "year": 2026,
+      "original_language": "ta"
+    },
+    {
+      "title": "Leader",
+      "year": 2026,
+      "original_language": "ta"
+    },
+    {
+      "title": "Mandaadi",
+      "year": 2026,
+      "original_language": "ta"
+    },
+    {
+      "title": "Scene",
+      "year": 2026,
+      "original_language": "ta"
+    },
+    {
+      "title": "Thaai Kizhavi",
+      "year": 2026,
+      "original_language": "ta"
+    },
+    {
+      "title": "Thalaivar Thambi Thalaimaiyil",
+      "year": 2026,
+      "original_language": "ta"
+    },
+    {
+      "title": "Vishwanath & Sons",
+      "year": 2026,
+      "original_language": "ta"
+    },
+    {
+      "title": "With Love",
+      "year": 2026,
+      "original_language": "ta"
+    },
+    {
+      "title": "Youth",
+      "year": 2026,
+      "original_language": "ta"
+    },
+    {
+      "title": "Bison Kaalamaadan",
+      "year": 2025,
+      "original_language": "ta"
+    },
+    {
+      "title": "Dragon",
+      "year": 2025,
+      "original_language": "ta"
+    },
+    {
+      "title": "Kaantha",
+      "year": 2025,
+      "original_language": "ta"
+    },
+    {
+      "title": "Kudumbasthan",
+      "year": 2025,
+      "original_language": "ta"
+    },
+    {
+      "title": "Maareesan",
+      "year": 2025,
+      "original_language": "ta"
+    },
+    {
+      "title": "Parandhu Po",
+      "year": 2025,
+      "original_language": "ta"
+    },
+    {
+      "title": "Sirai",
+      "year": 2025,
+      "original_language": "ta"
+    },
+    {
+      "title": "Tourist Family",
+      "year": 2025,
+      "original_language": "ta"
+    },
+    {
+      "title": "Amaran",
+      "year": 2024,
+      "original_language": "ta"
+    },
+    {
+      "title": "Lubber Pandhu",
+      "year": 2024,
+      "original_language": "ta"
+    },
+    {
+      "title": "Maharaja",
+      "year": 2024,
+      "original_language": "ta"
+    },
+    {
+      "title": "Meiyazhagan",
+      "year": 2024,
+      "original_language": "ta"
+    },
+    {
+      "title": "Good Night",
+      "year": 2023,
+      "original_language": "ta"
+    },
+    {
+      "title": "Jailer",
+      "year": 2023,
+      "original_language": "ta"
+    },
+    {
+      "title": "Parking",
+      "year": 2023,
+      "original_language": "ta"
+    },
+    {
+      "title": "Por Thozhil",
+      "year": 2023,
+      "original_language": "ta"
+    },
+    {
+      "title": "Kanam",
+      "year": 2022,
+      "original_language": "ta"
+    },
+    {
+      "title": "Thiruchitrambalam",
+      "year": 2022,
+      "original_language": "ta"
+    },
+    {
+      "title": "Vikram",
+      "year": 2022,
+      "original_language": "ta"
+    },
+    {
+      "title": "Doctor",
+      "year": 2021,
+      "original_language": "ta"
+    },
+    {
+      "title": "Maanaadu",
+      "year": 2021,
+      "original_language": "ta"
+    },
+    {
+      "title": "Soorarai Pottru",
+      "year": 2020,
+      "original_language": "ta"
+    },
+    {
+      "title": "Kaithi",
+      "year": 2019,
+      "original_language": "ta"
+    },
+    {
+      "title": "96",
+      "year": 2018,
+      "original_language": "ta"
+    },
+    {
+      "title": "Ratsasan",
+      "year": 2018,
+      "original_language": "ta"
+    }
   ]
 }

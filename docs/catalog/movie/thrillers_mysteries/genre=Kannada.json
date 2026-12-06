@@ -1,6 +1,92 @@
 {
   "metas": [
     {
+      "id": "tt35045403",
+      "type": "movie",
+      "name": "Elumale",
+      "poster": "https://images.justwatch.com/poster/334958906/s718/elumale.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.7",
+      "genres": [
+        "Kannada",
+        "Crime",
+        "Drama",
+        "Mystery & Thriller",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.0/10 | Mom Fit: 8.5/10\n🔊 Kannada Original | 📺 ZEE5\n💬 r/ChitraLoka cheers this taut early-2000s MM Hills romantic thriller as a well-crafted, engaging Kannada family entertainer with great music.\n\nSet in 2004, a girl and a driver near the Tamil Nadu-Karnataka border become unwitting participants in a night filled with crime and conspiracy while trying to find each other.",
+      "runtime": "133 min"
+    },
+    {
+      "id": "tt9430780",
+      "type": "movie",
+      "name": "Bell Bottom",
+      "poster": "https://images.justwatch.com/poster/240413219/s718/bell-bottom.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.1",
+      "genres": [
+        "Kannada",
+        "Comedy",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 9.3/10\n🔊 Kannada Original | 📺 JioHotstar\n💬 Rishab Shetty shines as an 80s retro detective in one of Kannada cinema's funniest, smartest family mystery comedies!\n\nA fun ride to the 80s where a detective solves the mystery of serial police station robbery.",
+      "runtime": "140 min"
+    },
+    {
+      "id": "tt14780126",
+      "type": "movie",
+      "name": "Murphy",
+      "poster": "https://images.justwatch.com/poster/321534336/s718/murphy.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "6.9",
+      "genres": [
+        "Kannada",
+        "Drama",
+        "Mystery & Thriller",
+        "Romance",
+        "Science-Fiction"
+      ],
+      "description": "★ Reddit: 7.9/10 | Mom Fit: 8.9/10\n🔊 Kannada Original | 📺 AP International South Cinema, Prime Video\n💬 Prabhu Mundkur & Roshni Prakash shine in this charming, inventive Kannada feel-good romance where a vintage radio bridges generations.\n\nOrdinary guy David's life takes an extraordinary turn after interacting with his late grandfather's peculiar radio.",
+      "runtime": "136 min"
+    },
+    {
+      "id": "tt7109900",
+      "type": "movie",
+      "name": "Kavaludaari",
+      "poster": "https://images.justwatch.com/poster/321283137/s718/kavaludaari.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.9",
+      "genres": [
+        "Kannada",
+        "Crime",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 8.8/10\n🔊 Kannada Original | 📺 Prime Video\n💬 Anant Nag & Rishi team up in Hemanth Rao's razor-sharp 1970s Bengaluru cold-case police mystery—smart, gripping, and zero cheap gimmicks.\n\nThe story follows two Bangalore cops as they investigate an old case. Anant Nag plays Muthanna, a retired inspector while Rishi is Shyam, a sub-inspector working in the Traffic Police. Their search leads them across trails that will put their wit, resolve and morals to the test.",
+      "runtime": "145 min"
+    },
+    {
+      "id": "tt33240865",
+      "type": "movie",
+      "name": "Rakkasapuradhol",
+      "poster": "https://images.justwatch.com/poster/354913809/s718/rakkasapuradhol.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "genres": [
+        "Kannada",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.1/10 | Mom Fit: 7.5/10\n🔊 Kannada Original | 📺 Prime Video\n💬 r/ChitraLoka calls Raj B Shetty's compact village thriller a refreshing, engaging mystery watch with solid BGM and zero hero-glazing.\n\nInspector Shiva an alcoholic officer struggling with schizophrenia, is transferred to Rakkasapura, a seemingly quiet village with a low crime rate. Soon The village’s peace is shattered by a series of gruesome murders. Young women are found dead, dressed in bridal finery with their faces charred beyond recognition. Witness as a troubled cop in rural India confronts his own demons while pursuing a complex case that tests his moral boundaries and beliefs.",
+      "runtime": "127 min"
+    },
+    {
       "id": "tt4909506",
       "type": "movie",
       "name": "Godhi Banna Sadharana Mykattu",
@@ -18,6 +104,40 @@
       "runtime": "143 min"
     },
     {
+      "id": "tt30890061",
+      "type": "movie",
+      "name": "Shakhahaari",
+      "poster": "https://images.justwatch.com/poster/313736054/s718/shakhahaari.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.5",
+      "genres": [
+        "Kannada",
+        "Crime",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.1/10 | Mom Fit: 8.2/10\n🔊 Kannada Original | 📺 Prime Video, aha\n💬 Beloved on r/ChitraLoka for Rangayana Raghu's subtle, career-best performance in this smart, rooted Kannada vegetarian-hotel murder mystery.\n\nCenters on the unexpected intertwining of innocent lives leading to a murder mystery in a vegetarian restaurant run by Chef Subbanna.",
+      "runtime": "145 min"
+    },
+    {
+      "id": "tt19874970",
+      "type": "movie",
+      "name": "Blink",
+      "poster": "https://images.justwatch.com/poster/313270877/s718/blink-2024.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "6.9",
+      "genres": [
+        "Kannada",
+        "Music & Musical",
+        "Mystery & Thriller",
+        "Science-Fiction"
+      ],
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 8.0/10\n🔊 Kannada Original | 📺 Prime Video\n💬 r/ChitraLoka applauds this brilliantly executed Kannada time-travel mystery for engaging pacing, smart twists, and soulful folklore music.\n\nApoorva, a 24-year-old in Bengaluru, conceals his failed MA from his mother. Juggling part-time jobs, he relies on his love interest, Swapna, for support. Apoorva's unique ability to control blinking becomes a curse when a mysterious old man reveals his father's survival.",
+      "runtime": "136 min"
+    },
+    {
       "id": "tt15327088",
       "type": "movie",
       "name": "Kantara",
@@ -33,6 +153,91 @@
       ],
       "description": "★ Reddit: 8.6/10 | Mom Fit: 8.5/10\n🔊 Kannada Original | 📺 Netflix, Prime Video\n💬 Hailed on Reddit as a cultural phenomenon with an unforgettable, goosebump-inducing climax. Blends village humor, mystery, and coastal folklore brilliantly.\n\nShiva, a tribal vagabond lives with his mother in hamlet, stays away from the traditional Daivaradhane and Bhoota Kola legacy due to an unforgettable childhood incident. He is happy loafing around with his friends and doing petty jobs for his landlord. When Forest officer Murali enters the scene, it gives a fresh dimension to the man-vs-nature fight. Can Shiva save the forest from Murali? Or is Murali just a dummy bait cast by bigger fish?",
       "runtime": "147 min"
+    },
+    {
+      "id": "tt27853611",
+      "type": "movie",
+      "name": "Max",
+      "poster": "https://images.justwatch.com/poster/324519935/s718/max-2024.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.0",
+      "genres": [
+        "Kannada",
+        "Action & Adventure",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.1/10 | Mom Fit: 8.0/10\n🔊 Kannada Original | 📺 ZEE5\n💬 r/ChitraLoka cheers Kichcha Sudeep's razor-tight one-night police-station action thriller—'not a single second of boredom' from start to finish.\n\nInspector Arjun Mahakshay, law and order inspector reports to duty at a new police station after a 2 months suspension and faces an unexpected situation. Can Arjun save the day?",
+      "background": "https://images.metahub.space/background/medium/tt27853611/img",
+      "runtime": "132 min"
+    },
+    {
+      "id": "tt25506052",
+      "type": "movie",
+      "name": "Choo Mantar",
+      "poster": "https://images.justwatch.com/poster/321207835/s718/choo-mantar.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.0",
+      "genres": [
+        "Kannada",
+        "Horror",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.2/10 | Mom Fit: 8.0/10\n🔊 Kannada Original | 📺 JioHotstar, Prime Video\n💬 r/ChitraLoka enjoys this family-friendly Kannada horror-suspense entertainer for Chikkanna's laughs and fun Apthamitra-style twists.\n\nFour friends decide to enter the morgan house looking for a secret treasure. The four discover that before independence the house belonged to a British employee named Morgan. What will happen next is not obvious.",
+      "background": "https://live.metahub.space/background/medium/tt25506052/img",
+      "runtime": "142 min"
+    },
+    {
+      "id": "tt32801217",
+      "type": "movie",
+      "name": "Roopanthara",
+      "poster": "https://images.justwatch.com/poster/319876936/s718/roopanthara.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "6.9",
+      "genres": [
+        "Kannada",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.0/10 | Mom Fit: 8.0/10\n🔊 Kannada Original | 📺 Prime Video\n💬 Acclaimed Raj B Shetty Kannada anthology on Prime Video weaving four poignant, surprising stories of human transformation.\n\nEvery worm at least once in its lifetime gets an opportunity to transform itself into a butterfly. But the road to transformation is painful. Will the worm decide to continue existing as a worm, or will it choose to break its cocoon?",
+      "background": "https://live.metahub.space/background/medium/tt32801217/img",
+      "runtime": "124 min"
+    },
+    {
+      "id": "tt6684398",
+      "type": "movie",
+      "name": "U Turn",
+      "poster": "https://images.justwatch.com/poster/85462574/s718/u-turn.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "7.4",
+      "genres": [
+        "Kannada",
+        "Crime",
+        "Drama",
+        "Horror",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.3/10 | Mom Fit: 8.4/10\n🔊 Kannada Original | 📺 Prime Video\n💬 Pawan Kumar & Shraddha Srinath's taut Bengaluru flyover mystery thriller blending crisp investigative suspense with a chilling supernatural twist.\n\nA journalist who intents to write an article on traffic rule breakers gets dragged into a whirlpool of murder cases and deception.",
+      "runtime": "120 min"
+    },
+    {
+      "id": "tt15716552",
+      "type": "movie",
+      "name": "Tatsama Tadbhava",
+      "poster": "https://images.justwatch.com/poster/320414297/s718/tatsama-tadbhava.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.3",
+      "genres": [
+        "Kannada",
+        "Crime",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.8/10 | Mom Fit: 8.3/10\n🔊 Kannada Original | 📺 Prime Video\n💬 Meghana Raj & Prajwal Devaraj star in this crisp, twisty Kannada investigative thriller on Prime Video praised for its clever screenplay.\n\nA seasoned police inspector delves into a perplexing missing person's investigation that reveals a web of secrets, lies, and mystery.",
+      "background": "https://live.metahub.space/background/medium/tt15716552/img",
+      "runtime": "122 min"
     },
     {
       "id": "tt4432480",
@@ -66,23 +271,6 @@
       ],
       "description": "★ Reddit: 8.5/10 | Mom Fit: 8.0/10\n🔊 Kannada Original | 📺 Sun NXT, Vi Movies & TV\n💬 A Kannada cult classic celebrated on Reddit for its ingenious dream-vs-reality mystery, soulful music, and brilliant climax twist. An engaging puzzle box Mom will appreciate.\n\nA man suffering from insomnia is tricked into buying a drug, Lucia, that makes his desires come true in his dreams, blurring the line between fantasy and reality.",
       "runtime": "136 min"
-    },
-    {
-      "id": "tt9430780",
-      "type": "movie",
-      "name": "Bell Bottom",
-      "poster": "https://images.justwatch.com/poster/240413219/s718/bell-bottom.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "8.1",
-      "genres": [
-        "Kannada",
-        "Comedy",
-        "Drama",
-        "Mystery & Thriller"
-      ],
-      "description": "★ Reddit: 8.1/10 | Mom Fit: 8.1/10\n🔊 Kannada Original | 📺 JioHotstar\n💬 Curated Indian OTT pick (add GEMINI_API_KEY for full AI Reddit review summaries).\n\nA fun ride to the 80s where a detective solves the mystery of serial police station robbery.",
-      "runtime": "140 min"
     }
   ]
 }

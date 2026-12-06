@@ -1,6 +1,348 @@
 {
   "metas": [
     {
+      "id": "tt0311594",
+      "type": "movie",
+      "name": "Nuvvu Naaku Nachav",
+      "poster": "https://images.justwatch.com/poster/323373026/s718/nuvvu-naaku-nachchav.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001",
+      "imdbRating": "8.8",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama",
+        "Kids & Family",
+        "Romance"
+      ],
+      "description": "★ Reddit: 9.2/10 | Mom Fit: 9.7/10\n🔊 Telugu Audio | 📺 JioHotstar, Vi Movies & TV\n💬 Venkatesh & Trivikram's legendary Telugu family comedy masterpiece—every single dialogue is iconic, clean, and endlessly rewatchable!\n\nVenky and Nandini's relationship changes from mere friendship to something that is more romantic. However, love only blossoms between the two after Nandini's marriage is fixed elsewhere.",
+      "runtime": "180 min"
+    },
+    {
+      "id": "tt4849438",
+      "type": "movie",
+      "name": "Bāhubali 2: The Conclusion",
+      "poster": "https://images.justwatch.com/poster/205085390/s718/baahubali-2-the-conclusion.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.2",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "description": "★ Reddit: 9.3/10 | Mom Fit: 9.6/10\n🔊 Telugu Audio | 📺 JioHotstar, Netflix, SonyLIV\n💬 S. S. Rajamouli's crown jewel—the grand, emotional, goosebump-inducing Telugu epic that united every Indian household!\n\nWhen Mahendra, the son of Bāhubali, learns about his heritage, he begins to look for answers. His story is juxtaposed with past events that unfolded in the Mahishmati Kingdom.",
+      "runtime": "167 min"
+    },
+    {
+      "id": "tt13349716",
+      "type": "movie",
+      "name": "Shyam Singha Roy",
+      "poster": "https://images.justwatch.com/poster/267208424/s718/shyam-singha-roy.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.6",
+      "genres": [
+        "Telugu",
+        "Drama",
+        "Fantasy",
+        "Mystery & Thriller",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 8.7/10\n🔊 Telugu Audio | 📺 Netflix\n💬 Nani & Sai Pallavi shine in this sweeping, emotionally rich Kolkata reincarnation drama on Netflix.\n\nA young filmmaker is in a soup right when he’s about to find his footing in the film industry. When he sets out to find an answer, turns out it’s in the past.",
+      "runtime": "157 min"
+    },
+    {
+      "id": "tt8590896",
+      "type": "movie",
+      "name": "Geetha Govindam",
+      "poster": "https://images.justwatch.com/poster/321539321/s718/geetha-govindam.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "7.7",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 9.0/10\n🔊 Telugu Audio | 📺 JioHotstar, Vi Movies & TV, ZEE5\n💬 Vijay Deverakonda & Rashmika Mandanna's breezy, super-charming Telugu romantic comedy packed with hilarious misunderstandings and hit songs.\n\nVijay Govind, a young college lecturer who dreams of marriage falls for Geetha, a level-headed woman who's wary of strangers and isn't easy to convince. While things seem to go smoothly, Vijay makes a terrible mistake which not only derails any hope for his love story, but also potential repercussions with his family.",
+      "runtime": "148 min"
+    },
+    {
+      "id": "tt2926068",
+      "type": "movie",
+      "name": "Manam",
+      "poster": "https://images.justwatch.com/poster/339953769/s718/manam.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "8.0",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Kids & Family"
+      ],
+      "description": "★ Reddit: 8.8/10 | Mom Fit: 9.6/10\n🔊 Telugu Audio | 📺 JioHotstar, Sun NXT, ZEE5\n💬 Three generations of the Akkineni family sparkle in this magical, tear-jerking, hilarious Telugu reincarnation family classic.\n\nA married couple die in an accident, leaving behind a son. As he grows up and becomes successful, he comes across reincarnations of his father and mother as youngsters, and vows to bring them back together.",
+      "runtime": "163 min"
+    },
+    {
+      "id": "tt14915198",
+      "type": "movie",
+      "name": "Bimbisara",
+      "poster": "https://images.justwatch.com/poster/305428630/s718/bimbisara.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "6.8",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "description": "★ Reddit: 7.8/10 | Mom Fit: 8.2/10\n🔊 Telugu • Kannada Audio Available | 📺 ZEE5\n💬 Nandamuri Kalyan Ram's wildly entertaining ancient-king-travels-to-modern-day fantasy action-comedy on ZEE5 (with Kannada audio).\n\nBimbisara is a ruthless emperor of Trigarthala in 500 BC. In unexpected circumstances, Bimbisara travels in time and reaches the current day not knowing that a power-thirsty doctor Subramanya Sastry and Kethu are already waiting for him to come. Bimbisara has to deal with modern day hustle and bustle.",
+      "runtime": "146 min"
+    },
+    {
+      "id": "tt31226981",
+      "type": "movie",
+      "name": "Sankrathiki Vasthunam",
+      "poster": "https://images.justwatch.com/poster/326359444/s718/sankrathiki-vasthunam.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.1",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Comedy"
+      ],
+      "description": "★ Reddit: 7.6/10 | Mom Fit: 9.1/10\n🔊 Telugu • Kannada Audio Available | 📺 Prime Video, Ultraplaybox, Vi Movies & TV\n💬 r/tollywood's runaway Sankranti family blockbuster—reviewers say their parents laughed till they cried at Venkatesh's clean comedy chaos.\n\nAn ex-cop's attempt to rescue a key figure becomes a hilarious juggling act between his wife and former lover.",
+      "runtime": "160 min"
+    },
+    {
+      "id": "tt13528564",
+      "type": "movie",
+      "name": "Ante... Sundaraniki!",
+      "poster": "https://images.justwatch.com/poster/321381229/s718/ante-sundharaniki.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.6",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Kids & Family",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.5/10 | Mom Fit: 9.2/10\n🔊 Telugu Audio | 📺 Netflix\n💬 Nani & Nazriya Nazim are pure magic in Vivek Athreya's clever, clean, laugh-out-loud interfaith family comedy on Netflix.\n\nA man from a Brahmin family falls in love with a Christian girl. In order to convince their parents, they say contrasting lies which complicates the situation and leads to a comedy of errors.",
+      "runtime": "173 min"
+    },
+    {
+      "id": "tt33291871",
+      "type": "movie",
+      "name": "Mathu Vadalara 2",
+      "poster": "https://images.justwatch.com/poster/320026808/s718/mathu-vadalara-2.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.0",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Comedy",
+        "Crime",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.5/10 | Mom Fit: 8.5/10\n🔊 Telugu • Kannada Audio Available | 📺 Netflix\n💬 r/tollywood raves over Satya's nonstop comic riot in this clever, wildly funny crime-comedy sequel streaming on Netflix.\n\nBabu and Yesu, former delivery agents, embark on a thrilling mission as special agents, facing extraordinary challenges with humor, surprises, and nonstop excitement.",
+      "runtime": "139 min"
+    },
+    {
+      "id": "tt15433956",
+      "type": "movie",
+      "name": "Hanu-Man",
+      "poster": "https://images.justwatch.com/poster/302388715/s718/hanu-man.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.7",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "description": "★ Reddit: 8.5/10 | Mom Fit: 9.1/10\n🔊 Telugu Audio | 📺 JioHotstar, Vi Movies & TV, ZEE5\n💬 r/tollywood gave standing ovations to Teja Sajja's charming village superhero adventure—crisp humor and an electrifying devotional climax.\n\nIn a small village, Hanumanthu, a petty thief, finds a mysterious gem, that gives him god-like powers. Will he succeed in keeping these powers from falling into the wrong hands and save his village?",
+      "runtime": "159 min"
+    },
+    {
+      "id": "tt37895011",
+      "type": "movie",
+      "name": "Rao Bahadur",
+      "poster": "https://images.justwatch.com/poster/341437868/s718/rao-bahadur.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
+      "genres": [
+        "Telugu",
+        "Drama",
+        "Horror",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.8/10 | Mom Fit: 7.3/10\n🔊 Telugu • Kannada Audio Available | 📺 Netflix\n💬 r/tollywood praises Venkatesh Maha & Satyadev's ambitious aristocratic mystery for clever writing and a jaw-dropping final 30-minute reveal.\n\nSet against the backdrop of a fading aristocracy, Made in Telugu, for the world. Remember: Doubt is a Demon.",
+      "runtime": "145 min"
+    },
+    {
+      "id": "tt11306376",
+      "type": "movie",
+      "name": "Jathi Ratnalu",
+      "poster": "https://images.justwatch.com/poster/242702785/s718/jaathi-ratnalu.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.4",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Crime"
+      ],
+      "description": "★ Reddit: 8.4/10 | Mom Fit: 9.1/10\n🔊 Telugu Audio | 📺 Amazon MX Player, Amazon Prime Video Free, MX Player\n💬 Naveen Polishetty & his goofy friends deliver pure, stress-busting, clean comedy mayhem in this runaway Telugu laugh riot.\n\nThree young men leave their village to find decent jobs in the city. However, they find themselves in a pickle when a minister blackmails them for a lost mobile phone.",
+      "runtime": "148 min"
+    },
+    {
+      "id": "tt14554338",
+      "type": "movie",
+      "name": "Cinema Bandi",
+      "poster": "https://images.justwatch.com/poster/251021093/s718/cinema-bandi.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.8",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.8/10 | Mom Fit: 9.5/10\n🔊 Telugu Audio | 📺 Netflix\n💬 A struggling auto driver finds a pricey camera and ropes his whole village into making a movie—Netflix's most heartwarming, hilarious Telugu gem!\n\nA struggling rickshaw driver’s life takes a rollicking turn when he comes upon an expensive camera and decides to make a film with his fellow villagers.",
+      "runtime": "98 min"
+    },
+    {
+      "id": "tt3142764",
+      "type": "movie",
+      "name": "Race Gurram",
+      "poster": "https://images.justwatch.com/poster/338424033/s718/race-gurram.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "7.3",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Comedy"
+      ],
+      "description": "★ Reddit: 8.1/10 | Mom Fit: 8.8/10\n🔊 Telugu Audio | 📺 ShemarooMe, SonyLIV, Sun NXT\n💬 Allu Arjun & Brahmanandam's iconic Kill Bill Pandey climax makes this colorful Telugu action-comedy an unstoppable family laugh riot.\n\nRam and Lakshman, aka Lucky, are brothers who are polar opposites in nature. Their mother wishes to see them united.",
+      "runtime": "162 min"
+    },
+    {
+      "id": "tt15341106",
+      "type": "movie",
+      "name": "Writer Padmabhushan",
+      "poster": "https://images.justwatch.com/poster/303881101/s718/writer-padmabhushan.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.5",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama",
+        "Kids & Family"
+      ],
+      "description": "★ Reddit: 8.0/10 | Mom Fit: 8.9/10\n🔊 Telugu Audio | 📺 Vi Movies & TV, ZEE5\n💬 Suhas stars in this sweet, clean Vijayawada family comedy-drama praised on r/tollywood for its warm parents-son bond and lovely surprise.\n\nPadmabhushan, a 25-year-old aspiring writer based out of Vijayawada and his middle class family, hopes to achieve greatness one day, or at least fame. When he falls for someone who loves his work, there comes a twist in the tale.",
+      "runtime": "123 min"
+    },
+    {
+      "id": "tt7465992",
+      "type": "movie",
+      "name": "Mahanati",
+      "poster": "https://images.justwatch.com/poster/271062680/s718/mahanati.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.4",
+      "genres": [
+        "Telugu",
+        "Drama",
+        "History"
+      ],
+      "description": "★ Reddit: 9.1/10 | Mom Fit: 9.6/10\n🔊 Telugu Audio | 📺 Prime Video\n💬 Keerthy Suresh's National Award-winning tribute to legendary actress Savitri—gorgeous, deeply moving, and an absolute must-watch for Mom!\n\nMahanati depicts the life and career of one of Telugu cinema's greatest and most iconic starlets, the first Indian female super star, Savitri.",
+      "runtime": "176 min"
+    },
+    {
+      "id": "tt15373594",
+      "type": "movie",
+      "name": "Ashoka Vanamlo Arjuna Kalyanam",
+      "poster": "https://images.justwatch.com/poster/320693790/s718/ashoka-vanamlo-arjuna-kalyanam.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.4",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.0/10 | Mom Fit: 8.9/10\n🔊 Telugu Audio | 📺 Prime Video, aha\n💬 Vishwak Sen's charming, clean comedy-drama about a 34-year-old bachelor stuck in a quirky lockdown engagement—relatable, witty, and warm.\n\nArjun, a 34-year-old Bachelor, who is constantly pestered by society about him being unmarried. Does he get married? How does he overcome the pesters in the life?",
+      "background": "https://live.metahub.space/background/medium/tt15373594/img",
+      "runtime": "149 min"
+    },
+    {
+      "id": "tt9742334",
+      "type": "movie",
+      "name": "Brochevarevarura",
+      "poster": "https://images.justwatch.com/poster/219320302/s718/brochevarevaru-ra.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.0",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Crime",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.7/10 | Mom Fit: 9.1/10\n🔊 Telugu Audio | 📺 Prime Video\n💬 Sree Vishnu, Nivetha Thomas & Satya deliver one of Telugu cinema's cleverest, funniest, clean comedy-of-errors thrillers!\n\nThis is the story of 'R3 batch' consisting of Rocky, Rambo and Rahul, three friends who keep failing every year and are stuck with studying inter.",
+      "runtime": "138 min"
+    },
+    {
+      "id": "tt26699538",
+      "type": "movie",
+      "name": "Samajavaragamana",
+      "poster": "https://images.justwatch.com/poster/330253247/s718/samajavaragamana.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.4",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama",
+        "Kids & Family",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 9.2/10\n🔊 Telugu Audio | 📺 Prime Video, aha\n💬 One of Telugu cinema's cleanest laugh-out-loud family comedies—hilarious middle-class banter with zero vulgarity.\n\nA lifelong university student struggling to pass his exams enlists the help of his son and his lovestruck friend. Hijinks ensue amidst blossoming love and comic bust-ups.",
+      "runtime": "140 min"
+    },
+    {
+      "id": "tt9537292",
+      "type": "movie",
+      "name": "Ala Vaikunthapurramuloo",
+      "poster": "https://images.justwatch.com/poster/347885603/s718/ala-vaikunthapurramuloo.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "7.3",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.3/10 | Mom Fit: 9.3/10\n🔊 Telugu Audio | 📺 Goldmines Play, Sun NXT\n💬 Allu Arjun & Trivikram's joyous, colorful family entertainer packed with breezy humor, heartwarming family drama, and iconic songs.\n\nAfter growing up enduring criticism from his father, a young man finds his world shaken upon learning he was switched at birth with a millionaire's son.",
+      "runtime": "165 min"
+    },
+    {
       "id": "tt5824826",
       "type": "movie",
       "name": "Pelli Choopulu",
@@ -16,6 +358,88 @@
       ],
       "description": "★ Reddit: 8.9/10 | Mom Fit: 9.3/10\n🔊 Telugu Audio | 📺 Sun NXT, Vi Movies & TV\n💬 Adored on Reddit as a breezy, feel-good Telugu classic. Packed with clean, genuinely funny banter, charming leads, and a heartwarming story Mom will love.\n\nFed up with his carefree attitude, Prasanth's father fixes his marriage to make him responsible. However, meeting an ambitious girl changes his life for the better.",
       "runtime": "124 min"
+    },
+    {
+      "id": "tt2631186",
+      "type": "movie",
+      "name": "Bāhubali: The Beginning",
+      "poster": "https://images.justwatch.com/poster/37674527/s718/baahubali-the-beginning.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.0",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Drama"
+      ],
+      "description": "★ Reddit: 9.0/10 | Mom Fit: 9.4/10\n🔊 Telugu Audio | 📺 JioHotstar, Netflix, SonyLIV\n💬 S. S. Rajamouli's awe-inspiring mythological kingdom epic—unforgettable visuals, towering drama, and pure big-screen magic at home.\n\nThe young Shivudu is left as a foundling in a small village by his mother. By the time he’s grown up, it has become apparent that he possesses exceptional gifts. He meets the beautiful warrior princess Avanthika and learns that her queen has been held captive for the last 25 years. Shividu sets off to rescue her, discovering his own origins in the process.",
+      "runtime": "158 min"
+    },
+    {
+      "id": "tt26690825",
+      "type": "movie",
+      "name": "Balagam",
+      "poster": "https://images.justwatch.com/poster/320896876/s718/balagam.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.9",
+      "genres": [
+        "Telugu",
+        "Drama",
+        "Kids & Family"
+      ],
+      "description": "★ Reddit: 8.8/10 | Mom Fit: 9.5/10\n🔊 Telugu • Kannada Audio Available | 📺 Prime Video, Sun NXT\n💬 Beloved across Telugu Reddit—a deeply authentic, funny, and tear-jerking Telangana family drama about bonds that heal after a patriarch's passing.\n\nA boisterous, bawdy, meddling village patriarch Komurayya’s death just before the engagement changes the course of  his grandson Saayilu's life and the other family members, rattling some skeletons in the closet, exposing the rifts present within the family, causing bigger sociological calamities in the small village.",
+      "runtime": "131 min"
+    },
+    {
+      "id": "tt8948790",
+      "type": "movie",
+      "name": "Jersey",
+      "poster": "https://images.justwatch.com/poster/125540483/s718/jersey.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.5",
+      "genres": [
+        "Telugu",
+        "Drama",
+        "Sport"
+      ],
+      "description": "★ Reddit: 9.0/10 | Mom Fit: 9.0/10\n🔊 Telugu • Kannada Audio Available | 📺 JioHotstar, Sun NXT, Vi Movies & TV\n💬 Reddit considers it one of Telugu cinema's finest emotional dramas. Nani's heartfelt performance and the deeply touching father-son bond make it an incredible watch for Mom.\n\nAfter his career fails to take off, a gifted cricketer in his mid-thirties decides that he’s not ready to give up quite yet.",
+      "runtime": "160 min"
+    },
+    {
+      "id": "tt37962245",
+      "type": "movie",
+      "name": "Little Hearts",
+      "poster": "https://images.justwatch.com/poster/344535482/s718/little-hearts-2025.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.6",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 8.5/10\n🔊 Telugu • Kannada Audio Available | 📺 Netflix\n💬 r/tollywood calls Little Hearts a nonstop laughter riot from start to finish—breezy, charming teen rom-com with catchy songs on Netflix.\n\nAkhil, when failed in EAMCET exam, is forced into long-term coaching after heartbreak teaches him the difference between true and shallow love. At the center, he meets Katyayani and falls for her, only to be rejected for a strange reason. Determined not to lose her, his humorous and transformative journey to win her heart becomes the soul of the story.",
+      "runtime": "128 min"
+    },
+    {
+      "id": "tt7758160",
+      "type": "movie",
+      "name": "Goodachari",
+      "poster": "https://images.justwatch.com/poster/343825571/s718/goodachari.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "7.8",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Crime",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.5/10 | Mom Fit: 8.5/10\n🔊 Telugu Audio | 📺 Prime Video\n💬 Adivi Sesh's slick, tightly plotted Indian spy thriller—smart twists, crisp action, and high entertainment value without over-the-top fluff.\n\nGopi, is the son of an ex-RAW agent Raghuveer. Brought up by his uncle Sathya, he wants to be an agent just like his father and uncle. But Satya wants him to lead a normal life and not be killed like his father was. What happens in Gopi’s life that turns everything upside down?",
+      "runtime": "147 min"
     },
     {
       "id": "tt10214826",
@@ -35,20 +459,126 @@
       "runtime": "148 min"
     },
     {
-      "id": "tt8948790",
+      "id": "tt14176094",
       "type": "movie",
-      "name": "Jersey",
-      "poster": "https://images.justwatch.com/poster/125540483/s718/jersey.jpg",
+      "name": "Drushyam 2",
+      "poster": "https://images.justwatch.com/poster/321391030/s718/drushyam-2.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "8.5",
+      "releaseInfo": "2021",
+      "imdbRating": "8.1",
       "genres": [
         "Telugu",
+        "Crime",
         "Drama",
-        "Sport"
+        "Mystery & Thriller"
       ],
-      "description": "★ Reddit: 9.0/10 | Mom Fit: 9.0/10\n🔊 Telugu • Kannada Audio Available | 📺 JioHotstar, Sun NXT, Vi Movies & TV\n💬 Reddit considers it one of Telugu cinema's finest emotional dramas. Nani's heartfelt performance and the deeply touching father-son bond make it an incredible watch for Mom.\n\nAfter his career fails to take off, a gifted cricketer in his mid-thirties decides that he’s not ready to give up quite yet.",
-      "runtime": "160 min"
+      "description": "★ Reddit: 8.5/10 | Mom Fit: 9.1/10\n🔊 Telugu Audio | 📺 Amazon Prime Video Free\n💬 Venkatesh returns as Rambabu in this taut, brilliantly plotted family suspense sequel that keeps you guessing right up to the final frame.\n\nSecrets from the past are brought to light due to an unexpected turn of events. Can Rambabu save his family this time?",
+      "background": "https://images.metahub.space/background/medium/tt14176094/img",
+      "runtime": "155 min"
+    },
+    {
+      "id": "tt13664684",
+      "type": "movie",
+      "name": "Karthikeya 2",
+      "poster": "https://images.justwatch.com/poster/275566972/s718/karthikeya-2.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.8",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Fantasy",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.1/10 | Mom Fit: 8.8/10\n🔊 Telugu Audio | 📺 Prime Video, Ultraplaybox, ZEE5\n💬 Nikhil Siddhartha & Anupam Kher headline a fast-paced, devotional mythological treasure-hunt adventure that families adored across India.\n\nBefore the Kalyug begins, Lord Krishna hands over an anklet that holds the answer to all of world’s miseries. Years later a doctor finds himself in the thick of things when the pursuit for the anklet carries on. A doctor with a curious mind, Karthikeya, aka Karthik, believes in pursuing the truth. The quest leads Karthik to discover the power of the ancient Indian belief system and the essence of Krishna.",
+      "runtime": "145 min"
+    },
+    {
+      "id": "tt33307144",
+      "type": "movie",
+      "name": "Court: State vs. A Nobody",
+      "poster": "https://images.justwatch.com/poster/324518009/s718/court-state-vs-a-nobody.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.9",
+      "genres": [
+        "Telugu",
+        "Crime",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.4/10 | Mom Fit: 8.5/10\n🔊 Telugu • Kannada Audio Available | 📺 Netflix\n💬 r/tollywood praises Priyadarshi & Sivaji in this riveting Telugu courtroom drama on Netflix that keeps you rooting fiercely for justice.\n\nA passionate defense attorney fights against prejudice and corruption in the justice system while representing a teenage client wrongly presumed guilty of a serious crime.",
+      "runtime": "155 min"
+    },
+    {
+      "id": "tt34376523",
+      "type": "movie",
+      "name": "Subham",
+      "poster": "https://images.justwatch.com/poster/331950985/s718/subham.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.0",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Horror"
+      ],
+      "description": "★ Reddit: 7.9/10 | Mom Fit: 8.9/10\n🔊 Telugu • Kannada Audio Available | 📺 JioHotstar\n💬 From Cinema Bandi's director, r/tollywood viewers took their moms to this hilarious soap-opera possession horror-comedy and loved every bit.\n\nSet in the early 2000s, in the pre-internet days of coastal Bheemili, A group of married men band together to find solutions, after their wives get possessed while watching a cable TV soap opera serial.",
+      "runtime": "123 min"
+    },
+    {
+      "id": "tt15891388",
+      "type": "movie",
+      "name": "Miss. Shetty Mr. Polishetty",
+      "poster": "https://images.justwatch.com/poster/306535679/s718/miss-shetty-mr-polishetty.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "6.9",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama",
+        "Mystery & Thriller",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.3/10 | Mom Fit: 9.1/10\n🔊 Telugu • Kannada Audio Available | 📺 Netflix\n💬 r/tollywood hails Naveen Polishetty & Anushka Shetty's Netflix comedy as 2023's funniest Telugu rom-com—clean laughs and genuine emotional connect.\n\nMiss Shetty is a feminist living in London and wants to be single forever. Mr. Polishetty from Hyderabad in Telangana, India, wants to be in a committed relationship. The two appear to be in different stages of life but somehow connect.",
+      "runtime": "149 min"
+    },
+    {
+      "id": "tt32237111",
+      "type": "movie",
+      "name": "Maa Inti Bangaram",
+      "poster": "https://images.justwatch.com/poster/347676467/s718/maa-inti-bangaram.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Drama",
+        "Kids & Family",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 9.1/10\n🔊 Telugu Audio | 📺 JioHotstar, SonyLIV\n💬 r/tollywood calls Samantha & Nandini Reddy's comeback a refreshing banger with Athadu-style comedy-action that leaves everyone smiling.\n\nThrough both her moments of fear and bravery, a woman discovers that embracing her vulnerabilities is as vital to her inner strength as facing challenges head-on.",
+      "runtime": "158 min"
+    },
+    {
+      "id": "tt30858568",
+      "type": "movie",
+      "name": "Mirai",
+      "poster": "https://images.justwatch.com/poster/336226680/s718/mirayi.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.8",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Fantasy",
+        "Mystery & Thriller",
+        "Science-Fiction"
+      ],
+      "description": "★ Reddit: 7.6/10 | Mom Fit: 8.1/10\n🔊 Telugu • Kannada Audio Available | 📺 JioHotstar\n💬 r/tollywood enjoys Teja Sajja's imaginative mythological fantasy adventure on JioHotstar—well-paced storytelling with crisp visuals.\n\nFollowing the historic Kalinga battle, where King Ashoka of the Maurya dynasty emerged as the winner, he chose to walk the path of peace instead of continuing warfare. Yet, the kingdom appointed nine warriors to protect some ancient scriptures rumored to have the ability to make someone divine or godlike.",
+      "runtime": "166 min"
     },
     {
       "id": "tt8490894",
@@ -65,6 +595,57 @@
       ],
       "description": "★ Reddit: 8.3/10 | Mom Fit: 7.0/10\n🔊 Telugu Audio | 📺 Prime Video\n💬 A modern Telugu cult classic celebrated for its organic humor and witty dialogue. While centered on a boys' drinking trip to Goa, it is lighthearted and consistently funny.\n\nAfter abandoning their college dreams of becoming filmmakers, four childhood friends reunite for a wild trip to Goa that unexpectedly gives them one last shot at making a movie together.",
       "runtime": "140 min"
+    },
+    {
+      "id": "tt10545484",
+      "type": "movie",
+      "name": "Evaru",
+      "poster": "https://images.justwatch.com/poster/269710442/s718/evaru.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.1",
+      "genres": [
+        "Telugu",
+        "Crime",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 8.8/10\n🔊 Telugu Audio | 📺 Amazon Prime Video Free, Prime Video\n💬 Adivi Sesh & Regina Cassandra shine in this razor-sharp, mind-bending murder mystery where every revelation flips the entire story.\n\nWhen a high-ranking police officer is killed by his alleged rape victim, Sub-inspector Vikram Vasudev is entrusted with investigating what seems like an open-and-shut case. However, as he delves deeper, Vikram finds the case spiralling into a dark tale filled with unexpected surprises.",
+      "runtime": "118 min"
+    },
+    {
+      "id": "tt32887285",
+      "type": "movie",
+      "name": "KA",
+      "poster": "https://images.justwatch.com/poster/340974255/s718/ka-2024.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.0",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 8.1/10\n🔊 Telugu Audio | 📺 JioHotstar, Prime Video\n💬 r/tollywood celebrates Kiran Abbavaram's inventive 1970s village mystery for keeping you hooked from frame one to an unforgettable twist climax.\n\nIn a village where the sun sinks below the horizon by 3 PM, darkness creeps in early, bringing with it a chilling wave of inexplicable horrors.",
+      "background": "https://images.metahub.space/background/medium/tt32887285/img",
+      "runtime": "151 min"
+    },
+    {
+      "id": "tt11773456",
+      "type": "movie",
+      "name": "Naandhi",
+      "poster": "https://images.justwatch.com/poster/173451795/s718/naandhi.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.8",
+      "genres": [
+        "Telugu",
+        "Crime",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 8.2/10\n🔊 Telugu • Kannada Audio Available | 📺 Vi Movies & TV\n💬 Allari Naresh's powerful dramatic turn in a gripping courtroom battle for an innocent undertrial prisoner (with Kannada audio).\n\nRevolving around undertrial prisoners who languish in jails while awaiting a judgement, the movie follows Surya Prakash who gets caught in a similar situation while being on trial for the murder of a powerful man.",
+      "background": "https://live.metahub.space/background/medium/tt11773456/img",
+      "runtime": "146 min"
     },
     {
       "id": "tt2258337",
@@ -85,6 +666,58 @@
       "runtime": "145 min"
     },
     {
+      "id": "tt0843326",
+      "type": "movie",
+      "name": "Bommarillu",
+      "poster": "https://images.justwatch.com/poster/320181517/s718/bommarillu.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "8.2",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.9/10 | Mom Fit: 9.6/10\n🔊 Telugu Audio | 📺 Ultraplaybox\n💬 Siddharth, Genelia & Prakash Raj's beloved Telugu family rom-com about a loving but overprotective father—pure warmth, laughs, and heart.\n\nSiddu is the son of an over-protective business man. Every decision of his is made by his father, which leads him into frustration. He half-heartedly agrees to become engaged to a rich man's daughter, but then falls for a middle-class man's daughter called Haasini. The film focuses on his realization that he has to stand on his own and come out of his father's protective shell - and try to succeed in love.",
+      "runtime": "168 min"
+    },
+    {
+      "id": "tt15218638",
+      "type": "movie",
+      "name": "Mathu Vadalara",
+      "poster": "https://images.justwatch.com/poster/250871038/s718/mathu-vadalara.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.2",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Crime",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 8.7/10\n🔊 Telugu Audio | 📺 Prime Video\n💬 A hilarious, fast-paced Telugu dark-comedy mystery where a delivery boy's tiny scam snowballs into wild, laugh-out-loud twists.\n\nBabu is a delivery boy living with his friends Yesu and Abhi. Due to his meagre salary, he decides to quit, but then Yesu gives him an idea. The idea, however, soon spirals out of control and Babu finds himself deep in trouble. Will he survive the circumstances of his own actions?",
+      "runtime": "130 min"
+    },
+    {
+      "id": "tt23846482",
+      "type": "movie",
+      "name": "Kuberaa",
+      "poster": "https://images.justwatch.com/poster/326296885/s718/kubera-2025.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.4",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Crime",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.1/10 | Mom Fit: 8.0/10\n🔊 Telugu • Kannada Audio Available | 📺 Prime Video\n💬 r/tollywood praises Sekhar Kammula's high-stakes thriller—Dhanush delivers a career-best performance alongside Nagarjuna and electric DSP BGM.\n\nA ruthless billionaire, Neeraj, uses beggars as benamis to launder money, with the help of a disgraced civil submit servant, Deepak. One of the beggars, Deva, escapes with ₹10,000 crores and becomes the target of a deadly manhunt. He meets Sameera, who joins him in his mission to use the money to uplift society's poor. With Deepak's help, Deva fights back.",
+      "runtime": "185 min"
+    },
+    {
       "id": "tt7392212",
       "type": "movie",
       "name": "Rangasthalam",
@@ -101,6 +734,90 @@
       "runtime": "179 min"
     },
     {
+      "id": "tt32750432",
+      "type": "movie",
+      "name": "35-Chinna Katha Kaadu",
+      "poster": "https://images.justwatch.com/poster/320478369/s718/35-chinna-katha-kaadu.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.9",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama",
+        "Kids & Family"
+      ],
+      "description": "★ Reddit: 8.7/10 | Mom Fit: 9.5/10\n🔊 Telugu Audio | 📺 Prime Video\n💬 r/tollywood praises Nivetha Thomas's tender, deeply relatable family drama about a mother helping her young son conquer math—pure gold for Mom.\n\nRevolves around a young mother facing challenges when her son fails to secure passing marks, igniting events that test the family's resilience and unity.",
+      "runtime": "145 min"
+    },
+    {
+      "id": "tt25433734",
+      "type": "movie",
+      "name": "Hi Nanna",
+      "poster": "https://images.justwatch.com/poster/311292828/s718/nani30.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.3",
+      "genres": [
+        "Telugu",
+        "Drama",
+        "Kids & Family",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 9.5/10\n🔊 Telugu • Kannada Audio Available | 📺 Netflix\n💬 r/tollywood adores Nani & Mrunal Thakur's deeply moving father-daughter romance on Netflix—top-class performances, soulful music, and pure heart.\n\nSix-year-old Mahi, a spirited child with cystic fibrosis, shares a deep yet complex bond with her father, Viraj, a dedicated single parent and successful fashion photographer. Her curiosity about her absent mother leads to a journey of discovery when she runs away with her loyal dog, Pluto. A chance encounter with a kind woman named Yashna sparks unexpected revelations, intertwining their lives in ways they never anticipated. Set against a backdrop of love, sacrifice, and redemption, Mahi’s story is a heartfelt exploration of family, resilience, and the enduring power of connection.",
+      "runtime": "155 min"
+    },
+    {
+      "id": "tt28820189",
+      "type": "movie",
+      "name": "Mad",
+      "poster": "https://images.justwatch.com/poster/355198766/s718/mad-2023.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.3",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.0/10 | Mom Fit: 8.2/10\n🔊 Telugu • Kannada Audio Available | 📺 Netflix\n💬 Widely praised on Telugu Reddit as a brisk, hilarious engineering-college comedy entertainer on Netflix with great comic timing.\n\nSet in an engineering college and revolves around the antics of the students there, primarily the boys, who get a kick out of torturing the hostel warden.",
+      "runtime": "127 min"
+    },
+    {
+      "id": "tt28359277",
+      "type": "movie",
+      "name": "#AAY",
+      "poster": "https://images.justwatch.com/poster/320444581/s718/aay.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "6.4",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 7.7/10 | Mom Fit: 8.8/10\n🔊 Telugu • Kannada Audio Available | 📺 Netflix\n💬 A breezy, heartwarming Godavari village friendship and romance comedy on Netflix (with Kannada audio)—light, funny, and easygoing.\n\nWhen a man comes home between covid lockdowns, he connects with old friends and falls for a woman who feels influenced by her caste, while finding love.",
+      "runtime": "142 min"
+    },
+    {
+      "id": "tt13249198",
+      "type": "movie",
+      "name": "Raja Raja Chora",
+      "poster": "https://images.justwatch.com/poster/321373153/s718/raja-raja-chora.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.5",
+      "genres": [
+        "Telugu",
+        "Comedy"
+      ],
+      "description": "★ Reddit: 8.1/10 | Mom Fit: 8.5/10\n🔊 Telugu Audio | 📺 JioHotstar, ZEE5\n💬 Sree Vishnu shines as a witty part-time thief in this charming, heartfelt Telugu comedy-drama with a satisfying moral arc.\n\nBhaskar, a Xerox shop helper and a part time burglar, whose greed for better settlement, he resorts to very risky and quick that lead him into trouble. To be with a software engineer he pretends to be a software engineer. One thing leads to another which becomes a cat-mouse chase.",
+      "background": "https://images.metahub.space/background/medium/tt13249198/img",
+      "runtime": "145 min"
+    },
+    {
       "id": "tt8178634",
       "type": "movie",
       "name": "RRR",
@@ -115,24 +832,6 @@
       ],
       "description": "★ Reddit: 8.8/10 | Mom Fit: 8.9/10\n🔊 Telugu • Kannada Audio Available | 📺 Netflix, Vi Movies & TV, ZEE5\n💬 Universally hailed on Reddit for its electrifying emotion, grand spectacle, and heartwarming brotherhood. An unforgettable, high-energy cinematic experience Mom will adore.\n\nA fictional history of two legendary revolutionaries' journey away from home before they began fighting for their country in the 1920s.",
       "runtime": "187 min"
-    },
-    {
-      "id": "tt20850406",
-      "type": "movie",
-      "name": "Sita Ramam",
-      "poster": "https://images.justwatch.com/poster/342113326/s718/sita-ramam.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "8.5",
-      "genres": [
-        "Telugu",
-        "Action & Adventure",
-        "Drama",
-        "History",
-        "Romance"
-      ],
-      "description": "★ Reddit: 8.8/10 | Mom Fit: 9.2/10\n🔊 Telugu • Kannada Audio Available | 📺 Amazon MX Player, Amazon Prime Video Free, JioHotstar\n💬 A clean, poetic Telugu romance framed around delivering a long-lost letter. Reddit adores its sweeping music, charming leads, and emotional twist that leaves viewers deeply moved.\n\nAfreen, a rebellious Pakistani student sets ablaze the car of an Indian in London. Angered Afreen returns to Pakistan to ask for money from her grandfather that she has to pay in a month's time as damages. However, she gets to know that he is no more and the only thing he has left for her is a letter-delivering task, written by Ram to Sita. As Afreen sets out to find Ram, there begins her journey of discovering the secret behind the 20-year-old letter.",
-      "runtime": "158 min"
     }
   ]
 }

@@ -1,6 +1,128 @@
 {
   "metas": [
     {
+      "id": "tt32362695",
+      "type": "movie",
+      "name": "Sarvam Maya",
+      "poster": "https://images.justwatch.com/poster/341348293/s718/sarvam-maya.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.7",
+      "genres": [
+        "Malayalam-Dub",
+        "Comedy",
+        "Fantasy",
+        "Horror",
+        "Kids & Family"
+      ],
+      "description": "★ Reddit: 8.9/10 | Mom Fit: 9.5/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 JioHotstar\n💬 r/MalayalamMovies adores Nivin Pauly's heartwarming comeback—described as 'a warm hug', cute, wholesome, and delightful for the whole family.\n\nA young Hindu priest's peaceful life is disrupted when he meets a spirit. What starts as a supernatural challenge evolves into a profound journey that tests his faith and makes him question everything he knows.",
+      "background": "https://images.metahub.space/background/medium/tt32362695/img",
+      "runtime": "146 min"
+    },
+    {
+      "id": "tt37541677",
+      "type": "movie",
+      "name": "Bharathanyam 2 Mohiniyattam",
+      "poster": "https://images.justwatch.com/poster/344147649/s718/mohiniyattam-2026.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "genres": [
+        "Malayalam-Dub",
+        "Comedy",
+        "Crime",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.3/10 | Mom Fit: 8.7/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 Netflix\n💬 r/MalayalamMovies calls this Netflix comedy-thriller one of 2026's funniest Malayalam watches—packed with laughs and chaotic family secrets.\n\nA family's trip to settle affairs for their late father's second family spirals into chaos when buried secrets emerge, forcing them into a dangerous cover-up that tests their bonds and morality as they fight to protect their future.",
+      "runtime": "145 min"
+    },
+    {
+      "id": "tt31969600",
+      "type": "movie",
+      "name": "Thudarum",
+      "poster": "https://images.justwatch.com/poster/322477197/s718/thudarum.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.5",
+      "genres": [
+        "Malayalam-Dub",
+        "Action & Adventure",
+        "Crime",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.9/10 | Mom Fit: 8.7/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 JioHotstar\n💬 r/MalayalamMovies raves over Mohanlal's finest in years—a masterly blend of warm family comedy, raw emotion, and gripping thriller twists.\n\nIn the quiet hill town of Ranni, humble taxi driver Shanmughan treasures one thing above all - his aging Ambassador car. When fate puts him to the test, he must prove just how far he'll go for what he holds dear.",
+      "background": "https://images.metahub.space/background/medium/tt31969600/img",
+      "runtime": "163 min"
+    },
+    {
+      "id": "tt32919734",
+      "type": "movie",
+      "name": "Padakkalam",
+      "poster": "https://images.justwatch.com/poster/357714234/s718/padakkalam.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.2",
+      "genres": [
+        "Malayalam-Dub",
+        "Comedy",
+        "Fantasy"
+      ],
+      "description": "★ Reddit: 8.5/10 | Mom Fit: 9.0/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 JioHotstar\n💬 r/MalayalamMovies laughs nonstop at this clean, cringe-free supernatural campus comedy starring Suraj & Sharafudheen—pure fun.\n\nFour nerdy comic book enthusiasts find themselves in an unexpected adventure when their school's charming new professor turns their academic world upside down with supernatural events.",
+      "background": "https://images.metahub.space/background/medium/tt32919734/img",
+      "runtime": "124 min"
+    },
+    {
+      "id": "tt30089457",
+      "type": "movie",
+      "name": "Ponman",
+      "poster": "https://images.justwatch.com/poster/327295868/s718/ponman.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.5",
+      "genres": [
+        "Malayalam-Dub",
+        "Comedy",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.7/10 | Mom Fit: 8.5/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 JioHotstar\n💬 r/MalayalamMovies crowns Basil Joseph's crisp wedding-gold thriller one of 2025's best—superb acting, rising tension, and sharp writing.\n\nGold dealer Ajesh lends precious sovereigns for a village wedding, but finds himself in danger when the bride's criminal husband schemes to keep the gold and silence him forever.",
+      "background": "https://images.metahub.space/background/medium/tt30089457/img",
+      "runtime": "125 min"
+    },
+    {
+      "id": "tt10534500",
+      "type": "movie",
+      "name": "#Home",
+      "poster": "https://images.justwatch.com/poster/250233762/s718/home-2021.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.7",
+      "genres": [
+        "Malayalam-Dub",
+        "Drama",
+        "Kids & Family"
+      ],
+      "description": "★ Reddit: 9.1/10 | Mom Fit: 9.8/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 Prime Video\n💬 Indrans gives an all-time great performance as a gentle, tech-shy dad trying to reconnect with his sons—streaming with Kannada audio on Prime Video!\n\nThe humble, technology-challenged Oliver Twist struggles to keep close with his sons as they grow up and become active on social media.",
+      "runtime": "162 min"
+    },
+    {
+      "id": "tt32495687",
+      "type": "movie",
+      "name": "Sookshmadarshini",
+      "poster": "https://images.justwatch.com/poster/322846131/s718/sookshma-darshini.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.7",
+      "genres": [
+        "Malayalam-Dub",
+        "Comedy",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.5/10 | Mom Fit: 8.8/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 JioHotstar, Vi Movies & TV, aha\n💬 r/MalayalamMovies loves Nazriya & Basil Joseph's playful Rear-Window neighborhood mystery on JioHotstar—rewatchable, witty, and twisty.\n\nManuel returns with his mother to their former home in a middle-class neighbourhood. Suspicious of his intentions, Priyadarshini and her friends begin gathering clues, convinced he may be hiding something sinister.",
+      "runtime": "142 min"
+    },
+    {
       "id": "tt37535100",
       "type": "movie",
       "name": "Bethlehem Kudumba Unit",
@@ -16,6 +138,156 @@
       ],
       "description": "★ Reddit: 7.2/10 | Mom Fit: 8.2/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 JioHotstar\n💬 Reddit compares it fondly to Premalu as a breezy Girish AD rom-com, though slightly less memorable. Clean humor, warm family vibes, and Kannada audio make it a pleasant living-room pick.\n\nAshley's homecoming from abroad takes an emotional turn when a wedding next door stirs memories of her first love, Justin.",
       "runtime": "156 min"
+    },
+    {
+      "id": "tt29470244",
+      "type": "movie",
+      "name": "Vaazha",
+      "poster": "https://images.justwatch.com/poster/320974724/s718/vaazha.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.4",
+      "genres": [
+        "Malayalam-Dub",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.1/10 | Mom Fit: 9.0/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 JioHotstar\n💬 A hugely relatable, laugh-and-cry Malayalam comedy-drama on JioHotstar (with Kannada audio) about five 'backbencher' friends and their anxious parents.\n\nFour friends deemed 'losers' face immense pressure from parents and society upon entering adulthood. Their emotional tale sees them embark on a journey of self-discovery and acceptance, where love ultimately triumphs over judgment.",
+      "runtime": "125 min"
+    },
+    {
+      "id": "tt25400540",
+      "type": "movie",
+      "name": "Guruvayoor Ambalanadayil",
+      "poster": "https://images.justwatch.com/poster/316149824/s718/guruvayoor-ambalanadayil.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "6.7",
+      "genres": [
+        "Malayalam-Dub",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 7.8/10 | Mom Fit: 9.2/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 JioHotstar, Vi Movies & TV\n💬 Prithviraj & Basil Joseph ignite nonstop wedding-day comedy chaos in this joyous, clean JioHotstar crowd-pleaser (with Kannada audio)!\n\nA young man never wanted to marry because his girlfriend married someone else. Five years later, he was all set to get married. But a discovery about his bride's extended family forces him to reconsider? Will he marry her?",
+      "background": "https://images.metahub.space/background/medium/tt25400540/img",
+      "runtime": "132 min"
+    },
+    {
+      "id": "tt7268738",
+      "type": "movie",
+      "name": "Minnal Murali",
+      "poster": "https://images.justwatch.com/poster/256820968/s718/minnal-murali.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.8",
+      "genres": [
+        "Malayalam-Dub",
+        "Action & Adventure",
+        "Comedy",
+        "Drama",
+        "Fantasy"
+      ],
+      "description": "★ Reddit: 8.8/10 | Mom Fit: 9.2/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 Netflix\n💬 Tovino Thomas stars in India's most lovable small-town superhero action-comedy on Netflix (with Kannada audio)—funny, rooted, and super entertaining!\n\nA tailor gains special powers after being struck by lightning but must take down an unexpected foe if he is to become the superhero his hometown in Kerala needs.",
+      "runtime": "158 min"
+    },
+    {
+      "id": "tt38990864",
+      "type": "movie",
+      "name": "Dhoomakethu",
+      "poster": "https://images.justwatch.com/poster/356113629/s718/dhoomakethu.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "genres": [
+        "Malayalam-Dub",
+        "Comedy",
+        "Fantasy",
+        "Science-Fiction"
+      ],
+      "description": "★ Reddit: 7.4/10 | Mom Fit: 7.8/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 Netflix\n💬 r/MalayalamMovies calls this wedding-morning time-loop sci-fi comedy on Netflix a fun, breezy watch with playful twists.\n\nOn the morning of his wedding, 36-year-old Kuttan wakes from a disturbing dream about his own death. As the day unfolds, familiar moments begin to repeat, and reality becomes increasingly difficult to distinguish from memory. Realising that something is terribly wrong, Kuttan races to uncover the truth before the day repeats itself.",
+      "runtime": "122 min"
+    },
+    {
+      "id": "tt12091980",
+      "type": "movie",
+      "name": "Thinkalazhcha Nishchayam",
+      "poster": "https://images.justwatch.com/poster/320731386/s718/thinkalazhcha-nishchayam.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.7",
+      "genres": [
+        "Malayalam-Dub",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 9.2/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 SonyLIV, Vi Movies & TV\n💬 A sparkling North Kerala engagement-eve family comedy on SonyLIV (with Kannada audio)—packed with sharp humor and endearing family chaos.\n\nSet in Kanhangad, a modest town in North Kerala, arrangements are underway for Vijayan's second daughter, Suja's engagement. On what should be a perfect ceremony, the bride is having second thoughts, her father is in a financial mess, and as members of their family arrive one by one, family secrets start to surface. Set within the two days preceding the ceremony, the entire film happens in and around Vijayan's house.",
+      "runtime": "107 min"
+    },
+    {
+      "id": "tt11410312",
+      "type": "movie",
+      "name": "Falimy",
+      "poster": "https://images.justwatch.com/poster/309395361/s718/falimy.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.3",
+      "genres": [
+        "Malayalam-Dub",
+        "Comedy",
+        "Drama",
+        "Kids & Family"
+      ],
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 9.1/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 JioHotstar\n💬 Basil Joseph's chaotic, laugh-out-loud dysfunctional family pilgrimage to Varanasi—streaming with Kannada audio on JioHotstar, pure Mom gold.\n\nDuring a dysfunctional family's chaotic pilgrimage to a spiritual shrine, their elderly patriarch goes missing.",
+      "runtime": "125 min"
+    },
+    {
+      "id": "tt29274198",
+      "type": "movie",
+      "name": "Nunakkuzhi",
+      "poster": "https://images.justwatch.com/poster/320737150/s718/nunakuzhi.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "6.8",
+      "genres": [
+        "Malayalam-Dub",
+        "Comedy",
+        "Crime"
+      ],
+      "description": "★ Reddit: 7.6/10 | Mom Fit: 8.7/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 Vi Movies & TV, ZEE5\n💬 Jeethu Joseph & Basil Joseph team up for a zippy, laugh-out-loud farce about a missing laptop and escalating white lies (Kannada audio on ZEE5).\n\nEby, an immature managing director desperately trying to retrieve his laptop from an income tax officer, finds himself caught in a web of deceit and his stupid decisions only lead him deeper into trouble.",
+      "runtime": "125 min"
+    },
+    {
+      "id": "tt15422244",
+      "type": "movie",
+      "name": "Saudi Vellakka",
+      "poster": "https://images.justwatch.com/poster/320283070/s718/saudi-vellakka.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.0",
+      "genres": [
+        "Malayalam-Dub",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.5/10 | Mom Fit: 8.8/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 SonyLIV, Vi Movies & TV\n💬 A tender, unforgettable Malayalam courtroom-family gem on SonyLIV (with Kannada audio) anchored by a remarkable grandmother's dignity.\n\nAbhilash Sasidharan receives a summons warrant to appear in court for a case from his childhood. Desperate to learn the truth, he finds a small conflict snowballed into a larger one that changed the lives of everyone involved",
+      "runtime": "146 min"
+    },
+    {
+      "id": "tt13671922",
+      "type": "movie",
+      "name": "Madhuram",
+      "poster": "https://images.justwatch.com/poster/242350645/s718/madhuram-2021.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.6",
+      "genres": [
+        "Malayalam-Dub",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 8.9/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 Hungama Play, SonyLIV, Vi Movies & TV\n💬 Joju George & Shruti Ramachandran shine in this tender, soul-warming story of love and kindness inside a hospital ward (Kannada audio on SonyLIV).\n\nSabu, Thaju, Ravi and others wait for their loved ones to be treated at a government hospital. Despite their sadness about loved ones, they help each other while learning from each other's lives.",
+      "background": "https://images.metahub.space/background/medium/tt13671922/img",
+      "runtime": "122 min"
     }
   ]
 }

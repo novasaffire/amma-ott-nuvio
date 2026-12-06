@@ -43,6 +43,7 @@
       "id": "recent_ott",
       "name": "New on OTT • Reddit Approved",
       "genres": [
+        "Kannada",
         "Telugu",
         "Hindi",
         "Malayalam-Dub",
@@ -53,6 +54,7 @@
           "name": "genre",
           "isRequired": false,
           "options": [
+            "Kannada",
             "Telugu",
             "Hindi",
             "Malayalam-Dub",
@@ -143,6 +145,8 @@
       "genres": [
         "Kannada",
         "Telugu",
+        "Hindi",
+        "Malayalam-Dub",
         "Tamil-Dub"
       ],
       "extra": [
@@ -152,6 +156,8 @@
           "options": [
             "Kannada",
             "Telugu",
+            "Hindi",
+            "Malayalam-Dub",
             "Tamil-Dub"
           ]
         }

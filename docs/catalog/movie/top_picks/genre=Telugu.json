@@ -1,29 +1,82 @@
 {
   "metas": [
     {
-      "id": "tt37645628",
+      "id": "tt32237111",
       "type": "movie",
-      "name": "Garividi Lakshmi",
-      "poster": "https://images.justwatch.com/poster/358231360/s718/garividi-lakshmi.jpg",
+      "name": "Maa Inti Bangaram",
+      "poster": "https://images.justwatch.com/poster/347676467/s718/maa-inti-bangaram.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "8.1",
+      "imdbRating": "7.3",
       "genres": [
         "Telugu",
+        "Action & Adventure",
         "Drama",
         "Kids & Family",
-        "Music & Musical"
+        "Mystery & Thriller"
       ],
-      "description": "★ Reddit: 6.8/10 | Mom Fit: 7.8/10\n🔊 Telugu • Kannada Audio Available | 📺 Prime Video\n💬 Reddit buzz is very thin beyond song and cast reveals, so consensus is limited. On paper, this clean folk-singer biopic with Kannada audio looks heartwarming and family-friendly.\n\nThe life of Garividi Lakshmi, a legendary folk singer from Andhra Pradesh who performed Burrakatha and transformed the traditional art form into a movement, winning thousands of hearts with her songs.",
-      "runtime": "150 min"
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 9.1/10\n🔊 Telugu Audio | 📺 JioHotstar, SonyLIV\n💬 r/tollywood calls Samantha & Nandini Reddy's comeback a refreshing banger with Athadu-style comedy-action that leaves everyone smiling.\n\nThrough both her moments of fear and bravery, a woman discovers that embracing her vulnerabilities is as vital to her inner strength as facing challenges head-on.",
+      "runtime": "158 min"
     },
     {
-      "id": "tt5824826",
+      "id": "tt39533190",
       "type": "movie",
-      "name": "Pelli Choopulu",
-      "poster": "https://images.justwatch.com/poster/332397071/s718/pellichoopulu.jpg",
+      "name": "Sing Geetham",
+      "poster": "https://images.justwatch.com/poster/347368293/s718/sing-geetham-2026.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2016",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Music & Musical"
+      ],
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 8.8/10\n🔊 Telugu • Kannada Audio Available | 📺 Netflix\n💬 r/tollywood showers rare unanimous praise on Singeetam Srinivasa Rao & Nag Ashwin's imaginative musical comedy—funny, fresh, and touching.\n\nIn an isolated village, young Prathap seeks opportunity but enters a world of deception. Drawn into uncontrollable forces, he's caught between progress and preservation, testing his beliefs and purpose.",
+      "runtime": "137 min"
+    },
+    {
+      "id": "tt0311594",
+      "type": "movie",
+      "name": "Nuvvu Naaku Nachav",
+      "poster": "https://images.justwatch.com/poster/323373026/s718/nuvvu-naaku-nachchav.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001",
+      "imdbRating": "8.8",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama",
+        "Kids & Family",
+        "Romance"
+      ],
+      "description": "★ Reddit: 9.2/10 | Mom Fit: 9.7/10\n🔊 Telugu Audio | 📺 JioHotstar, Vi Movies & TV\n💬 Venkatesh & Trivikram's legendary Telugu family comedy masterpiece—every single dialogue is iconic, clean, and endlessly rewatchable!\n\nVenky and Nandini's relationship changes from mere friendship to something that is more romantic. However, love only blossoms between the two after Nandini's marriage is fixed elsewhere.",
+      "runtime": "180 min"
+    },
+    {
+      "id": "tt14554338",
+      "type": "movie",
+      "name": "Cinema Bandi",
+      "poster": "https://images.justwatch.com/poster/251021093/s718/cinema-bandi.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.8",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.8/10 | Mom Fit: 9.5/10\n🔊 Telugu Audio | 📺 Netflix\n💬 A struggling auto driver finds a pricey camera and ropes his whole village into making a movie—Netflix's most heartwarming, hilarious Telugu gem!\n\nA struggling rickshaw driver’s life takes a rollicking turn when he comes upon an expensive camera and decides to make a film with his fellow villagers.",
+      "runtime": "98 min"
+    },
+    {
+      "id": "tt0843326",
+      "type": "movie",
+      "name": "Bommarillu",
+      "poster": "https://images.justwatch.com/poster/320181517/s718/bommarillu.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
       "imdbRating": "8.2",
       "genres": [
         "Telugu",
@@ -31,24 +84,8 @@
         "Drama",
         "Romance"
       ],
-      "description": "★ Reddit: 8.9/10 | Mom Fit: 9.3/10\n🔊 Telugu Audio | 📺 Sun NXT, Vi Movies & TV\n💬 Adored on Reddit as a breezy, feel-good Telugu classic. Packed with clean, genuinely funny banter, charming leads, and a heartwarming story Mom will love.\n\nFed up with his carefree attitude, Prasanth's father fixes his marriage to make him responsible. However, meeting an ambitious girl changes his life for the better.",
-      "runtime": "124 min"
-    },
-    {
-      "id": "tt8490894",
-      "type": "movie",
-      "name": "Ee Nagaraniki Emaindi?",
-      "poster": "https://images.justwatch.com/poster/306961280/s718/ee-nagaraniki-emaindi.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "8.0",
-      "genres": [
-        "Telugu",
-        "Comedy",
-        "Drama"
-      ],
-      "description": "★ Reddit: 8.3/10 | Mom Fit: 7.0/10\n🔊 Telugu Audio | 📺 Prime Video\n💬 A modern Telugu cult classic celebrated for its organic humor and witty dialogue. While centered on a boys' drinking trip to Goa, it is lighthearted and consistently funny.\n\nAfter abandoning their college dreams of becoming filmmakers, four childhood friends reunite for a wild trip to Goa that unexpectedly gives them one last shot at making a movie together.",
-      "runtime": "140 min"
+      "description": "★ Reddit: 8.9/10 | Mom Fit: 9.6/10\n🔊 Telugu Audio | 📺 Ultraplaybox\n💬 Siddharth, Genelia & Prakash Raj's beloved Telugu family rom-com about a loving but overprotective father—pure warmth, laughs, and heart.\n\nSiddu is the son of an over-protective business man. Every decision of his is made by his father, which leads him into frustration. He half-heartedly agrees to become engaged to a rich man's daughter, but then falls for a middle-class man's daughter called Haasini. The film focuses on his realization that he has to stand on his own and come out of his father's protective shell - and try to succeed in love.",
+      "runtime": "168 min"
     }
   ]
 }

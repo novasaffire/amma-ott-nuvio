@@ -42,7 +42,7 @@
     "use_gemini_search_fallback": false
   },
   "catalogs": {
-    "max_items_per_catalog": 50,
+    "max_items_per_catalog": 200,
     "weekly_shuffle_classics": true,
     "pinned_top_classics_count": 6
   },

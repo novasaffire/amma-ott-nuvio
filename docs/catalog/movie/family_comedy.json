@@ -1,6 +1,165 @@
 {
   "metas": [
     {
+      "id": "tt44090278",
+      "type": "movie",
+      "name": "Baththa",
+      "poster": "https://images.justwatch.com/poster/357718475/s718/baththa.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.5",
+      "genres": [
+        "Tamil-Dub",
+        "Action & Adventure",
+        "Comedy",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 9.0/10 | Mom Fit: 9.5/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 r/kollywood raves over Vijay Sethupathi's 1986 gem—a hilarious, deeply heartwarming crowd-pleaser compared to Meiyazhagan that families are loving.\n\nIn 1986 Madras, a timid eight-year-old boy accidentally locks a feared criminal inside a school restroom. As the man faces hunger and isolation, an unexpected friendship forms between them, transforming both their lives.",
+      "runtime": "157 min"
+    },
+    {
+      "id": "tt34915705",
+      "type": "movie",
+      "name": "Tourist Family",
+      "poster": "https://images.justwatch.com/poster/326196743/s718/tourist-family-2025.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.1",
+      "genres": [
+        "Tamil-Dub",
+        "Comedy",
+        "Drama",
+        "Kids & Family"
+      ],
+      "description": "★ Reddit: 9.0/10 | Mom Fit: 9.6/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 JioHotstar\n💬 r/kollywood calls Sasikumar & Simran's feel-good gem the best family entertainer since Meiyazhagan—whole theaters erupting with laughter and warmth.\n\nA quirky Sri Lankan family seeking a fresh start in India transforms a disconnected neighborhood into a vibrant community with their infectious love and kindness.",
+      "runtime": "128 min"
+    },
+    {
+      "id": "tt32237111",
+      "type": "movie",
+      "name": "Maa Inti Bangaram",
+      "poster": "https://images.justwatch.com/poster/347676467/s718/maa-inti-bangaram.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Drama",
+        "Kids & Family",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 9.1/10\n🔊 Telugu Audio | 📺 JioHotstar, SonyLIV\n💬 r/tollywood calls Samantha & Nandini Reddy's comeback a refreshing banger with Athadu-style comedy-action that leaves everyone smiling.\n\nThrough both her moments of fear and bravery, a woman discovers that embracing her vulnerabilities is as vital to her inner strength as facing challenges head-on.",
+      "runtime": "158 min"
+    },
+    {
+      "id": "tt37629310",
+      "type": "movie",
+      "name": "Su from So",
+      "poster": "https://images.justwatch.com/poster/347253330/s718/su-from-so.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.6",
+      "genres": [
+        "Kannada",
+        "Comedy",
+        "Drama",
+        "Horror"
+      ],
+      "description": "★ Reddit: 8.8/10 | Mom Fit: 9.6/10\n🔊 Kannada Original | 📺 JioHotstar\n💬 r/ChitraLoka's ultimate 2025 Kannada family horror-comedy—reviewers rave 'take your mom, dad, kids, everyone!' for non-stop clean laughs.\n\nIn a peaceful village full of joy, laughter, and vibrant life, everything seems perfect—until one day, the devil arrives. What follows is a hilarious chain of events that flips the entire village upside down!",
+      "runtime": "135 min"
+    },
+    {
+      "id": "tt32362695",
+      "type": "movie",
+      "name": "Sarvam Maya",
+      "poster": "https://images.justwatch.com/poster/341348293/s718/sarvam-maya.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.7",
+      "genres": [
+        "Malayalam-Dub",
+        "Comedy",
+        "Fantasy",
+        "Horror",
+        "Kids & Family"
+      ],
+      "description": "★ Reddit: 8.9/10 | Mom Fit: 9.5/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 JioHotstar\n💬 r/MalayalamMovies adores Nivin Pauly's heartwarming comeback—described as 'a warm hug', cute, wholesome, and delightful for the whole family.\n\nA young Hindu priest's peaceful life is disrupted when he meets a spirit. What starts as a supernatural challenge evolves into a profound journey that tests his faith and makes him question everything he knows.",
+      "background": "https://images.metahub.space/background/medium/tt32362695/img",
+      "runtime": "146 min"
+    },
+    {
+      "id": "tt36626888",
+      "type": "movie",
+      "name": "Ohh My Dog",
+      "poster": "https://images.justwatch.com/poster/348029327/s718/ohh-my-dog.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "genres": [
+        "Hindi",
+        "Drama",
+        "Kids & Family",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 9.2/10\n🔊 Hindi Audio | 📺 Netflix\n💬 r/bollywood families adore this tender Netflix story of a child and stray dog—clean, heartfelt, tear-jerking, and refreshing without fluff.\n\nA young child forms an unexpected bond with a stray dog, embarking on an adventure that reveals the profound ways animals and humans can heal each other's hearts.",
+      "runtime": "141 min"
+    },
+    {
+      "id": "tt34365591",
+      "type": "movie",
+      "name": "Mahavatar Narsimha",
+      "poster": "https://images.justwatch.com/poster/357155455/s718/raid-2-2025.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.5",
+      "genres": [
+        "Hindi",
+        "Action & Adventure",
+        "Animation",
+        "Drama",
+        "Fantasy"
+      ],
+      "description": "★ Reddit: 8.8/10 | Mom Fit: 9.5/10\n🔊 Hindi • Kannada Audio Available | 📺 Netflix\n💬 Hombale Films' ₹325cr animated mythological sensation on Netflix (with Kannada audio)—deeply devotional, emotional, and thrilling for all generations.\n\nThe demon Hiranyakashyap seeks revenge on Vishnu and declares himself a god. His son Prahlad remains devoted to Vishnu. Vishnu manifests as Narsimha to defeat the demon and restore balance.",
+      "runtime": "130 min"
+    },
+    {
+      "id": "tt39533190",
+      "type": "movie",
+      "name": "Sing Geetham",
+      "poster": "https://images.justwatch.com/poster/347368293/s718/sing-geetham-2026.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Music & Musical"
+      ],
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 8.8/10\n🔊 Telugu • Kannada Audio Available | 📺 Netflix\n💬 r/tollywood showers rare unanimous praise on Singeetam Srinivasa Rao & Nag Ashwin's imaginative musical comedy—funny, fresh, and touching.\n\nIn an isolated village, young Prathap seeks opportunity but enters a world of deception. Drawn into uncontrollable forces, he's caught between progress and preservation, testing his beliefs and purpose.",
+      "runtime": "137 min"
+    },
+    {
+      "id": "tt36926733",
+      "type": "movie",
+      "name": "Thalaivar Thambi Thalaimaiyil",
+      "poster": "https://images.justwatch.com/poster/341955418/s718/thalaivar-thambi-thalaimaiyil.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.9",
+      "genres": [
+        "Tamil-Dub",
+        "Action & Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.3/10 | Mom Fit: 9.0/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 From the makers of Falimy, r/kollywood hails Jiiva's wedding chaos comedy as a super-funny, never-dull Pongal family entertainer.\n\nA village official attending a wedding becomes entangled in an escalating family dispute over power and old resentments, testing his leadership as he tries to contain the situation.",
+      "runtime": "115 min"
+    },
+    {
       "id": "tt38192494",
       "type": "movie",
       "name": "Scene",
@@ -17,6 +176,143 @@
       ],
       "description": "★ Reddit: 8.6/10 | Mom Fit: 8.7/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 Huge r/kollywood favorite praised for smart writing, great songs, zero brainless fluff, and Naslen-Suriya's electric dynamic. A witty, engaging crime-comedy ride that fits Mom's taste wonderfully.\n\nInbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
       "runtime": "149 min"
+    },
+    {
+      "id": "tt26758372",
+      "type": "movie",
+      "name": "Meiyazhagan",
+      "poster": "https://images.justwatch.com/poster/321819302/s718/meiyazhagan.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.5",
+      "genres": [
+        "Tamil-Dub",
+        "Drama",
+        "Kids & Family"
+      ],
+      "description": "★ Reddit: 9.2/10 | Mom Fit: 9.7/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 r/kollywood reveres Karthi & Arvind Swamy's warm, soul-soothing homecoming drama—like a comforting childhood story you never want to end.\n\nA man's life is changed when he bumps into someone from his hometown in this moving Tamil-language drama; gentle scenes are occasionally punctuated by sporting threat and recollections of violence.",
+      "runtime": "177 min"
+    },
+    {
+      "id": "tt29470608",
+      "type": "movie",
+      "name": "Love Mocktail 3",
+      "poster": "https://images.justwatch.com/poster/340840908/s718/love-mocktail-3.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "genres": [
+        "Kannada",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.1/10 | Mom Fit: 9.0/10\n🔊 Kannada Original | 📺 ZEE5\n💬 r/ChitraLoka praises Darling Krishna's third chapter as a beautifully crafted, fun-filled Kannada family drama whose adoption arc hits deep.\n\nAadi's journey into fatherhood begins with adoption, as he and young Nidhi forge an unbreakable connection through daily joys and obstacles that transform his life and reveal what truly matters.",
+      "background": "https://live.metahub.space/background/medium/tt29470608/img",
+      "runtime": "134 min"
+    },
+    {
+      "id": "tt28007064",
+      "type": "movie",
+      "name": "Superboys of Malegaon",
+      "poster": "https://images.justwatch.com/poster/327182528/s718/superboys-of-malegaon.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.7",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.7/10 | Mom Fit: 9.2/10\n🔊 Hindi • Kannada Audio Available | 📺 Prime Video\n💬 Adarsh Gourav & Vineet Kumar Singh light up Reema Kagti's universally acclaimed, laugh-and-cry tribute to small-town filmmakers (with Kannada audio).\n\nThe residents of Malegaon look to Bollywood cinema for a much-needed escape from daily drudgery. Amateur filmmaker Nasir Shaikh gets inspired to make a film for the people of Malegaon, by the people of Malegaon. He bands together his ragtag group of friends to bring his vision to life, thereby bringing a fresh lease of life into the town.",
+      "background": "https://live.metahub.space/background/medium/tt28007064/img",
+      "runtime": "128 min"
+    },
+    {
+      "id": "tt37541677",
+      "type": "movie",
+      "name": "Bharathanyam 2 Mohiniyattam",
+      "poster": "https://images.justwatch.com/poster/344147649/s718/mohiniyattam-2026.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "genres": [
+        "Malayalam-Dub",
+        "Comedy",
+        "Crime",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.3/10 | Mom Fit: 8.7/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 Netflix\n💬 r/MalayalamMovies calls this Netflix comedy-thriller one of 2026's funniest Malayalam watches—packed with laughs and chaotic family secrets.\n\nA family's trip to settle affairs for their late father's second family spirals into chaos when buried secrets emerge, forcing them into a dangerous cover-up that tests their bonds and morality as they fight to protect their future.",
+      "runtime": "145 min"
+    },
+    {
+      "id": "tt38353198",
+      "type": "movie",
+      "name": "Valavaara",
+      "poster": "https://images.justwatch.com/poster/336939375/s718/valavaara.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.3",
+      "genres": [
+        "Kannada",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.4/10 | Mom Fit: 9.4/10\n🔊 Kannada Original | 📺 ZEE5\n💬 Hailed as a 'warm hug' for Sandalwood—a deeply touching rural Karnataka family drama about a boy's quest for his missing cow that moves every generation.\n\nKundeshi, a young boy from a farming family, navigates love and loss while searching for a missing cow connected to his family's struggles.",
+      "background": "https://live.metahub.space/background/medium/tt38353198/img",
+      "runtime": "113 min"
+    },
+    {
+      "id": "tt27007466",
+      "type": "movie",
+      "name": "Lubber Pandhu",
+      "poster": "https://images.justwatch.com/poster/323415204/s718/lubber-pandhu.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.1",
+      "genres": [
+        "Tamil-Dub",
+        "Comedy",
+        "Drama",
+        "Kids & Family",
+        "Sport"
+      ],
+      "description": "★ Reddit: 9.0/10 | Mom Fit: 9.5/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 JioHotstar\n💬 r/kollywood calls this rural gully-cricket rivalry and family comedy-drama truly exceptional—bursting with charm, laughs, and heart.\n\nSet against the rural backdrop, explores gully cricket stars Gethu and Anbu's intense rivalry. Anbu's romantic involvement with Gethu's daughter escalates the clash. Their skills and emotions are put to the ultimate test.",
+      "runtime": "146 min"
+    },
+    {
+      "id": "tt31958285",
+      "type": "movie",
+      "name": "Kudumbasthan",
+      "poster": "https://images.justwatch.com/poster/327048151/s718/kudumbasthan.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.3",
+      "genres": [
+        "Tamil-Dub",
+        "Comedy",
+        "Drama",
+        "Kids & Family"
+      ],
+      "description": "★ Reddit: 8.4/10 | Mom Fit: 9.2/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 ZEE5\n💬 r/kollywood celebrates Manikandan's hat-trick hit—a relatable, laugh-out-loud middle-class family comedy with a deeply touching climax.\n\nNaveen's relationship with his parents becomes strained after he marries a oppressed-caste girl. Though they eventually reconcile, his sudden unemployment puts him in a difficult position. As financial pressures mount, Naveen must navigate societal challenges and personal struggles to regain stability and rebuild harmony within his middle-class family.",
+      "runtime": "153 min"
+    },
+    {
+      "id": "tt31969600",
+      "type": "movie",
+      "name": "Thudarum",
+      "poster": "https://images.justwatch.com/poster/322477197/s718/thudarum.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.5",
+      "genres": [
+        "Malayalam-Dub",
+        "Action & Adventure",
+        "Crime",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.9/10 | Mom Fit: 8.7/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 JioHotstar\n💬 r/MalayalamMovies raves over Mohanlal's finest in years—a masterly blend of warm family comedy, raw emotion, and gripping thriller twists.\n\nIn the quiet hill town of Ranni, humble taxi driver Shanmughan treasures one thing above all - his aging Ambassador car. When fate puts him to the test, he must prove just how far he'll go for what he holds dear.",
+      "background": "https://images.metahub.space/background/medium/tt31969600/img",
+      "runtime": "163 min"
     },
     {
       "id": "tt21626284",
@@ -36,6 +332,331 @@
       "runtime": "122 min"
     },
     {
+      "id": "tt39255646",
+      "type": "movie",
+      "name": "Thaai Kizhavi",
+      "poster": "https://images.justwatch.com/poster/344282926/s718/thaai-kizhavi.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "genres": [
+        "Tamil-Dub",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.0/10 | Mom Fit: 8.6/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 JioHotstar\n💬 r/kollywood applauds Radikaa Sarathkumar's terrific performance in this rooted village family satire full of witty, grounded humor.\n\nAn elderly and feared moneylender from a village near Madurai falls seriously ill, prompting her estranged sons and extended family to reunite after years of separation. As tensions rise inside the household, hidden motives, family conflicts, and expectations over her wealth turn her uncertain condition into the center of a chaotic family drama.",
+      "runtime": "144 min"
+    },
+    {
+      "id": "tt32919734",
+      "type": "movie",
+      "name": "Padakkalam",
+      "poster": "https://images.justwatch.com/poster/357714234/s718/padakkalam.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.2",
+      "genres": [
+        "Malayalam-Dub",
+        "Comedy",
+        "Fantasy"
+      ],
+      "description": "★ Reddit: 8.5/10 | Mom Fit: 9.0/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 JioHotstar\n💬 r/MalayalamMovies laughs nonstop at this clean, cringe-free supernatural campus comedy starring Suraj & Sharafudheen—pure fun.\n\nFour nerdy comic book enthusiasts find themselves in an unexpected adventure when their school's charming new professor turns their academic world upside down with supernatural events.",
+      "background": "https://images.metahub.space/background/medium/tt32919734/img",
+      "runtime": "124 min"
+    },
+    {
+      "id": "tt27540542",
+      "type": "movie",
+      "name": "Lucky Baskhar",
+      "poster": "https://images.justwatch.com/poster/316797635/s718/lucky-baskhar.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.0",
+      "genres": [
+        "Telugu",
+        "Crime",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.9/10 | Mom Fit: 9.4/10\n🔊 Telugu • Kannada Audio Available | 📺 Netflix\n💬 r/tollywood loves Dulquer Salmaan as a clever middle-class banker—edge-of-seat tension blended with warm family heart and a grinning climax.\n\nA cash-strapped cashier working at a bank embarks on a risky investment scheme and soon gets drawn into the murky world of money laundering.",
+      "runtime": "148 min"
+    },
+    {
+      "id": "tt36931506",
+      "type": "movie",
+      "name": "Parandhu Po",
+      "poster": "https://images.justwatch.com/poster/334081391/s718/fly-away-2025.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.1",
+      "genres": [
+        "Tamil-Dub",
+        "Comedy",
+        "Drama",
+        "Kids & Family",
+        "Music & Musical"
+      ],
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 9.2/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 JioHotstar\n💬 Director Ram & Mirchi Shiva deliver a delightful, subtle middle-class father-son road-trip comedy streaming with Kannada audio on JioHotstar.\n\nGokul’s financial reach far exceeds his reality, but juggling unpayable loans and dodging debt collectors, he tries his best to provide for his pampered son, Anbu. With his mother away on business, Anbu persuades his father to go on a motorcycle trip through the countryside – a welcome break from everyday hustle, that helps Gokul realise that his son’s tantrums have a far deeper root than he thought.",
+      "runtime": "130 min"
+    },
+    {
+      "id": "tt32750432",
+      "type": "movie",
+      "name": "35-Chinna Katha Kaadu",
+      "poster": "https://images.justwatch.com/poster/320478369/s718/35-chinna-katha-kaadu.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.9",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama",
+        "Kids & Family"
+      ],
+      "description": "★ Reddit: 8.7/10 | Mom Fit: 9.5/10\n🔊 Telugu Audio | 📺 Prime Video\n💬 r/tollywood praises Nivetha Thomas's tender, deeply relatable family drama about a mother helping her young son conquer math—pure gold for Mom.\n\nRevolves around a young mother facing challenges when her son fails to secure passing marks, igniting events that test the family's resilience and unity.",
+      "runtime": "145 min"
+    },
+    {
+      "id": "tt43089752",
+      "type": "movie",
+      "name": "Summer Holidays",
+      "poster": "https://images.justwatch.com/poster/356465901/s718/summer-holidays.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "9.7",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama",
+        "Kids & Family"
+      ],
+      "description": "★ Reddit: 7.5/10 | Mom Fit: 8.8/10\n🔊 Telugu • Kannada Audio Available | 📺 SonyLIV\n💬 r/tollywood viewers praise this clean, gore-free Godavari village friendship story that keeps a smile on your face throughout.\n\nA city boy's summer at his grandparents' Godavari village transforms when he befriends a spirited local paper boy. Together they explore rural life through adventures that forge an unforgettable childhood bond.",
+      "background": "https://live.metahub.space/background/medium/tt43089752/img",
+      "runtime": "144 min"
+    },
+    {
+      "id": "tt39108319",
+      "type": "movie",
+      "name": "Irumudi",
+      "poster": "https://images.justwatch.com/poster/348643683/s718/irumudi-2026.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Drama",
+        "Kids & Family",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.8/10 | Mom Fit: 8.5/10\n🔊 Telugu • Kannada Audio Available | 📺 Netflix\n💬 r/tollywood celebrates Ravi Teja's grounded, tear-jerking comeback as a father taking Ayyappa Deeksha for his daughter—clean and heartfelt.\n\nAn alcoholic with a violent past—living peacefully with his daughter beside a waterfall—decides to take Ayyappa Deeksha (a 41-day spiritual vow and period of intense austerity) at her request.",
+      "runtime": "152 min"
+    },
+    {
+      "id": "tt39536070",
+      "type": "movie",
+      "name": "Meethe Mein Kya Hai",
+      "poster": "https://images.justwatch.com/poster/355718263/s718/meethe-mein-kya-hai.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "genres": [
+        "Hindi",
+        "Drama"
+      ],
+      "description": "★ Reddit: 7.5/10 | Mom Fit: 8.7/10\n🔊 Hindi Audio | 📺 Netflix\n💬 r/bollywood calls this Netflix Diwali reunion drama a warm, cozy, Hallmark-style comfort watch celebrating family healing and love.\n\nA young widower's grief eases at a joyful Diwali reunion — until his sister's surprise marriage throws the family into chaos.",
+      "runtime": "120 min"
+    },
+    {
+      "id": "tt37333137",
+      "type": "movie",
+      "name": "Main Vaapas Aaunga",
+      "poster": "https://images.justwatch.com/poster/346670343/s718/main-vaapas-aaunga.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.9",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Drama",
+        "History",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 7.8/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Reddit loved this Imtiaz Ali drama, especially Naseeruddin Shah's acting and strong word-of-mouth from parents; emotionally heavy Partition themes.\n\nHaunted by a childhood romance and recollections of love lost during the 1947 Partition of India, 95-year-old Ishar Singh Grewal shares his story with his grandson Nirvair, the past unfolding through memories of migration, longing, and a romance that endures across generations.",
+      "runtime": "167 min"
+    },
+    {
+      "id": "tt30089457",
+      "type": "movie",
+      "name": "Ponman",
+      "poster": "https://images.justwatch.com/poster/327295868/s718/ponman.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.5",
+      "genres": [
+        "Malayalam-Dub",
+        "Comedy",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.7/10 | Mom Fit: 8.5/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 JioHotstar\n💬 r/MalayalamMovies crowns Basil Joseph's crisp wedding-gold thriller one of 2025's best—superb acting, rising tension, and sharp writing.\n\nGold dealer Ajesh lends precious sovereigns for a village wedding, but finds himself in danger when the bride's criminal husband schemes to keep the gold and silence him forever.",
+      "background": "https://images.metahub.space/background/medium/tt30089457/img",
+      "runtime": "125 min"
+    },
+    {
+      "id": "tt10869778",
+      "type": "movie",
+      "name": "Maidaan",
+      "poster": "https://images.justwatch.com/poster/316608763/s718/maidaan.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.0",
+      "genres": [
+        "Hindi",
+        "Drama",
+        "History",
+        "Sport"
+      ],
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 9.3/10\n🔊 Hindi Audio | 📺 Amazon MX Player, Amazon Prime Video Free, Prime Video\n💬 Ajay Devgn & A.R. Rahman deliver a deeply rousing, emotionally soaring Indian football masterpiece about coach Syed Abdul Rahim.\n\nInspired by the Indian national football team coach and manager Syed Abdul Rahim, who is regarded as the architect of Indian football.",
+      "background": "https://images.metahub.space/background/medium/tt10869778/img",
+      "runtime": "181 min"
+    },
+    {
+      "id": "tt10534500",
+      "type": "movie",
+      "name": "#Home",
+      "poster": "https://images.justwatch.com/poster/250233762/s718/home-2021.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.7",
+      "genres": [
+        "Malayalam-Dub",
+        "Drama",
+        "Kids & Family"
+      ],
+      "description": "★ Reddit: 9.1/10 | Mom Fit: 9.8/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 Prime Video\n💬 Indrans gives an all-time great performance as a gentle, tech-shy dad trying to reconnect with his sons—streaming with Kannada audio on Prime Video!\n\nThe humble, technology-challenged Oliver Twist struggles to keep close with his sons as they grow up and become active on social media.",
+      "runtime": "162 min"
+    },
+    {
+      "id": "tt0311594",
+      "type": "movie",
+      "name": "Nuvvu Naaku Nachav",
+      "poster": "https://images.justwatch.com/poster/323373026/s718/nuvvu-naaku-nachchav.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001",
+      "imdbRating": "8.8",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama",
+        "Kids & Family",
+        "Romance"
+      ],
+      "description": "★ Reddit: 9.2/10 | Mom Fit: 9.7/10\n🔊 Telugu Audio | 📺 JioHotstar, Vi Movies & TV\n💬 Venkatesh & Trivikram's legendary Telugu family comedy masterpiece—every single dialogue is iconic, clean, and endlessly rewatchable!\n\nVenky and Nandini's relationship changes from mere friendship to something that is more romantic. However, love only blossoms between the two after Nandini's marriage is fixed elsewhere.",
+      "runtime": "180 min"
+    },
+    {
+      "id": "tt0242519",
+      "type": "movie",
+      "name": "Hera Pheri",
+      "poster": "https://images.justwatch.com/poster/301914741/s718/hera-pheri-2000.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000",
+      "imdbRating": "8.2",
+      "genres": [
+        "Hindi",
+        "Action & Adventure",
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "description": "★ Reddit: 9.3/10 | Mom Fit: 9.6/10\n🔊 Hindi Audio | 📺 Goldmines Play, Prime Video\n💬 Akshay Kumar, Suniel Shetty & Paresh Rawal's unmatched comedy masterpiece—pure, clean, laugh-till-your-stomach-hurts gold.\n\nTwo tenants and a landlord, in desperate need of money, chance upon a ransom call via a cross connection. They hatch a plan to claim the ransom for themselves.",
+      "runtime": "156 min"
+    },
+    {
+      "id": "tt37962245",
+      "type": "movie",
+      "name": "Little Hearts",
+      "poster": "https://images.justwatch.com/poster/344535482/s718/little-hearts-2025.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.6",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 8.5/10\n🔊 Telugu • Kannada Audio Available | 📺 Netflix\n💬 r/tollywood calls Little Hearts a nonstop laughter riot from start to finish—breezy, charming teen rom-com with catchy songs on Netflix.\n\nAkhil, when failed in EAMCET exam, is forced into long-term coaching after heartbreak teaches him the difference between true and shallow love. At the center, he meets Katyayani and falls for her, only to be rejected for a strange reason. Determined not to lose her, his humorous and transformative journey to win her heart becomes the soul of the story.",
+      "runtime": "128 min"
+    },
+    {
+      "id": "tt3863552",
+      "type": "movie",
+      "name": "Bajrangi Bhaijaan",
+      "poster": "https://images.justwatch.com/poster/339073421/s718/bajrangi-bhaijaan.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.1",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 9.0/10 | Mom Fit: 9.8/10\n🔊 Hindi Audio | 📺 Netflix\n💬 One of Indian cinema's most heartwarming masterpieces—a pure-hearted devotee risks everything to reunite a mute little girl with her family.\n\nA young mute girl from Pakistan loses herself in India with no way to head back. A devoted man with a magnanimous spirit undertakes the task to get her back to her motherland and unite her with her family.",
+      "runtime": "163 min"
+    },
+    {
+      "id": "tt26691319",
+      "type": "movie",
+      "name": "Good Night",
+      "poster": "https://images.justwatch.com/poster/305290768/s718/good-night-2023.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.7",
+      "genres": [
+        "Tamil-Dub",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.8/10 | Mom Fit: 9.6/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 JioHotstar, Sun NXT\n💬 A beloved r/kollywood gem streaming with Kannada dub on JioHotstar—Manikandan's sweet, hilarious, zero-vulgarity newlywed snoring rom-com.\n\nMohan, an IT youngster with a snoring issue starts his life with Anu, the girl of his dreams, hiding his issue. However, trouble begins, when his snoring starts affecting his life and the health of his partner.",
+      "runtime": "144 min"
+    },
+    {
+      "id": "tt38123566",
+      "type": "movie",
+      "name": "With Love",
+      "poster": "https://images.justwatch.com/poster/344088884/s718/with-love-2026-1.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "genres": [
+        "Tamil-Dub",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 7.7/10 | Mom Fit: 8.4/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 r/kollywood enjoys Anaswara Rajan and Abishan Jeevinth in this light, charming school-crush rom-com on Netflix with sweet nostalgia.\n\nSathya reluctantly agrees to a blind date arranged by his sister and meets Monisha. They discover they attended the same school years ago. Bonding over shared memories and old crushes, they reconnect with their past and grow closer.",
+      "runtime": "141 min"
+    },
+    {
+      "id": "tt0374887",
+      "type": "movie",
+      "name": "Munna Bhai M.B.B.S.",
+      "poster": "https://images.justwatch.com/poster/283429619/s718/munna-bhai-m-b-b-s.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003",
+      "imdbRating": "8.2",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 9.1/10 | Mom Fit: 9.7/10\n🔊 Hindi Audio | 📺 ZEE5\n💬 Sanjay Dutt & Arshad Warsi's timeless Rajkumar Hirani comedy classic—endless laughs, golden heart, and pure living-room joy.\n\nA gangster sets out to fulfill his father's dream of becoming a doctor.",
+      "runtime": "156 min"
+    },
+    {
       "id": "tt23849204",
       "type": "movie",
       "name": "12th Fail",
@@ -49,6 +670,105 @@
       ],
       "description": "★ Reddit: 9.0/10 | Mom Fit: 9.4/10\n🔊 Hindi • Kannada Audio Available | 📺 JioHotstar\n💬 Universally praised on Indian Reddit as an inspiring, gripping true story. Clean, fast-paced, and deeply uplifting without melodrama, making it an ideal living-room family watch.\n\nBased on the true story of IPS officer Manoj Kumar Sharma, 12th Fail sheds limelight on fearlessly embracing the idea of restarting the academic journey despite the setbacks and challenges and reclaiming one's destiny at a place where millions of students attempt the world's toughest competitive exam: UPSC.",
       "runtime": "147 min"
+    },
+    {
+      "id": "tt27866781",
+      "type": "movie",
+      "name": "Kaalidhar Laapata",
+      "poster": "https://images.justwatch.com/poster/332226985/s718/kaalidhar-laapata.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.5",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 7.8/10 | Mom Fit: 9.1/10\n🔊 Hindi Audio | 📺 ZEE5\n💬 Abhishek Bachchan & young Daivik Baghela shine in this tender, comforting ZEE5 adaptation of Tamil classic K.D.—clean, emotional, and deeply lovable.\n\nAn ageing Kaalidhar escapes his family after overhearing their plans to abandon him. He meets the free-spirited Ballu, and they embark on an adventure to tick things off Kaalidhar's bucket list.",
+      "background": "https://images.metahub.space/background/medium/tt27866781/img",
+      "runtime": "109 min"
+    },
+    {
+      "id": "tt2181931",
+      "type": "movie",
+      "name": "English Vinglish",
+      "poster": "https://images.justwatch.com/poster/238405852/s718/english-vinglish.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "7.8",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Drama",
+        "Kids & Family"
+      ],
+      "description": "★ Reddit: 8.9/10 | Mom Fit: 9.8/10\n🔊 Hindi Audio | 📺 Eros Now Select, Netflix, Ultraplaybox\n💬 Sridevi's radiant, unforgettable masterpiece about a loving homemaker reclaiming her confidence in New York—literally made for Mom!\n\nIn the United States for the first time, an Indian housewife with a limited command of English turns Manhattan into her personal language school.",
+      "runtime": "134 min"
+    },
+    {
+      "id": "tt33888205",
+      "type": "movie",
+      "name": "The Great Pre-Wedding Show",
+      "poster": "https://images.justwatch.com/poster/338290941/s718/the-great-pre-wedding-show.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.1/10 | Mom Fit: 8.8/10\n🔊 Telugu Audio | 📺 ZEE5\n💬 r/tollywood adores Thiruveer's charming pre-wedding shoot comedy—natural performances, genuine laughs, and a heartwarming second half.\n\nA young couple navigates the chaotic world of pre-wedding photography, facing unexpected hurdles and family drama as they try to capture their perfect moments before tying the knot.",
+      "runtime": "114 min"
+    },
+    {
+      "id": "tt26690825",
+      "type": "movie",
+      "name": "Balagam",
+      "poster": "https://images.justwatch.com/poster/320896876/s718/balagam.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.9",
+      "genres": [
+        "Telugu",
+        "Drama",
+        "Kids & Family"
+      ],
+      "description": "★ Reddit: 8.8/10 | Mom Fit: 9.5/10\n🔊 Telugu • Kannada Audio Available | 📺 Prime Video, Sun NXT\n💬 Beloved across Telugu Reddit—a deeply authentic, funny, and tear-jerking Telangana family drama about bonds that heal after a patriarch's passing.\n\nA boisterous, bawdy, meddling village patriarch Komurayya’s death just before the engagement changes the course of  his grandson Saayilu's life and the other family members, rattling some skeletons in the closet, exposing the rifts present within the family, causing bigger sociological calamities in the small village.",
+      "runtime": "131 min"
+    },
+    {
+      "id": "tt29471573",
+      "type": "movie",
+      "name": "Sitaare Zameen Par",
+      "poster": "https://images.justwatch.com/poster/331003636/s718/sitaare-zameen-par.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.9",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Drama",
+        "Sport"
+      ],
+      "description": "★ Reddit: 7.6/10 | Mom Fit: 9.2/10\n🔊 Hindi Audio | 📺 SonyLIV\n💬 Aamir Khan & Genelia Deshmukh lead a warm, funny, inclusive family sports comedy-drama about a coach transformed by his neurodivergent basketball team.\n\nAfter a DUI, an arrogant basketball coach must train Neurodivergent adults for community service. His initial prejudice fades as his players show him a new perspective on life.",
+      "runtime": "155 min"
+    },
+    {
+      "id": "tt7465992",
+      "type": "movie",
+      "name": "Mahanati",
+      "poster": "https://images.justwatch.com/poster/271062680/s718/mahanati.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.4",
+      "genres": [
+        "Telugu",
+        "Drama",
+        "History"
+      ],
+      "description": "★ Reddit: 9.1/10 | Mom Fit: 9.6/10\n🔊 Telugu Audio | 📺 Prime Video\n💬 Keerthy Suresh's National Award-winning tribute to legendary actress Savitri—gorgeous, deeply moving, and an absolute must-watch for Mom!\n\nMahanati depicts the life and career of one of Telugu cinema's greatest and most iconic starlets, the first Indian female super star, Savitri.",
+      "runtime": "176 min"
     },
     {
       "id": "tt1187043",
@@ -65,6 +785,391 @@
       ],
       "description": "★ Reddit: 9.2/10 | Mom Fit: 9.5/10\n🔊 Hindi Audio | 📺 JioHotstar\n💬 An undisputed crowd-pleasing classic. Reddit loves its timeless humor, relatable friendships, and heartwarming emotional beats, making it the ultimate living-room family movie.\n\nRascal. Joker. Dreamer. Genius... You've never met a college student quite like \"Rancho.\" From the moment he arrives at India's most prestigious university, Rancho's outlandish schemes turn the campus upside down—along with the lives of his two newfound best friends. Together, they make life miserable for \"Virus,\" the school’s uptight and heartless dean. But when Rancho catches the eye of the dean's daughter, Virus sets his sights on flunking out the \"3 idiots\" once and for all.",
       "runtime": "170 min"
+    },
+    {
+      "id": "tt34376523",
+      "type": "movie",
+      "name": "Subham",
+      "poster": "https://images.justwatch.com/poster/331950985/s718/subham.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.0",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Horror"
+      ],
+      "description": "★ Reddit: 7.9/10 | Mom Fit: 8.9/10\n🔊 Telugu • Kannada Audio Available | 📺 JioHotstar\n💬 From Cinema Bandi's director, r/tollywood viewers took their moms to this hilarious soap-opera possession horror-comedy and loved every bit.\n\nSet in the early 2000s, in the pre-internet days of coastal Bheemili, A group of married men band together to find solutions, after their wives get possessed while watching a cable TV soap opera serial.",
+      "runtime": "123 min"
+    },
+    {
+      "id": "tt34057707",
+      "type": "movie",
+      "name": "Gandhi Tatha Chettu",
+      "poster": "https://images.justwatch.com/poster/324447529/s718/gaandhii-taat-cettttu.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.8",
+      "genres": [
+        "Telugu",
+        "Drama",
+        "Kids & Family"
+      ],
+      "description": "★ Reddit: 7.9/10 | Mom Fit: 8.9/10\n🔊 Telugu Audio | 📺 Prime Video\n💬 Sukriti Veni charms in this pure, violence-free rural Telugu drama about a 13-year-old girl using Gandhian resolve to save her grandfather's tree.\n\nA young girl's non-violent campaign to protect her grandfather's beloved tree from demolition, is inspired by Gandhi's philosophy of peaceful resistance.",
+      "runtime": "114 min"
+    },
+    {
+      "id": "tt32189369",
+      "type": "movie",
+      "name": "Music Shop Murthy",
+      "poster": "https://images.justwatch.com/poster/316975947/s718/music-shop-murthy.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.0",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama",
+        "Music & Musical"
+      ],
+      "description": "★ Reddit: 8.3/10 | Mom Fit: 9.3/10\n🔊 Telugu • Kannada Audio Available | 📺 Prime Video\n💬 Ajay Ghosh steals hearts as a 50-year-old small-town music-shop owner chasing his dream of becoming a DJ—pure, clean, uplifting family joy (with Kannada audio).\n\nMurthy, who has been fond of music since childhood, runs a music shop. But when the income from that shop is not much, family members urge him to close the shop. Hence Murthy tries to learn DJing to earn money.",
+      "background": "https://live.metahub.space/background/medium/tt32189369/img",
+      "runtime": "127 min"
+    },
+    {
+      "id": "tt15433956",
+      "type": "movie",
+      "name": "Hanu-Man",
+      "poster": "https://images.justwatch.com/poster/302388715/s718/hanu-man.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.7",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "description": "★ Reddit: 8.5/10 | Mom Fit: 9.1/10\n🔊 Telugu Audio | 📺 JioHotstar, Vi Movies & TV, ZEE5\n💬 r/tollywood gave standing ovations to Teja Sajja's charming village superhero adventure—crisp humor and an electrifying devotional climax.\n\nIn a small village, Hanumanthu, a petty thief, finds a mysterious gem, that gives him god-like powers. Will he succeed in keeping these powers from falling into the wrong hands and save his village?",
+      "runtime": "159 min"
+    },
+    {
+      "id": "tt31226981",
+      "type": "movie",
+      "name": "Sankrathiki Vasthunam",
+      "poster": "https://images.justwatch.com/poster/326359444/s718/sankrathiki-vasthunam.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.1",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Comedy"
+      ],
+      "description": "★ Reddit: 7.6/10 | Mom Fit: 9.1/10\n🔊 Telugu • Kannada Audio Available | 📺 Prime Video, Ultraplaybox, Vi Movies & TV\n💬 r/tollywood's runaway Sankranti family blockbuster—reviewers say their parents laughed till they cried at Venkatesh's clean comedy chaos.\n\nAn ex-cop's attempt to rescue a key figure becomes a hilarious juggling act between his wife and former lover.",
+      "runtime": "160 min"
+    },
+    {
+      "id": "tt29383191",
+      "type": "movie",
+      "name": "Maareesan",
+      "poster": "https://images.justwatch.com/poster/331753241/s718/maareesan.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4",
+      "genres": [
+        "Tamil-Dub",
+        "Action & Adventure",
+        "Comedy",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.4/10 | Mom Fit: 8.4/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 r/kollywood calls Fahadh Faasil & Vadivelu's road-trip mystery a sleeper hit packed with smart twists, heart, and standout Yuvan BGM.\n\nA petty thief embarks on a road trip with an elderly man suffering from memory loss under deceptive pretenses. As they journey across Tamil Nadu, the promise of an easy con unravels into a quietly shifting connection, with both men hiding secrets of their own.",
+      "runtime": "152 min"
+    },
+    {
+      "id": "tt38267486",
+      "type": "movie",
+      "name": "Nooru Sami",
+      "poster": "https://images.justwatch.com/poster/347621778/s718/nooru-saami-2026.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "genres": [
+        "Tamil-Dub",
+        "Drama",
+        "Kids & Family"
+      ],
+      "description": "★ Reddit: 7.4/10 | Mom Fit: 8.4/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 ZEE5\n💬 r/kollywood praises Swasika's moving performance in this clean Sasi family drama about two sons championing their widowed mother's happiness.\n\nSelvi, a widowed mother, devotes her life to raising her two sons in a conservative village. Years later, unfulfilled life comes back into focus, challenging deep-rooted traditions. As family and society strongly oppose change, Selvi must choose between societal expectations and her own happiness.",
+      "runtime": "131 min"
+    },
+    {
+      "id": "tt25433734",
+      "type": "movie",
+      "name": "Hi Nanna",
+      "poster": "https://images.justwatch.com/poster/311292828/s718/nani30.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.3",
+      "genres": [
+        "Telugu",
+        "Drama",
+        "Kids & Family",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 9.5/10\n🔊 Telugu • Kannada Audio Available | 📺 Netflix\n💬 r/tollywood adores Nani & Mrunal Thakur's deeply moving father-daughter romance on Netflix—top-class performances, soulful music, and pure heart.\n\nSix-year-old Mahi, a spirited child with cystic fibrosis, shares a deep yet complex bond with her father, Viraj, a dedicated single parent and successful fashion photographer. Her curiosity about her absent mother leads to a journey of discovery when she runs away with her loyal dog, Pluto. A chance encounter with a kind woman named Yashna sparks unexpected revelations, intertwining their lives in ways they never anticipated. Set against a backdrop of love, sacrifice, and redemption, Mahi’s story is a heartfelt exploration of family, resilience, and the enduring power of connection.",
+      "runtime": "155 min"
+    },
+    {
+      "id": "tt9052870",
+      "type": "movie",
+      "name": "Chhichhore",
+      "poster": "https://images.justwatch.com/poster/249708931/s718/chhichhore.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.3",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.9/10 | Mom Fit: 9.6/10\n🔊 Hindi Audio | 📺 JioHotstar, Vi Movies & TV\n💬 Nitesh Tiwari's joyful, tear-jerking college-reunion comedy-drama celebrating friendship, resilience, and never giving up.\n\nA young man who is hospitalized learns about his parents' college life.",
+      "runtime": "146 min"
+    },
+    {
+      "id": "tt0843326",
+      "type": "movie",
+      "name": "Bommarillu",
+      "poster": "https://images.justwatch.com/poster/320181517/s718/bommarillu.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "8.2",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.9/10 | Mom Fit: 9.6/10\n🔊 Telugu Audio | 📺 Ultraplaybox\n💬 Siddharth, Genelia & Prakash Raj's beloved Telugu family rom-com about a loving but overprotective father—pure warmth, laughs, and heart.\n\nSiddu is the son of an over-protective business man. Every decision of his is made by his father, which leads him into frustration. He half-heartedly agrees to become engaged to a rich man's daughter, but then falls for a middle-class man's daughter called Haasini. The film focuses on his realization that he has to stand on his own and come out of his father's protective shell - and try to succeed in love.",
+      "runtime": "168 min"
+    },
+    {
+      "id": "tt0871510",
+      "type": "movie",
+      "name": "Chak De! India",
+      "poster": "https://images.justwatch.com/poster/320761469/s718/chak-de-india.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "8.1",
+      "genres": [
+        "Hindi",
+        "Drama",
+        "Kids & Family",
+        "Sport"
+      ],
+      "description": "★ Reddit: 9.0/10 | Mom Fit: 9.5/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Shah Rukh Khan coaches India's underdog women's hockey team in one of Bollywood's most rousing, emotional feel-good classics.\n\nA team of rag-tag girls with their own agenda form Team India competing for international fame in field hockey. Their coach, the ex-men's Indian National team captain, returns from a life of shame after being unjustly accused of match fixing in his last match. Can he give the girls the motivation required to win, while dealing with the shadows of his own past?",
+      "runtime": "148 min"
+    },
+    {
+      "id": "tt27470893",
+      "type": "movie",
+      "name": "Chandu Champion",
+      "poster": "https://images.justwatch.com/poster/319522792/s718/chandu-champion.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.8",
+      "genres": [
+        "Hindi",
+        "Action & Adventure",
+        "Drama",
+        "History",
+        "Sport"
+      ],
+      "description": "★ Reddit: 8.3/10 | Mom Fit: 9.1/10\n🔊 Hindi Audio | 📺 Amazon MX Player, Amazon Prime Video Free, Prime Video\n💬 r/bollywood viewers—including fans who watched with their moms—were deeply moved by Kabir Khan & Kartik Aaryan's uplifting Olympic hero story.\n\nA man who faced one adversary after another with an undying spirit. His unwavering zeal and never give up attitude led to India's first individual gold medal in any form of the Olympics.",
+      "runtime": "142 min"
+    },
+    {
+      "id": "tt11772746",
+      "type": "movie",
+      "name": "Thiruchitrambalam",
+      "poster": "https://images.justwatch.com/poster/300575904/s718/thiruchitrambalam.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.9",
+      "genres": [
+        "Tamil-Dub",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.8/10 | Mom Fit: 9.6/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Amazon MX Player, Amazon Prime Video Free, MX Player\n💬 Universally adored feel-good classic with Kannada dub—Dhanush, Nithya Menen & Prakash Raj shine in this warm, funny slice-of-life rom-com.\n\nA guy-next-door tries to find romance in his life while also dealing with his personal problems. How long will it be before he realises what he is looking for is right next to him?",
+      "runtime": "133 min"
+    },
+    {
+      "id": "tt3767372",
+      "type": "movie",
+      "name": "Piku",
+      "poster": "https://images.justwatch.com/poster/694190/s718/piku.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "7.6",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.8/10 | Mom Fit: 9.6/10\n🔊 Hindi Audio | 📺 SonyLIV\n💬 Amitabh Bachchan, Deepika Padukone & Irrfan Khan sparkle in Shoojit Sircar's hilarious, tender road-trip family comedy classic.\n\nA taxi driver is caught between a dysfunctional relationship between a woman and her father as he drives them to Kolkata.",
+      "runtime": "123 min"
+    },
+    {
+      "id": "tt2926068",
+      "type": "movie",
+      "name": "Manam",
+      "poster": "https://images.justwatch.com/poster/339953769/s718/manam.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "8.0",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Kids & Family"
+      ],
+      "description": "★ Reddit: 8.8/10 | Mom Fit: 9.6/10\n🔊 Telugu Audio | 📺 JioHotstar, Sun NXT, ZEE5\n💬 Three generations of the Akkineni family sparkle in this magical, tear-jerking, hilarious Telugu reincarnation family classic.\n\nA married couple die in an accident, leaving behind a son. As he grows up and becomes successful, he comes across reincarnations of his father and mother as youngsters, and vows to bring them back together.",
+      "runtime": "163 min"
+    },
+    {
+      "id": "tt3322420",
+      "type": "movie",
+      "name": "Queen",
+      "poster": "https://images.justwatch.com/poster/312771458/s718/queen.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "8.1",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.9/10 | Mom Fit: 9.5/10\n🔊 Hindi Audio | 📺 Prime Video, Vi Movies & TV\n💬 Kangana Ranaut's joyous solo honeymoon adventure in Paris & Amsterdam—funny, empowering, and endlessly uplifting.\n\nRani, a 24-year-old homely girl, decides to go on her honeymoon alone when her fiancé calls off the wedding. Traveling around Europe, she finds joy, makes friends, and gains new-found independence.",
+      "runtime": "146 min"
+    },
+    {
+      "id": "tt37161355",
+      "type": "movie",
+      "name": "Daadi Ki Shaadi",
+      "poster": "https://images.justwatch.com/poster/344275080/s718/dadi-ki-shadi.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 7.2/10 | Mom Fit: 8.4/10\n🔊 Hindi Audio | 📺 Netflix\n💬 r/bollywood calls Neetu Kapoor & Kapil Sharma's Netflix comedy a simple, warm family entertainer with genuine household charm.\n\nA grandmother’s mishap with a social media post causes consternation amongst her children and threatens the prospect of her granddaughter’s wedding.",
+      "runtime": "150 min"
+    },
+    {
+      "id": "tt0367110",
+      "type": "movie",
+      "name": "Swades",
+      "poster": "https://images.justwatch.com/poster/16034036/s718/swades-we-the-people.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "8.2",
+      "genres": [
+        "Hindi",
+        "Drama",
+        "Made in Europe"
+      ],
+      "description": "★ Reddit: 9.1/10 | Mom Fit: 9.3/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Shah Rukh Khan's tender, deeply moving homecoming story of a NASA scientist reconnecting with rural India—timeless cinema.\n\nA successful Indian scientist returns home to his village to take his nanny back to America with him, and in the process rediscovers his roots.",
+      "runtime": "195 min"
+    },
+    {
+      "id": "tt31712109",
+      "type": "movie",
+      "name": "Maruthi Nagar Subramanyam",
+      "poster": "https://images.justwatch.com/poster/320319687/s718/maruthi-nagar-subramanyam.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.6",
+      "genres": [
+        "Telugu",
+        "Comedy"
+      ],
+      "description": "★ Reddit: 8.1/10 | Mom Fit: 9.2/10\n🔊 Telugu Audio | 📺 Prime Video, aha\n💬 Rao Ramesh leads a laugh-out-loud middle-class Telugu family comedy about a sudden mystery ₹10 lakh deposit—hilarious, clean, and super fun!\n\nA father and son experience a sudden influx of wealth in their bank account, leading to comical mishaps and carefree escapades as they navigate their newfound riches.",
+      "background": "https://images.metahub.space/background/medium/tt31712109/img",
+      "runtime": "147 min"
+    },
+    {
+      "id": "tt14554338",
+      "type": "movie",
+      "name": "Cinema Bandi",
+      "poster": "https://images.justwatch.com/poster/251021093/s718/cinema-bandi.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.8",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.8/10 | Mom Fit: 9.5/10\n🔊 Telugu Audio | 📺 Netflix\n💬 A struggling auto driver finds a pricey camera and ropes his whole village into making a movie—Netflix's most heartwarming, hilarious Telugu gem!\n\nA struggling rickshaw driver’s life takes a rollicking turn when he comes upon an expensive camera and decides to make a film with his fellow villagers.",
+      "runtime": "98 min"
+    },
+    {
+      "id": "tt0456144",
+      "type": "movie",
+      "name": "Lage Raho Munna Bhai",
+      "poster": "https://images.justwatch.com/poster/344825893/s718/lage-raho-munna-bhai.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "8.0",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.8/10 | Mom Fit: 9.5/10\n🔊 Hindi Audio | 📺 JioHotstar\n💬 Munna and Circuit return in this wildly funny, deeply moving comedy classic blending slapstick laughs with gentle wisdom.\n\nLovable goon Munna falls for a morning radio host by the name of Jahnvi, who also runs an elders' home which an unscrupulous builder seeks to attain. In order to gain Jahnvi’s attention, he cheats his way to winning a Mahatma Gandhi radio quiz. When Jahnvi consequently expresses interest in Munna, he and his best friend Circuit attempt to keep up the facade.",
+      "background": "https://images.metahub.space/background/medium/tt0456144/img",
+      "runtime": "144 min"
+    },
+    {
+      "id": "tt0871012",
+      "type": "movie",
+      "name": "Rama Shama Bhama",
+      "poster": "https://images.justwatch.com/poster/321319679/s718/rama-shama-bhama.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "imdbRating": "8.0",
+      "genres": [
+        "Kannada",
+        "Comedy"
+      ],
+      "description": "★ Reddit: 8.8/10 | Mom Fit: 9.5/10\n🔊 Kannada Original | 📺 Sun NXT, Vi Movies & TV\n💬 Kamal Haasan & Ramesh Aravind's legendary Kannada laugh-riot classic—guaranteed non-stop living-room giggles for every generation!\n\nMust watch for who loves comedy in simple track Rama had best life with his wife.once he went to buy a new flat , he falls in love with priya. After they went to goa trip , Rama faces a lot of troubles",
+      "runtime": "180 min"
+    },
+    {
+      "id": "tt35045403",
+      "type": "movie",
+      "name": "Elumale",
+      "poster": "https://images.justwatch.com/poster/334958906/s718/elumale.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.7",
+      "genres": [
+        "Kannada",
+        "Crime",
+        "Drama",
+        "Mystery & Thriller",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.0/10 | Mom Fit: 8.5/10\n🔊 Kannada Original | 📺 ZEE5\n💬 r/ChitraLoka cheers this taut early-2000s MM Hills romantic thriller as a well-crafted, engaging Kannada family entertainer with great music.\n\nSet in 2004, a girl and a driver near the Tamil Nadu-Karnataka border become unwitting participants in a night filled with crime and conspiracy while trying to find each other.",
+      "runtime": "133 min"
     },
     {
       "id": "tt5074352",
@@ -85,6 +1190,220 @@
       "runtime": "161 min"
     },
     {
+      "id": "tt36642456",
+      "type": "movie",
+      "name": "Haq",
+      "poster": "https://images.justwatch.com/poster/337813962/s718/haq-2025.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.7",
+      "genres": [
+        "Hindi",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.1/10 | Mom Fit: 8.4/10\n🔊 Hindi Audio | 📺 Netflix\n💬 r/bollywood hails Yami Gautam's towering performance in this gripping, empowering 1980s women's rights courtroom drama on Netflix.\n\nIn 1980s India, Shazia Bano takes her husband to court after he abandons her and their children, sparking a national battle over faith, women’s rights, and justice.",
+      "runtime": "134 min"
+    },
+    {
+      "id": "tt32495687",
+      "type": "movie",
+      "name": "Sookshmadarshini",
+      "poster": "https://images.justwatch.com/poster/322846131/s718/sookshma-darshini.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.7",
+      "genres": [
+        "Malayalam-Dub",
+        "Comedy",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.5/10 | Mom Fit: 8.8/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 JioHotstar, Vi Movies & TV, aha\n💬 r/MalayalamMovies loves Nazriya & Basil Joseph's playful Rear-Window neighborhood mystery on JioHotstar—rewatchable, witty, and twisty.\n\nManuel returns with his mother to their former home in a middle-class neighbourhood. Suspicious of his intentions, Priyadarshini and her friends begin gathering clues, convinced he may be hiding something sinister.",
+      "runtime": "142 min"
+    },
+    {
+      "id": "tt23790740",
+      "type": "movie",
+      "name": "Srikanth",
+      "poster": "https://images.justwatch.com/poster/318429375/s718/sri-2023.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.4",
+      "genres": [
+        "Hindi",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.0/10 | Mom Fit: 9.2/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Rajkummar Rao & Jyotika shine in this inspiring, heartwarming Netflix true story of visually impaired entrepreneur Srikanth Bolla.\n\nBlind Srikanth gets into MIT, founds Bollant Industries. Pursues goals for visually impaired while facing entrepreneurial challenges, navigating personal sacrifices. Highlights obstacles overcome by the blind in academics and business.",
+      "runtime": "134 min"
+    },
+    {
+      "id": "tt6359554",
+      "type": "movie",
+      "name": "Raajakumara",
+      "poster": "https://images.justwatch.com/poster/249434053/s718/raajakumara.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.9",
+      "genres": [
+        "Kannada",
+        "Action & Adventure",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 9.6/10\n🔊 Kannada Original | 📺 Amazon MX Player, Amazon Prime Video Free, JioHotstar\n💬 Puneeth Rajkumar's timeless, clean family blockbuster celebrating respect for elders—an all-time Karnataka living-room favorite.\n\nSiddharth, a devoted son and a prince in his father's eyes, encounters numerous challenges while maintaining his pure character. Upon losing his family, he uncovers the hardships they faced and resolves to look after the elderly at an old age home. However, Jagannath attempts to thwart his noble endeavors.",
+      "runtime": "148 min"
+    },
+    {
+      "id": "tt27118357",
+      "type": "movie",
+      "name": "Amaran",
+      "poster": "https://images.justwatch.com/poster/321829305/s718/amaran-2024.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.1",
+      "genres": [
+        "Tamil-Dub",
+        "Action & Adventure",
+        "Drama",
+        "War & Military"
+      ],
+      "description": "★ Reddit: 8.7/10 | Mom Fit: 8.6/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 r/kollywood praises Sivakarthikeyan & Sai Pallavi's career-best performances in this stirring, heartfelt true story of Major Mukund Varadarajan.\n\nThe life of Major Mukund Varadarajan and is set against the backdrop of the Qazipathri Operation in Shopian, Kashmir, which took place back in 2014.",
+      "runtime": "167 min"
+    },
+    {
+      "id": "tt27510174",
+      "type": "movie",
+      "name": "Stree 2: Sarkate Ka Aatank",
+      "poster": "https://images.justwatch.com/poster/321157289/s718/stree-2.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "6.9",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Horror"
+      ],
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 9.0/10\n🔊 Hindi Audio | 📺 Prime Video\n💬 r/bollywood had theaters howling with laughter at Rajkummar Rao, Shraddha Kapoor & Pankaj Tripathi's wildly fun spooky sequel.\n\nA village celebrating victory over one ghost faces a headless predator abducting women who defy its traditions, while Vicky must reunite his friends and find a way to fight back before Chanderi falls under a new supernatural reign.",
+      "runtime": "147 min"
+    },
+    {
+      "id": "tt7725596",
+      "type": "movie",
+      "name": "Badhaai Ho",
+      "poster": "https://images.justwatch.com/poster/262827009/s718/badhaai-ho.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "7.9",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.7/10 | Mom Fit: 9.5/10\n🔊 Hindi Audio | 📺 JioHotstar, Vi Movies & TV\n💬 Ayushmann Khurrana, Neena Gupta & Gajraj Rao's clean, hilarious, heartwarming middle-class family comedy about a surprise late pregnancy.\n\nA 25-year-old man tries to suppress his embarrassment when his mother announces that she is pregnant.",
+      "runtime": "125 min"
+    },
+    {
+      "id": "tt2338151",
+      "type": "movie",
+      "name": "PK",
+      "poster": "https://images.justwatch.com/poster/253901926/s718/pk.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "8.1",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Drama",
+        "Science-Fiction"
+      ],
+      "description": "★ Reddit: 8.8/10 | Mom Fit: 9.4/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Rajkumar Hirani & Aamir Khan's charming, laugh-out-loud alien satire full of innocent humor, warmth, and clever social wit.\n\nA stranger in the city asks questions no one has asked before. Known only by his initials, the man's innocent questions and childlike curiosity take him on a journey of love, laughter and letting go.",
+      "runtime": "153 min"
+    },
+    {
+      "id": "tt2082197",
+      "type": "movie",
+      "name": "Barfi!",
+      "poster": "https://images.justwatch.com/poster/355349171/s718/barfi.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "8.1",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.8/10 | Mom Fit: 9.4/10\n🔊 Hindi Audio | 📺 JioHotstar, Prime Video\n💬 Anurag Basu's whimsical, Chaplinesque romance-comedy starring Ranbir Kapoor & Priyanka Chopra—sweet, funny, and soul-melting.\n\nThe heartwarming tale of Barfi, a charming deaf-mute young man from 1970s Darjeeling, and two unalike women who can't help but fall for him.",
+      "runtime": "151 min"
+    },
+    {
+      "id": "tt1093370",
+      "type": "movie",
+      "name": "Jab We Met",
+      "poster": "https://images.justwatch.com/poster/205787808/s718/jab-we-met.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "7.9",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.8/10 | Mom Fit: 9.4/10\n🔊 Hindi Audio | 📺 Amazon MX Player, Amazon Prime Video Free, JioHotstar\n💬 Imtiaz Ali's sparkling, endlessly rewatchable romantic comedy with Kareena Kapoor's iconic Geet and chartbuster music.\n\nA depressed wealthy businessman and a spunky carefree young woman embark on an unexpected journey that changes their lives.",
+      "runtime": "138 min"
+    },
+    {
+      "id": "tt28508934",
+      "type": "movie",
+      "name": "Kaantha",
+      "poster": "https://images.justwatch.com/poster/333746953/s718/kaantha.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.5",
+      "genres": [
+        "Tamil-Dub",
+        "Crime",
+        "Drama",
+        "History"
+      ],
+      "description": "★ Reddit: 8.5/10 | Mom Fit: 8.0/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 r/kollywood hails Dulquer Salmaan's 1950s Madras film-studio drama as one of 2025's best Tamil films with stunning craft and a killer ending.\n\nSet in the backdrop of a film set, in the 1950’s in post colonial Madras, the film is centred around the professional rivalry between a film-maker trying to make his seminal film and the top reigning actor who the director once introduced. The rivalry spirals around the leading actress, a debutante and as the relationship between the three.",
+      "runtime": "150 min"
+    },
+    {
+      "id": "tt38693888",
+      "type": "movie",
+      "name": "Youth",
+      "poster": "https://images.justwatch.com/poster/343548159/s718/youth-2026.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "genres": [
+        "Tamil-Dub",
+        "Comedy",
+        "Drama",
+        "Kids & Family",
+        "Romance"
+      ],
+      "description": "★ Reddit: 7.5/10 | Mom Fit: 8.0/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 r/kollywood enjoys Ken Karunas's debut for its hilarious first half and warm, relatable parent-child emotional beats in the second half.\n\n15-year-old Praveen enters adolescence determined to find true love before school ends. Through relationships and heartbreaks, he discovers love's real meaning, shaping his maturity and outlook on life.",
+      "runtime": "140 min"
+    },
+    {
+      "id": "tt28252641",
+      "type": "movie",
+      "name": "Krishnam Pranaya Sakhi",
+      "poster": "https://images.justwatch.com/poster/320064406/s718/krishnam-pranaya-sakhi.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.1",
+      "genres": [
+        "Kannada",
+        "Comedy",
+        "Romance"
+      ],
+      "description": "★ Reddit: 7.8/10 | Mom Fit: 9.3/10\n🔊 Kannada Original | 📺 Sun NXT, Vi Movies & TV\n💬 Golden Star Ganesh's massive 2024 Kannada family blockbuster on Sun NXT—clean comedy, chartbuster songs ('Dwapara'), and pure living-room charm.\n\nKrishna, a business tycoon, meets Pranaya, an orphan who runs an orphanage. Krishna, worried that his socio-economic status may separate him from Pranaya, pretends to be a driver and becomes employed by Pranaya. Pranaya soon learns about Krishna's identity, but she later accepts his love.",
+      "runtime": "161 min"
+    },
+    {
       "id": "tt5824826",
       "type": "movie",
       "name": "Pelli Choopulu",
@@ -100,6 +1419,39 @@
       ],
       "description": "★ Reddit: 8.9/10 | Mom Fit: 9.3/10\n🔊 Telugu Audio | 📺 Sun NXT, Vi Movies & TV\n💬 Adored on Reddit as a breezy, feel-good Telugu classic. Packed with clean, genuinely funny banter, charming leads, and a heartwarming story Mom will love.\n\nFed up with his carefree attitude, Prasanth's father fixes his marriage to make him responsible. However, meeting an ambitious girl changes his life for the better.",
       "runtime": "124 min"
+    },
+    {
+      "id": "tt27706855",
+      "type": "movie",
+      "name": "Laughing Buddha",
+      "poster": "https://images.justwatch.com/poster/320901613/s718/laughing-buddha.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "6.9",
+      "genres": [
+        "Kannada",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 7.9/10 | Mom Fit: 9.2/10\n🔊 Kannada Original | 📺 Prime Video, Sun NXT\n💬 Rishab Shetty-produced sweet, hilarious Kannada comedy-drama starring Pramod Shetty as a food-loving constable forced to get fit—100% Mom-friendly!\n\nExplores the life and personal struggles of a police head constable.",
+      "runtime": "131 min"
+    },
+    {
+      "id": "tt26745657",
+      "type": "movie",
+      "name": "Madgaon Express",
+      "poster": "https://images.justwatch.com/poster/321386754/s718/madgaon-express.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.0",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.5/10 | Mom Fit: 8.7/10\n🔊 Hindi Audio | 📺 Prime Video\n💬 Kunal Kemmu's directorial debut is a beloved Reddit comedy hit—Divyenndu, Pratik Gandhi & Avinash Tiwary deliver non-stop Goa-trip chaos and laughs.\n\nThe journey of three childhood friends who embark on a trip to Goa that goes completely off-track.",
+      "runtime": "143 min"
     },
     {
       "id": "tt39300072",
@@ -155,6 +1507,40 @@
       "runtime": "161 min"
     },
     {
+      "id": "tt29470244",
+      "type": "movie",
+      "name": "Vaazha",
+      "poster": "https://images.justwatch.com/poster/320974724/s718/vaazha.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.4",
+      "genres": [
+        "Malayalam-Dub",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.1/10 | Mom Fit: 9.0/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 JioHotstar\n💬 A hugely relatable, laugh-and-cry Malayalam comedy-drama on JioHotstar (with Kannada audio) about five 'backbencher' friends and their anxious parents.\n\nFour friends deemed 'losers' face immense pressure from parents and society upon entering adulthood. Their emotional tale sees them embark on a journey of self-discovery and acceptance, where love ultimately triumphs over judgment.",
+      "runtime": "125 min"
+    },
+    {
+      "id": "tt14989778",
+      "type": "movie",
+      "name": "Kanam",
+      "poster": "https://images.justwatch.com/poster/301294261/s718/kanam.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.8",
+      "genres": [
+        "Tamil-Dub",
+        "Drama",
+        "Fantasy",
+        "Mystery & Thriller",
+        "Science-Fiction"
+      ],
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 9.5/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 SonyLIV\n💬 A hidden masterpiece (Oke Oka Jeevitham / Kanam) with Kannada audio on SonyLIV—hilarious sci-fi time travel wrapped around an unforgettable mother-son bond!\n\nA struggling young musician, along with his two friends, with the help of a quantum physicist goes back in time to prevent the death of his mother. What happens next?",
+      "runtime": "154 min"
+    },
+    {
       "id": "tt32080876",
       "type": "movie",
       "name": "Dragon",
@@ -172,6 +1558,23 @@
       "runtime": "157 min"
     },
     {
+      "id": "tt15097358",
+      "type": "movie",
+      "name": "Bison Kaalamaadan",
+      "poster": "https://images.justwatch.com/poster/338870067/s718/bison-kaalamaadan.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.6",
+      "genres": [
+        "Tamil-Dub",
+        "Action & Adventure",
+        "Drama",
+        "Sport"
+      ],
+      "description": "★ Reddit: 8.4/10 | Mom Fit: 8.0/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 r/kollywood calls Mari Selvaraj's kabaddi drama on Netflix a brilliant, mature sports entertainer anchored by Pasupathy's towering father role.\n\nA young man fights to overcome violence plaguing his village and succeed as a professional kabaddi player.",
+      "runtime": "169 min"
+    },
+    {
       "id": "tt10214826",
       "type": "movie",
       "name": "Agent Sai Srinivasa Athreya",
@@ -187,6 +1590,154 @@
       ],
       "description": "★ Reddit: 8.8/10 | Mom Fit: 9.3/10\n🔊 Telugu • Kannada Audio Available | 📺 Amazon MX Player, Amazon Prime Video Free, MX Player\n💬 A massive Reddit favorite blending laugh-out-loud detective comedy with a genuinely clever mystery. Naveen Polishetty is super charming, making this an ideal, clean thriller-comedy for Mom.\n\nSai Sreenivas Athreya, a Nellore-based detective, faces trouble when he investigates the case of an unidentified body found near a railway track.",
       "runtime": "148 min"
+    },
+    {
+      "id": "tt2283748",
+      "type": "movie",
+      "name": "OMG: Oh My God!",
+      "poster": "https://images.justwatch.com/poster/312863621/s718/omg-oh-my-god.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "8.1",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Drama",
+        "Fantasy"
+      ],
+      "description": "★ Reddit: 8.8/10 | Mom Fit: 9.3/10\n🔊 Hindi Audio | 📺 JioHotstar\n💬 Paresh Rawal & Akshay Kumar's sharp, laugh-out-loud courtroom satire that stays entertaining, warm, and deeply thoughtful.\n\nA shopkeeper takes God to court when his shop is destroyed by an earthquake.",
+      "runtime": "125 min"
+    },
+    {
+      "id": "tt25400540",
+      "type": "movie",
+      "name": "Guruvayoor Ambalanadayil",
+      "poster": "https://images.justwatch.com/poster/316149824/s718/guruvayoor-ambalanadayil.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "6.7",
+      "genres": [
+        "Malayalam-Dub",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 7.8/10 | Mom Fit: 9.2/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 JioHotstar, Vi Movies & TV\n💬 Prithviraj & Basil Joseph ignite nonstop wedding-day comedy chaos in this joyous, clean JioHotstar crowd-pleaser (with Kannada audio)!\n\nA young man never wanted to marry because his girlfriend married someone else. Five years later, he was all set to get married. But a discovery about his bride's extended family forces him to reconsider? Will he marry her?",
+      "background": "https://images.metahub.space/background/medium/tt25400540/img",
+      "runtime": "132 min"
+    },
+    {
+      "id": "tt2350496",
+      "type": "movie",
+      "name": "The Lunchbox",
+      "poster": "https://images.justwatch.com/poster/175462083/s718/the-lunchbox.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "7.8",
+      "genres": [
+        "Hindi",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.9/10 | Mom Fit: 9.2/10\n🔊 Hindi Audio | 📺 JioHotstar\n💬 Irrfan Khan & Nimrat Kaur's charming, wistful Mumbai dabba-exchange romance—gentle, witty, and universally cherished.\n\nA mistaken delivery in Mumbai's famously efficient lunchbox delivery system (Mumbai's Dabbawallahs) connects a young housewife to a stranger in the dusk of his life. They build a fantasy world together through notes in the lunchbox. Gradually, this fantasy threatens to overwhelm their reality.",
+      "background": "https://images.metahub.space/background/medium/tt2350496/img",
+      "runtime": "104 min"
+    },
+    {
+      "id": "tt1562872",
+      "type": "movie",
+      "name": "Zindagi Na Milegi Dobara",
+      "poster": "https://images.justwatch.com/poster/315260027/s718/zindagi-na-milegi-dobara.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "8.2",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.9/10 | Mom Fit: 9.2/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Zoya Akhtar's sun-soaked Spain road-trip classic about three friends rediscovering joy, love, and life—pure comfort cinema.\n\nThree friends who were inseparable in childhood decide to go on a three-week-long bachelor road trip to Spain, in order to re-establish their bond and explore thrilling adventures, before one of them gets married. What will they learn of themselves and each other during the adventure?",
+      "runtime": "154 min"
+    },
+    {
+      "id": "tt26733325",
+      "type": "movie",
+      "name": "Homebound",
+      "poster": "https://images.justwatch.com/poster/331244519/s718/homebound-2025.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4",
+      "genres": [
+        "Hindi",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 7.8/10\n🔊 Hindi Audio | 📺 Netflix\n💬 r/bollywood is deeply moved by Neeraj Ghaywan's gorgeous friendship drama starring Ishaan Khatter & Vishal Jethwa—stunning storytelling on Netflix.\n\nTwo childhood friends from a small North Indian village chase a police job that promises them the dignity they’ve long been denied. But as they inch closer to their dream, mounting desperation threatens the bond that holds them together.",
+      "runtime": "122 min"
+    },
+    {
+      "id": "tt10895576",
+      "type": "movie",
+      "name": "Mimi",
+      "poster": "https://images.justwatch.com/poster/300510141/s718/mimi.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.8",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.5/10 | Mom Fit: 9.5/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Kriti Sanon & Pankaj Tripathi light up this joyous, deeply moving Netflix family dramedy about unexpected motherhood—an all-time Mom favorite.\n\nAn aspiring actress in a small town in Rajasthan agrees to bear a child for a visiting couple seeking a surrogate mother, but her experience takes an unexpected turn when they refuse to have the child anymore.",
+      "runtime": "132 min"
+    },
+    {
+      "id": "tt0420332",
+      "type": "movie",
+      "name": "Veer-Zaara",
+      "poster": "https://images.justwatch.com/poster/74691922/s718/veer-zaara.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "7.8",
+      "genres": [
+        "Hindi",
+        "Drama",
+        "Kids & Family",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 9.4/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Yash Chopra's sweeping, deeply emotional cross-border love story with Shah Rukh Khan, Preity Zinta & Rani Mukerji—timeless Mom comfort.\n\nSquadron Leader Veer Pratap Singh, a pilot in the Indian Air Force, rescues the stranded Zaara, a woman from Pakistan, following a bus accident, and their lives are forever bound.",
+      "runtime": "192 min"
+    },
+    {
+      "id": "tt28444513",
+      "type": "movie",
+      "name": "Pekamedalu",
+      "poster": "https://images.justwatch.com/poster/320583731/s718/pekamedalu.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.4",
+      "genres": [
+        "Telugu",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 8.8/10\n🔊 Telugu Audio | 📺 Prime Video\n💬 Praised on Telugu Reddit for its authentic storytelling—a grounded, spirited homemaker takes charge of her family's dignity against her dreamer husband.\n\nYoung married couple from heartlands face ideological divide. Varalaxmi, grounded homemaker values steady income. Laxman, jobless husband seeks shortcuts for entrepreneurial dreams.",
+      "background": "https://images.metahub.space/background/medium/tt28444513/img",
+      "runtime": "120 min"
+    },
+    {
+      "id": "tt10919132",
+      "type": "movie",
+      "name": "Love Mocktail",
+      "poster": "https://images.justwatch.com/poster/330514044/s718/love-mocktail.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.1",
+      "genres": [
+        "Kannada",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.7/10 | Mom Fit: 9.3/10\n🔊 Kannada Original | 📺 Prime Video\n💬 Darling Krishna & Milana Nagaraj's beloved Kannada romantic comedy-drama—starts with nostalgic laughs and ends with deeply moving love.\n\nLove Mocktail is a 2020 Indian Kannada-language romantic drama film directed by Krishna in his director debut and jointly produced by Krishna, Milana Nagaraj. The film stars Krishna, Milana Nagaraj in the lead roles. The film was released on 31 January 2020.",
+      "runtime": "153 min"
     },
     {
       "id": "tt20850406",
@@ -207,6 +1758,61 @@
       "runtime": "158 min"
     },
     {
+      "id": "tt7268738",
+      "type": "movie",
+      "name": "Minnal Murali",
+      "poster": "https://images.justwatch.com/poster/256820968/s718/minnal-murali.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.8",
+      "genres": [
+        "Malayalam-Dub",
+        "Action & Adventure",
+        "Comedy",
+        "Drama",
+        "Fantasy"
+      ],
+      "description": "★ Reddit: 8.8/10 | Mom Fit: 9.2/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 Netflix\n💬 Tovino Thomas stars in India's most lovable small-town superhero action-comedy on Netflix (with Kannada audio)—funny, rooted, and super entertaining!\n\nA tailor gains special powers after being struck by lightning but must take down an unexpected foe if he is to become the superhero his hometown in Kerala needs.",
+      "runtime": "158 min"
+    },
+    {
+      "id": "tt40769151",
+      "type": "movie",
+      "name": "The Great Grand Superhero: Aliens Ka Aagman",
+      "poster": "https://images.justwatch.com/poster/346936018/s718/the-great-grand-superhero-aliens-ka-aagman-2026.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Drama",
+        "Kids & Family",
+        "Science-Fiction"
+      ],
+      "description": "★ Reddit: 7.0/10 | Mom Fit: 8.2/10\n🔊 Hindi Audio | 📺 ZEE5\n💬 r/bollywood viewers call Jackie Shroff's heartwarming grandfather-grandson sci-fi family comedy a sweet, enjoyable watch for all ages.\n\nFollows a grandfather and grandson whose relationship transforms through the child's imagination when they encounter aliens.",
+      "background": "https://live.metahub.space/background/medium/tt40769151/img",
+      "runtime": "112 min"
+    },
+    {
+      "id": "tt33291871",
+      "type": "movie",
+      "name": "Mathu Vadalara 2",
+      "poster": "https://images.justwatch.com/poster/320026808/s718/mathu-vadalara-2.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.0",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Comedy",
+        "Crime",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.5/10 | Mom Fit: 8.5/10\n🔊 Telugu • Kannada Audio Available | 📺 Netflix\n💬 r/tollywood raves over Satya's nonstop comic riot in this clever, wildly funny crime-comedy sequel streaming on Netflix.\n\nBabu and Yesu, former delivery agents, embark on a thrilling mission as special agents, facing extraordinary challenges with humor, surprises, and nonstop excitement.",
+      "runtime": "139 min"
+    },
+    {
       "id": "tt8948790",
       "type": "movie",
       "name": "Jersey",
@@ -221,6 +1827,89 @@
       ],
       "description": "★ Reddit: 9.0/10 | Mom Fit: 9.0/10\n🔊 Telugu • Kannada Audio Available | 📺 JioHotstar, Sun NXT, Vi Movies & TV\n💬 Reddit considers it one of Telugu cinema's finest emotional dramas. Nani's heartfelt performance and the deeply touching father-son bond make it an incredible watch for Mom.\n\nAfter his career fails to take off, a gifted cricketer in his mid-thirties decides that he’s not ready to give up quite yet.",
       "runtime": "160 min"
+    },
+    {
+      "id": "tt30138258",
+      "type": "movie",
+      "name": "Moorane Krishnappa",
+      "poster": "https://images.justwatch.com/poster/320588413/s718/moorane-krishnappa.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.3",
+      "genres": [
+        "Kannada",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.0/10 | Mom Fit: 8.9/10\n🔊 Kannada Original | 📺 Prime Video\n💬 Rangayana Raghu & Sampath Maitreya bring sharp rural laughs in this witty Kannada village-politics comedy-satire on Prime Video.\n\nVeeranna builds a Ganesha temple for re-election. Celebrity inauguration derailed by tragic death. Village seeks replacement. Krishnappa's friend Nandish promises CM's presence, giving village hope and making Krishnappa a hero.",
+      "background": "https://live.metahub.space/background/medium/tt30138258/img",
+      "runtime": "141 min"
+    },
+    {
+      "id": "tt26738153",
+      "type": "movie",
+      "name": "Ibbani Tabbida Ileyali",
+      "poster": "https://images.justwatch.com/poster/320061723/s718/ibbani-tabbida-ileyali-2024.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.1",
+      "genres": [
+        "Kannada",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.1/10 | Mom Fit: 8.8/10\n🔊 Kannada Original | 📺 Prime Video\n💬 Paramvah Studios' soulful, visually gorgeous Kannada romantic drama on Prime Video with soothing music and heartfelt nostalgia.\n\nWhat defines love? Memories that you can fondly look at? Tomorrow's dream of togetherness? Or the longing after separation?  Ibbani Tabbida Ileyali is a poetic tale of romance that intends to celebrate unconditional love. An attempt to capture the essence of yesterday's romance, the relevance of today's and the perpetual nature of it that can stand the test of the future!  We aspire to make you sing, smile, dance and savour the sweet melancholy. A story that spans a decade encapsulating the days of college, career aspirations and adulthood! Urban cityscape, the greens and more importantly the dreamy atmospherics. There's a scent of summer, the warmth of winter and the melody of monsoon!",
+      "runtime": "160 min"
+    },
+    {
+      "id": "tt9430780",
+      "type": "movie",
+      "name": "Bell Bottom",
+      "poster": "https://images.justwatch.com/poster/240413219/s718/bell-bottom.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.1",
+      "genres": [
+        "Kannada",
+        "Comedy",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 9.3/10\n🔊 Kannada Original | 📺 JioHotstar\n💬 Rishab Shetty shines as an 80s retro detective in one of Kannada cinema's funniest, smartest family mystery comedies!\n\nA fun ride to the 80s where a detective solves the mystery of serial police station robbery.",
+      "runtime": "140 min"
+    },
+    {
+      "id": "tt0995031",
+      "type": "movie",
+      "name": "Bhool Bhulaiyaa",
+      "poster": "https://images.justwatch.com/poster/28938186/s718/bhool-bhulaiyaa.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "7.5",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Horror",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 9.3/10\n🔊 Hindi Audio | 📺 JioHotstar, Netflix, Vi Movies & TV\n💬 Akshay Kumar, Vidya Balan & Paresh Rawal's iconic haunted-palace mystery comedy—equal parts hilarious laughs and thrilling suspense.\n\nNRI Siddharth Chaturvedi and his wife Avni return to Siddharth's family's ancestral Varanasi palace while disregarding warnings of a curse and paranormal phenomena. Soon enough, inexplicable events begin occuring, which forces Siddharth to consult the eccentric psychiatrist Aditya Shrivastav to help solve the mystery.",
+      "runtime": "158 min"
+    },
+    {
+      "id": "tt35723557",
+      "type": "movie",
+      "name": "Idhayam Murali",
+      "poster": "https://images.justwatch.com/poster/355198574/s718/idhayam-murali.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.9",
+      "genres": [
+        "Tamil-Dub",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 7.3/10 | Mom Fit: 7.9/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 r/kollywood finds Atharvaa's nostalgic romance a fun, easy OTT watch on Netflix with laugh-out-loud moments and good music.\n\nA young man navigates the complexities of unrequited love, finding that even as years pass and life takes unexpected turns, certain emotions remain deeply embedded in his heart.",
+      "runtime": "164 min"
     },
     {
       "id": "tt2258337",
@@ -241,6 +1930,403 @@
       "runtime": "145 min"
     },
     {
+      "id": "tt38990864",
+      "type": "movie",
+      "name": "Dhoomakethu",
+      "poster": "https://images.justwatch.com/poster/356113629/s718/dhoomakethu.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "genres": [
+        "Malayalam-Dub",
+        "Comedy",
+        "Fantasy",
+        "Science-Fiction"
+      ],
+      "description": "★ Reddit: 7.4/10 | Mom Fit: 7.8/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 Netflix\n💬 r/MalayalamMovies calls this wedding-morning time-loop sci-fi comedy on Netflix a fun, breezy watch with playful twists.\n\nOn the morning of his wedding, 36-year-old Kuttan wakes from a disturbing dream about his own death. As the day unfolds, familiar moments begin to repeat, and reality becomes increasingly difficult to distinguish from memory. Realising that something is terribly wrong, Kuttan races to uncover the truth before the day repeats itself.",
+      "runtime": "122 min"
+    },
+    {
+      "id": "tt14780126",
+      "type": "movie",
+      "name": "Murphy",
+      "poster": "https://images.justwatch.com/poster/321534336/s718/murphy.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "6.9",
+      "genres": [
+        "Kannada",
+        "Drama",
+        "Mystery & Thriller",
+        "Romance",
+        "Science-Fiction"
+      ],
+      "description": "★ Reddit: 7.9/10 | Mom Fit: 8.9/10\n🔊 Kannada Original | 📺 AP International South Cinema, Prime Video\n💬 Prabhu Mundkur & Roshni Prakash shine in this charming, inventive Kannada feel-good romance where a vintage radio bridges generations.\n\nOrdinary guy David's life takes an extraordinary turn after interacting with his late grandfather's peculiar radio.",
+      "runtime": "136 min"
+    },
+    {
+      "id": "tt27744719",
+      "type": "movie",
+      "name": "Thiru.Manickam",
+      "poster": "https://images.justwatch.com/poster/322814862/s718/thiru-manickam.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.9",
+      "genres": [
+        "Tamil-Dub",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.9/10 | Mom Fit: 8.9/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Vi Movies & TV\n💬 Samuthirakani shines in a warm, old-school feel-good Tamil drama (with Kannada audio) about an honest family man whose kindness transforms lives.\n\nIn today's digital world, Manickam, a man determined to live an honest life, is tested and troubled by his family, relatives and many others. What did Manickam do to find himself in such a situation? How does he overcome the trials that question his integrity? This story unfolds in a simple yet engaging and thrilling way, keeping you hooked till the very end",
+      "runtime": "122 min"
+    },
+    {
+      "id": "tt26699538",
+      "type": "movie",
+      "name": "Samajavaragamana",
+      "poster": "https://images.justwatch.com/poster/330253247/s718/samajavaragamana.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.4",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama",
+        "Kids & Family",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 9.2/10\n🔊 Telugu Audio | 📺 Prime Video, aha\n💬 One of Telugu cinema's cleanest laugh-out-loud family comedies—hilarious middle-class banter with zero vulgarity.\n\nA lifelong university student struggling to pass his exams enlists the help of his son and his lovestruck friend. Hijinks ensue amidst blossoming love and comic bust-ups.",
+      "runtime": "140 min"
+    },
+    {
+      "id": "tt15891388",
+      "type": "movie",
+      "name": "Miss. Shetty Mr. Polishetty",
+      "poster": "https://images.justwatch.com/poster/306535679/s718/miss-shetty-mr-polishetty.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "6.9",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama",
+        "Mystery & Thriller",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.3/10 | Mom Fit: 9.1/10\n🔊 Telugu • Kannada Audio Available | 📺 Netflix\n💬 r/tollywood hails Naveen Polishetty & Anushka Shetty's Netflix comedy as 2023's funniest Telugu rom-com—clean laughs and genuine emotional connect.\n\nMiss Shetty is a feminist living in London and wants to be single forever. Mr. Polishetty from Hyderabad in Telangana, India, wants to be in a committed relationship. The two appear to be in different stages of life but somehow connect.",
+      "runtime": "149 min"
+    },
+    {
+      "id": "tt12091980",
+      "type": "movie",
+      "name": "Thinkalazhcha Nishchayam",
+      "poster": "https://images.justwatch.com/poster/320731386/s718/thinkalazhcha-nishchayam.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.7",
+      "genres": [
+        "Malayalam-Dub",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 9.2/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 SonyLIV, Vi Movies & TV\n💬 A sparkling North Kerala engagement-eve family comedy on SonyLIV (with Kannada audio)—packed with sharp humor and endearing family chaos.\n\nSet in Kanhangad, a modest town in North Kerala, arrangements are underway for Vijayan's second daughter, Suja's engagement. On what should be a perfect ceremony, the bride is having second thoughts, her father is in a financial mess, and as members of their family arrive one by one, family secrets start to surface. Set within the two days preceding the ceremony, the entire film happens in and around Vijayan's house.",
+      "runtime": "107 min"
+    },
+    {
+      "id": "tt9742334",
+      "type": "movie",
+      "name": "Brochevarevarura",
+      "poster": "https://images.justwatch.com/poster/219320302/s718/brochevarevaru-ra.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.0",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Crime",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.7/10 | Mom Fit: 9.1/10\n🔊 Telugu Audio | 📺 Prime Video\n💬 Sree Vishnu, Nivetha Thomas & Satya deliver one of Telugu cinema's cleverest, funniest, clean comedy-of-errors thrillers!\n\nThis is the story of 'R3 batch' consisting of Rocky, Rambo and Rahul, three friends who keep failing every year and are stuck with studying inter.",
+      "runtime": "138 min"
+    },
+    {
+      "id": "tt8108202",
+      "type": "movie",
+      "name": "Stree",
+      "poster": "https://images.justwatch.com/poster/302443100/s718/stree.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "7.5",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Drama",
+        "Horror"
+      ],
+      "description": "★ Reddit: 8.7/10 | Mom Fit: 9.1/10\n🔊 Hindi Audio | 📺 JioHotstar, Prime Video\n💬 The hilarious horror-comedy phenomenon that started it all—spooky fun, witty dialogue, and Pankaj Tripathi at his comic best.\n\nSet in the town of Chanderi, Stree is based on the urban legend of Nale Ba that went viral in Karnataka in the 1990s, and features Shraddha Kapoor and Rajkummar Rao in pivotal roles.",
+      "runtime": "128 min"
+    },
+    {
+      "id": "tt28283958",
+      "type": "movie",
+      "name": "Aachar & Co",
+      "poster": "https://images.justwatch.com/poster/307284619/s718/aachar-and-co.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.8",
+      "genres": [
+        "Kannada",
+        "Comedy",
+        "Drama",
+        "Kids & Family"
+      ],
+      "description": "★ Reddit: 8.1/10 | Mom Fit: 9.2/10\n🔊 Kannada Original | 📺 Prime Video\n💬 r/ChitraLoka loves this charming, nostalgic 1960s Bengaluru family comedy-drama with lovely music and heartwarming sisterhood—like a classic Kannada novel.\n\nSet against the backdrop of 1960s Bangalore, Aachar & Co. follows the journey of a traditional family as they navigate the challenges of embracing modernity while honouring their roots. The film brings together a delightful mix of nostalgia, humour, and drama, capturing the essence of that era.",
+      "runtime": "103 min"
+    },
+    {
+      "id": "tt32843331",
+      "type": "movie",
+      "name": "Janaka Aithe Ganaka",
+      "poster": "https://images.justwatch.com/poster/321957672/s718/janaka-aithe-ganaka.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.4",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 7.9/10 | Mom Fit: 8.8/10\n🔊 Telugu Audio | 📺 aha\n💬 Suhas stars in a clever, clean middle-class Telugu satire-comedy on aha packed with relatable family banter and a funny courtroom twist.\n\nA young married man rejects parenthood, calculating costs for a child's upbringing. He determines his income insufficient for education, quality of life, and other expenses, leading to his decision against having children at that time.",
+      "background": "https://images.metahub.space/background/medium/tt32843331/img",
+      "runtime": "138 min"
+    },
+    {
+      "id": "tt11410312",
+      "type": "movie",
+      "name": "Falimy",
+      "poster": "https://images.justwatch.com/poster/309395361/s718/falimy.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.3",
+      "genres": [
+        "Malayalam-Dub",
+        "Comedy",
+        "Drama",
+        "Kids & Family"
+      ],
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 9.1/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 JioHotstar\n💬 Basil Joseph's chaotic, laugh-out-loud dysfunctional family pilgrimage to Varanasi—streaming with Kannada audio on JioHotstar, pure Mom gold.\n\nDuring a dysfunctional family's chaotic pilgrimage to a spiritual shrine, their elderly patriarch goes missing.",
+      "runtime": "125 min"
+    },
+    {
+      "id": "tt30007502",
+      "type": "movie",
+      "name": "Gustaakh Ishq",
+      "poster": "https://images.justwatch.com/poster/338431592/s718/gustaakh-ishq.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.1",
+      "genres": [
+        "Hindi",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 7.6/10 | Mom Fit: 8.3/10\n🔊 Hindi Audio | 📺 JioHotstar\n💬 r/bollywood calls Vijay Varma, Fatima Sana Shaikh & Naseeruddin Shah's Old Delhi romance a lovely, poetic feel-good breath of fresh air.\n\nOn a pursuit to save his father's printing press in the heart of Purani Delhi, a man becomes a disciple of a revered poet and falls in love with his daughter. Torn between his love and honoring his mentor, he must make a choice that could change his life forever.",
+      "background": "https://live.metahub.space/background/medium/tt30007502/img",
+      "runtime": "128 min"
+    },
+    {
+      "id": "tt13528564",
+      "type": "movie",
+      "name": "Ante... Sundaraniki!",
+      "poster": "https://images.justwatch.com/poster/321381229/s718/ante-sundharaniki.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.6",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Kids & Family",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.5/10 | Mom Fit: 9.2/10\n🔊 Telugu Audio | 📺 Netflix\n💬 Nani & Nazriya Nazim are pure magic in Vivek Athreya's clever, clean, laugh-out-loud interfaith family comedy on Netflix.\n\nA man from a Brahmin family falls in love with a Christian girl. In order to convince their parents, they say contrasting lies which complicates the situation and leads to a comedy of errors.",
+      "runtime": "173 min"
+    },
+    {
+      "id": "tt11374902",
+      "type": "movie",
+      "name": "Doctor",
+      "poster": "https://images.justwatch.com/poster/242620509/s718/doctor.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.4",
+      "genres": [
+        "Tamil-Dub",
+        "Action & Adventure",
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 9.1/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Goldmines Play, Netflix, Sun NXT\n💬 Sivakarthikeyan & Nelson's deadpan dark-comedy rescue thriller on Netflix (with Kannada audio)—one of the funniest, smartest entertainers ever made.\n\nAn army doctor helps his love interest's family to find their kidnapped daughter using a unique strategy: conducting a kidnapping of their own.",
+      "runtime": "150 min"
+    },
+    {
+      "id": "tt10295212",
+      "type": "movie",
+      "name": "Shershaah",
+      "poster": "https://images.justwatch.com/poster/248507471/s718/shershaah.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.2",
+      "genres": [
+        "Hindi",
+        "Action & Adventure",
+        "Drama",
+        "Mystery & Thriller",
+        "War & Military"
+      ],
+      "description": "★ Reddit: 8.7/10 | Mom Fit: 9.0/10\n🔊 Hindi Audio | 📺 Prime Video\n💬 Sidharth Malhotra & Kiara Advani deliver a stirring, deeply emotional tribute to Kargil hero Captain Vikram Batra with unforgettable music.\n\nInspired by the life of Captain Vikram Batra (PVC), the film celebrates his bravery, valiant spirit and honors his invaluable sacrifice during the Kargil War of 1999, at the age of 24.",
+      "background": "https://images.metahub.space/background/medium/tt10295212/img",
+      "runtime": "135 min"
+    },
+    {
+      "id": "tt2356180",
+      "type": "movie",
+      "name": "Bhaag Milkha Bhaag",
+      "poster": "https://images.justwatch.com/poster/178764388/s718/bhaag-milkha-bhaag.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "8.2",
+      "genres": [
+        "Hindi",
+        "Drama",
+        "Sport"
+      ],
+      "description": "★ Reddit: 8.7/10 | Mom Fit: 9.0/10\n🔊 Hindi Audio | 📺 Prime Video\n💬 Farhan Akhtar's stirring, emotional sports biopic of the Flying Sikh Milkha Singh—epic storytelling and uplifting triumph.\n\nThe true story of the \"Flying Sikh\" world champion runner and Olympian Milkha Singh who overcame the massacre of his family, civil war during the India-Pakistan partition, and homelessness to become one of India's most iconic athletes.",
+      "background": "https://images.metahub.space/background/medium/tt2356180/img",
+      "runtime": "186 min"
+    },
+    {
+      "id": "tt9098938",
+      "type": "movie",
+      "name": "Sharmaji Namkeen",
+      "poster": "https://images.justwatch.com/poster/309944889/s718/sharmaji-namkeen.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.4",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Drama",
+        "Kids & Family"
+      ],
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 9.4/10\n🔊 Hindi Audio | 📺 Prime Video\n💬 A joyful, clean Prime Video comedy-drama celebrating a lovable 60-year-old widower who discovers a new lease on life through cooking—Mom gold!\n\nA light-hearted coming-of-age story of a lovable 60-year-old-man.",
+      "background": "https://images.metahub.space/background/medium/tt9098938/img",
+      "runtime": "119 min"
+    },
+    {
+      "id": "tt32324361",
+      "type": "movie",
+      "name": "Brahma Anandam",
+      "poster": "https://images.justwatch.com/poster/320321714/s718/brahma-anandam.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.8",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 7.4/10 | Mom Fit: 8.4/10\n🔊 Telugu Audio | 📺 aha\n💬 r/tollywood calls Brahmanandam & Vennela Kishore's comedy-drama a clean, heartfelt comfort watch balancing fun moments and warm emotion.\n\nBrahma Anandam is a Telugu romantic comedy entertainer movie directed by RVS Nikhil. The movie casts Raja Goutham, Priya Vadlamani, and Aishwarya Holakkal in the main lead roles along with Brahmanandam, Vennela Kishore, and many others..",
+      "runtime": "148 min"
+    },
+    {
+      "id": "tt9537292",
+      "type": "movie",
+      "name": "Ala Vaikunthapurramuloo",
+      "poster": "https://images.justwatch.com/poster/347885603/s718/ala-vaikunthapurramuloo.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "7.3",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.3/10 | Mom Fit: 9.3/10\n🔊 Telugu Audio | 📺 Goldmines Play, Sun NXT\n💬 Allu Arjun & Trivikram's joyous, colorful family entertainer packed with breezy humor, heartwarming family drama, and iconic songs.\n\nAfter growing up enduring criticism from his father, a young man finds his world shaken upon learning he was switched at birth with a millionaire's son.",
+      "runtime": "165 min"
+    },
+    {
+      "id": "tt34984715",
+      "type": "movie",
+      "name": "Dhandoraa",
+      "poster": "https://images.justwatch.com/poster/340825137/s718/dhandoraa.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.2",
+      "genres": [
+        "Telugu",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.0/10 | Mom Fit: 7.9/10\n🔊 Telugu • Kannada Audio Available | 📺 Prime Video\n💬 Ranked among r/tollywood's top straight Telugu films of 2025—a rooted, deeply emotional village social drama with strong performances.\n\nRaw drama where laughs and emotion crash into stark realities. Earthbound stories pulse with defiance, human spirit, and hope.",
+      "background": "https://live.metahub.space/background/medium/tt34984715/img",
+      "runtime": "135 min"
+    },
+    {
+      "id": "tt31897917",
+      "type": "movie",
+      "name": "The Mehta Boys",
+      "poster": "https://images.justwatch.com/poster/333685339/s718/the-mehta-boys.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.1",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 7.9/10 | Mom Fit: 8.7/10\n🔊 Hindi • Kannada Audio Available | 📺 Prime Video\n💬 Boman Irani's warm, finely acted directorial debut about a prickly father and son forced to spend 48 healing hours together (with Kannada audio).\n\nAfter the loss of his mother, Amay, a struggling young architect is forced to live for 48 hours with the one person he cannot stand, his father. It seems like a recipe for disaster. Wrong! It's much worse. Will the young architect crumble or will this bumpy ride help him rebuild his relationship with his crabby old man?",
+      "background": "https://images.metahub.space/background/medium/tt31897917/img",
+      "runtime": "116 min"
+    },
+    {
+      "id": "tt7518786",
+      "type": "movie",
+      "name": "83",
+      "poster": "https://images.justwatch.com/poster/279877008/s718/83.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.5",
+      "genres": [
+        "Hindi",
+        "Drama",
+        "History",
+        "Sport"
+      ],
+      "description": "★ Reddit: 8.4/10 | Mom Fit: 9.2/10\n🔊 Hindi • Kannada Audio Available | 📺 JioHotstar, Netflix, Vi Movies & TV\n💬 Relive India's magical 1983 World Cup triumph in Kabir Khan's joyous, tear-jerking crowd-pleaser on Netflix/JioHotstar (with Kannada audio).\n\nOn the 25th of June 1983, the Lord’s Cricket Ground witnessed one of the biggest underdog stories in the history of sports. Fourteen inspired players - led by a man's self-belief and conviction - fought against all odds and orchestrated India’s greatest sporting triumph by beating the two-time World Champions West Indies.",
+      "runtime": "160 min"
+    },
+    {
+      "id": "tt18568902",
+      "type": "movie",
+      "name": "Kaun Pravin Tambe?",
+      "poster": "https://images.justwatch.com/poster/269433073/s718/kaun-pravin-tambe-2022.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.3",
+      "genres": [
+        "Hindi",
+        "Drama",
+        "Sport"
+      ],
+      "description": "★ Reddit: 8.5/10 | Mom Fit: 9.1/10\n🔊 Hindi Audio | 📺 JioHotstar\n💬 Shreyas Talpade shines in this heartwarming true story of Pravin Tambe making his IPL debut at age 41—pure family inspiration on JioHotstar.\n\nMumbai-born leg-spinner Pravin Tambe made his debut in professional cricket at the age of 41 in the IPL for Rajasthan Royals in 2013 not having played any international or even first-class cricket before that. The story traces the extraordinary journey of Tambe as he became the oldest debutant - at an age when most cricketers have retired or are on the verge of retirement - a modern-day fable of an underdog who fought against his destiny.",
+      "background": "https://images.metahub.space/background/medium/tt18568902/img",
+      "runtime": "133 min"
+    },
+    {
       "id": "tt7466810",
       "type": "movie",
       "name": "777 Charlie",
@@ -258,6 +2344,23 @@
       "runtime": "166 min"
     },
     {
+      "id": "tt28359277",
+      "type": "movie",
+      "name": "#AAY",
+      "poster": "https://images.justwatch.com/poster/320444581/s718/aay.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "6.4",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 7.7/10 | Mom Fit: 8.8/10\n🔊 Telugu • Kannada Audio Available | 📺 Netflix\n💬 A breezy, heartwarming Godavari village friendship and romance comedy on Netflix (with Kannada audio)—light, funny, and easygoing.\n\nWhen a man comes home between covid lockdowns, he connects with old friends and falls for a woman who feels influenced by her caste, while finding love.",
+      "runtime": "142 min"
+    },
+    {
       "id": "tt41101621",
       "type": "movie",
       "name": "Habeebi",
@@ -272,6 +2375,122 @@
       ],
       "description": "★ Reddit: 7.4/10 | Mom Fit: 7.5/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 SonyLIV\n💬 A heartfelt, poetic romance drama praised by viewers for genuine emotion, good writing, and a refreshing change of pace from loud commercial films.\n\nFollows a boy and girl in a Muslim neighbourhood in southern Tamil Nadu whose romance divides their community.",
       "runtime": "150 min"
+    },
+    {
+      "id": "tt32402578",
+      "type": "movie",
+      "name": "Pogumidam Vegu Thooramillai",
+      "poster": "https://images.justwatch.com/poster/319873978/s718/pogumidam-vegu-thooramillai.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.3",
+      "genres": [
+        "Tamil-Dub",
+        "Drama"
+      ],
+      "description": "★ Reddit: 7.9/10 | Mom Fit: 8.6/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Prime Video\n💬 A touching, humane U-rated Tamil road drama on Prime Video (with Kannada audio) filled with quiet humor and kindness.\n\nRevolves around a unique story of transporting a body due to financial issues and the problems entrailed when humanitarian concerns dominate selfishness.",
+      "background": "https://live.metahub.space/background/medium/tt32402578/img",
+      "runtime": "133 min"
+    },
+    {
+      "id": "tt11306376",
+      "type": "movie",
+      "name": "Jathi Ratnalu",
+      "poster": "https://images.justwatch.com/poster/242702785/s718/jaathi-ratnalu.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.4",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Crime"
+      ],
+      "description": "★ Reddit: 8.4/10 | Mom Fit: 9.1/10\n🔊 Telugu Audio | 📺 Amazon MX Player, Amazon Prime Video Free, MX Player\n💬 Naveen Polishetty & his goofy friends deliver pure, stress-busting, clean comedy mayhem in this runaway Telugu laugh riot.\n\nThree young men leave their village to find decent jobs in the city. However, they find themselves in a pickle when a minister blackmails them for a lost mobile phone.",
+      "runtime": "148 min"
+    },
+    {
+      "id": "tt18951176",
+      "type": "movie",
+      "name": "Gulmohar",
+      "poster": "https://images.justwatch.com/poster/320700254/s718/gulmohar-2023.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.6",
+      "genres": [
+        "Hindi",
+        "Drama",
+        "Kids & Family"
+      ],
+      "description": "★ Reddit: 8.1/10 | Mom Fit: 8.9/10\n🔊 Hindi Audio | 📺 JioHotstar, Vi Movies & TV\n💬 Sharmila Tagore & Manoj Bajpayee anchor this tender, relatable JioHotstar family portrait about three generations saying goodbye to their ancestral home.\n\nFollows the final four days of the Batra family living in their 31-year-old family home as they move to a new city.",
+      "background": "https://images.metahub.space/background/medium/tt18951176/img",
+      "runtime": "131 min"
+    },
+    {
+      "id": "tt32106143",
+      "type": "movie",
+      "name": "Love Mocktail 2",
+      "poster": "https://images.justwatch.com/poster/321172259/s718/love-mocktail-2.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.1",
+      "genres": [
+        "Kannada",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.3/10 | Mom Fit: 9.1/10\n🔊 Kannada Original | 📺 Prime Video\n💬 Darling Krishna's beloved Kannada sequel on Prime Video blends tear-jerking romance with hilarious road-trip comedy and memorable songs.\n\nA sequel to Love Mocktail. Revolves around Aadi after the demise of his wife Nidhi. How does he move on from such a loss?",
+      "runtime": "140 min"
+    },
+    {
+      "id": "tt2359746",
+      "type": "movie",
+      "name": "Pancharangi",
+      "poster": "https://images.justwatch.com/poster/320707408/s718/pancharangi.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "7.5",
+      "genres": [
+        "Kannada",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.4/10 | Mom Fit: 9.0/10\n🔊 Kannada Original | 📺 Sun NXT\n💬 Yogaraj Bhat's breezy coastal Kannada family comedy-drama with Diganth, Nidhi Subbaiah & Anant Nag—witty, colorful, and pure joy.\n\nA family goes to a village near Mangalore to finalize a bride for the elder son, Lucky, played by Pavan Kumar. Lucky is a US-based software professional, and is a teetotaler, always abiding by the pressure and demands of his parents, so much to the fact that he does not have the courage to speak out that he already has a girlfriend. Bharath Kumar, the youngest son, the character played by Diganth, is a carefree individual with weird ideas on life. Bharath meets a tomboyish girl, Ambika, who is the house-owner's niece, and they begin to mingle well due to the nature of their personalities.  However, following a few unusual twists and turns, the alliance is called off and the groom's family members walk out due to embarrassment. Ambika, who has now developed a strong feeling of love towards Bharath, goes ahead and confronts him. And finally, Bharath too says yes.",
+      "runtime": "123 min"
+    },
+    {
+      "id": "tt27802912",
+      "type": "movie",
+      "name": "Ace",
+      "poster": "https://images.justwatch.com/poster/331453669/s718/ace-2025.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.5",
+      "genres": [
+        "Tamil-Dub",
+        "Action & Adventure",
+        "Comedy",
+        "Crime",
+        "Romance"
+      ],
+      "description": "★ Reddit: 7.6/10 | Mom Fit: 8.0/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Prime Video\n💬 r/kollywood loves the Vijay Sethupathi + Yogi Babu combo in this breezy, no-cringe Malaysian heist comedy full of genuinely funny moments.\n\nKannan seeks a new life in a foreign country but gets dragged into a shark circle. A daring heist turns their hope into a curse, forcing him to outsmart fate itself.",
+      "background": "https://live.metahub.space/background/medium/tt27802912/img",
+      "runtime": "157 min"
+    },
+    {
+      "id": "tt29274198",
+      "type": "movie",
+      "name": "Nunakkuzhi",
+      "poster": "https://images.justwatch.com/poster/320737150/s718/nunakuzhi.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "6.8",
+      "genres": [
+        "Malayalam-Dub",
+        "Comedy",
+        "Crime"
+      ],
+      "description": "★ Reddit: 7.6/10 | Mom Fit: 8.7/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 Vi Movies & TV, ZEE5\n💬 Jeethu Joseph & Basil Joseph team up for a zippy, laugh-out-loud farce about a missing laptop and escalating white lies (Kannada audio on ZEE5).\n\nEby, an immature managing director desperately trying to retrieve his laptop from an income tax officer, finds himself caught in a web of deceit and his stupid decisions only lead him deeper into trouble.",
+      "runtime": "125 min"
     },
     {
       "id": "tt37645628",
@@ -291,6 +2510,105 @@
       "runtime": "150 min"
     },
     {
+      "id": "tt15341106",
+      "type": "movie",
+      "name": "Writer Padmabhushan",
+      "poster": "https://images.justwatch.com/poster/303881101/s718/writer-padmabhushan.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.5",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama",
+        "Kids & Family"
+      ],
+      "description": "★ Reddit: 8.0/10 | Mom Fit: 8.9/10\n🔊 Telugu Audio | 📺 Vi Movies & TV, ZEE5\n💬 Suhas stars in this sweet, clean Vijayawada family comedy-drama praised on r/tollywood for its warm parents-son bond and lovely surprise.\n\nPadmabhushan, a 25-year-old aspiring writer based out of Vijayawada and his middle class family, hopes to achieve greatness one day, or at least fame. When he falls for someone who loves his work, there comes a twist in the tale.",
+      "runtime": "123 min"
+    },
+    {
+      "id": "tt15944428",
+      "type": "movie",
+      "name": "Ghoomer",
+      "poster": "https://images.justwatch.com/poster/307074078/s718/ghoomer.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.6",
+      "genres": [
+        "Hindi",
+        "Drama",
+        "Sport"
+      ],
+      "description": "★ Reddit: 8.0/10 | Mom Fit: 8.9/10\n🔊 Hindi Audio | 📺 ZEE5\n💬 Abhishek Bachchan & Saiyami Kher shine in R. Balki's deeply inspiring, tear-jerking story of a one-armed cricketer defying the odds.\n\nAbhishek Bachchan and Saiyami Kher will be seen as left-handed cricketers in this film, which is a fictional story set against the backdrop of cricket.",
+      "background": "https://images.metahub.space/background/medium/tt15944428/img",
+      "runtime": "135 min"
+    },
+    {
+      "id": "tt3075360",
+      "type": "movie",
+      "name": "Googly",
+      "poster": "https://images.justwatch.com/poster/139196959/s718/googly.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "7.6",
+      "genres": [
+        "Kannada",
+        "Comedy",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.3/10 | Mom Fit: 9.0/10\n🔊 Kannada Original | 📺 Sun NXT, Vi Movies & TV, ZEE5\n💬 Yash & Kriti Kharbanda sparkle in Pawan Wadeyar's breezy, super-funny Kannada romantic comedy classic with evergreen songs.\n\nSharath and Swathi meet in Bangalore and fall in love but due to misunderstandings, they drift apart. Two years later, destiny brings them face-to-face at a friend's wedding.Less",
+      "runtime": "144 min"
+    },
+    {
+      "id": "tt35694565",
+      "type": "movie",
+      "name": "#Single",
+      "poster": "https://images.justwatch.com/poster/330908543/s718/single-2025.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.2",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Romance"
+      ],
+      "description": "★ Reddit: 7.5/10 | Mom Fit: 8.0/10\n🔊 Telugu • Kannada Audio Available | 📺 Prime Video\n💬 r/tollywood laughs hard at Sree Vishnu & Vennela Kishore's effortless comic timing in this breezy, joke-packed Telugu rom-com.\n\nA charming bachelor who, despite being adored by two women, is resolute in his decision to remain single.",
+      "runtime": "129 min"
+    },
+    {
+      "id": "tt7998242",
+      "type": "movie",
+      "name": "Avane Srimannarayana",
+      "poster": "https://images.justwatch.com/poster/358219872/s718/avane-srimannarayana.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.8",
+      "genres": [
+        "Kannada",
+        "Action & Adventure",
+        "Comedy",
+        "Drama",
+        "Fantasy"
+      ],
+      "description": "★ Reddit: 8.4/10 | Mom Fit: 8.9/10\n🔊 Kannada Original | 📺 Prime Video, aha\n💬 Rakshit Shetty's inventive, wildly fun retro cowboy treasure-hunt comedy-adventure—witty dialogues, great music, and full family entertainment.\n\nIn the pursuit of solving an ancient mystery of Amaravati, Narayana, a corrupt cop must battle the dangerous clan of dacoits and it's fierce leader.",
+      "runtime": "186 min"
+    },
+    {
+      "id": "tt15422244",
+      "type": "movie",
+      "name": "Saudi Vellakka",
+      "poster": "https://images.justwatch.com/poster/320283070/s718/saudi-vellakka.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.0",
+      "genres": [
+        "Malayalam-Dub",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.5/10 | Mom Fit: 8.8/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 SonyLIV, Vi Movies & TV\n💬 A tender, unforgettable Malayalam courtroom-family gem on SonyLIV (with Kannada audio) anchored by a remarkable grandmother's dignity.\n\nAbhilash Sasidharan receives a summons warrant to appear in court for a case from his childhood. Desperate to learn the truth, he finds a small conflict snowballed into a larger one that changed the lives of everyone involved",
+      "runtime": "146 min"
+    },
+    {
       "id": "tt4909506",
       "type": "movie",
       "name": "Godhi Banna Sadharana Mykattu",
@@ -306,6 +2624,57 @@
       ],
       "description": "★ Reddit: 8.5/10 | Mom Fit: 8.8/10\n🔊 Kannada Original | 📺 JioHotstar, Vi Movies & TV\n💬 Praised across Reddit as a Kannada cinema gem. Anant Nag's stellar performance and the tender father-son story blended with a missing-person mystery make it a heartfelt family watch.\n\nVenkob Rao, a widower suffering from Alzheimer's disease, is moved to an old-age home by his son. When he goes missing one day, he crosses swords with criminals.",
       "runtime": "143 min"
+    },
+    {
+      "id": "tt29606526",
+      "type": "movie",
+      "name": "The Girlfriend",
+      "poster": "https://images.justwatch.com/poster/338402640/s718/the-girlfriend-2025.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.2",
+      "genres": [
+        "Telugu",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 7.4/10\n🔊 Telugu • Kannada Audio Available | 📺 Netflix\n💬 r/tollywood hails Rahul Ravindran & Rashmika Mandanna's finely written, empowering college drama as one of 2025's freshest Telugu films.\n\nA college literature student falls for a charming man with a domineering streak, forcing her to confront the toxic truth of his desire.",
+      "runtime": "138 min"
+    },
+    {
+      "id": "tt36388163",
+      "type": "movie",
+      "name": "Dude",
+      "poster": "https://images.justwatch.com/poster/356440850/s718/dude-2025.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.3",
+      "genres": [
+        "Tamil-Dub",
+        "Action & Adventure",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 7.7/10 | Mom Fit: 7.8/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 r/kollywood enjoys Pradeep Ranganathan & Mamitha Baiju's brisk, energetic commercial rom-com on Netflix that keeps the laughs and heart flowing.\n\nChildhood friends Agan and Kural are inseparable. When Kural encounters romantic troubles, Agan must balance his hidden feelings for her with his desire to ensure her happiness.",
+      "runtime": "140 min"
+    },
+    {
+      "id": "tt15218638",
+      "type": "movie",
+      "name": "Mathu Vadalara",
+      "poster": "https://images.justwatch.com/poster/250871038/s718/mathu-vadalara.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.2",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Crime",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 8.7/10\n🔊 Telugu Audio | 📺 Prime Video\n💬 A hilarious, fast-paced Telugu dark-comedy mystery where a delivery boy's tiny scam snowballs into wild, laugh-out-loud twists.\n\nBabu is a delivery boy living with his friends Yesu and Abhi. Due to his meagre salary, he decides to quit, but then Yesu gives him an idea. The idea, however, soon spirals out of control and Babu finds himself deep in trouble. Will he survive the circumstances of his own actions?",
+      "runtime": "130 min"
     },
     {
       "id": "tt0986329",
@@ -326,6 +2695,378 @@
       "runtime": "143 min"
     },
     {
+      "id": "tt26914670",
+      "type": "movie",
+      "name": "Ondu Sarala Prema Kathe",
+      "poster": "https://images.justwatch.com/poster/320440152/s718/ondu-sarala-prema-kathe.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.3",
+      "genres": [
+        "Kannada",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 7.6/10 | Mom Fit: 8.6/10\n🔊 Kannada Original | 📺 ZEE5\n💬 r/ChitraLoka calls Vinay Rajkumar's musical love story an underrated, zero-boredom Kannada weekend feel-good watch.\n\nAthishay is a young man who wants to become a music director. Anu is a kind hearted and caring woman. When it comes to love, being a musician Athishay dreams of a woman who matches the rhythm of his heartbeat, and Anu is waiting for a person who is genuine & wishes good for others without expecting anything in return. In a twist of fate, Athisay and Anu get married to each other. However, they do not lose hope and continue their quest for true love.",
+      "runtime": "149 min"
+    },
+    {
+      "id": "tt27995594",
+      "type": "movie",
+      "name": "Munjya",
+      "poster": "https://images.justwatch.com/poster/319882477/s718/munjha.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "6.3",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Horror"
+      ],
+      "description": "★ Reddit: 7.6/10 | Mom Fit: 8.6/10\n🔊 Hindi Audio | 📺 JioHotstar, Vi Movies & TV\n💬 A super fun, breezy Konkan folklore horror-comedy from the Stree universe—great laughs, spooky charm, and enjoyable family popcorn entertainment.\n\nA young man's visit to his native village unveils a family secret and a vengeful spirit, the Munjya, who wants to get married. Now the young man must fight to protect himself and his love from Munjya's clutches.",
+      "runtime": "123 min"
+    },
+    {
+      "id": "tt28351127",
+      "type": "movie",
+      "name": "Swag",
+      "poster": "https://images.justwatch.com/poster/323749734/s718/swag.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.3",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 8.1/10\n🔊 Telugu Audio | 📺 Prime Video\n💬 Sree Vishnu plays four unforgettable roles in Hasith Goli's wildly inventive, funny, and emotionally rewarding Telugu comedy-mystery on Prime Video.\n\nFollows the swaganika bloodline which changes the matriarchal society to patriarchal society.",
+      "background": "https://images.metahub.space/background/medium/tt28351127/img",
+      "runtime": "150 min"
+    },
+    {
+      "id": "tt8590896",
+      "type": "movie",
+      "name": "Geetha Govindam",
+      "poster": "https://images.justwatch.com/poster/321539321/s718/geetha-govindam.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "7.7",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 9.0/10\n🔊 Telugu Audio | 📺 JioHotstar, Vi Movies & TV, ZEE5\n💬 Vijay Deverakonda & Rashmika Mandanna's breezy, super-charming Telugu romantic comedy packed with hilarious misunderstandings and hit songs.\n\nVijay Govind, a young college lecturer who dreams of marriage falls for Geetha, a level-headed woman who's wary of strangers and isn't easy to convince. While things seem to go smoothly, Vijay makes a terrible mistake which not only derails any hope for his love story, but also potential repercussions with his family.",
+      "runtime": "148 min"
+    },
+    {
+      "id": "tt24226474",
+      "type": "movie",
+      "name": "Jigarthanda DoubleX",
+      "poster": "https://images.justwatch.com/poster/309388953/s718/jigarthanda-doublex.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.0",
+      "genres": [
+        "Tamil-Dub",
+        "Action & Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 8.3/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix, Sun NXT\n💬 Karthik Subbaraj's acclaimed 1975 gangster-meets-filmmaker spectacle on Netflix (with Kannada audio)—funny, moving, and visually dazzling.\n\nIn 1975, a filmmaker agrees to collaborate on a film with a gangster who wishes to become a famous actor.",
+      "background": "https://images.metahub.space/background/medium/tt24226474/img",
+      "runtime": "172 min"
+    },
+    {
+      "id": "tt16103606",
+      "type": "movie",
+      "name": "Irugapatru",
+      "poster": "https://images.justwatch.com/poster/306862775/s718/irugapatru.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.1",
+      "genres": [
+        "Tamil-Dub",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.1/10 | Mom Fit: 8.7/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 Warmly praised on r/kollywood—a mature, relatable, U-rated Tamil drama on Netflix (with Kannada audio) about three couples repairing their marriages.\n\nFollows three couples, navigating inevitable challenges, and seeking self-discovery to salvage their relationships",
+      "runtime": "153 min"
+    },
+    {
+      "id": "tt10786774",
+      "type": "movie",
+      "name": "Sam Bahadur",
+      "poster": "https://images.justwatch.com/poster/311483271/s718/sam-bahadur.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.7",
+      "genres": [
+        "Hindi",
+        "Drama",
+        "History",
+        "War & Military"
+      ],
+      "description": "★ Reddit: 8.1/10 | Mom Fit: 8.7/10\n🔊 Hindi Audio | 📺 Vi Movies & TV, ZEE5\n💬 Vicky Kaushal disappears into Field Marshal Sam Manekshaw in this charming, witty, and deeply inspiring patriotic biopic on ZEE5.\n\nRevolves around the high and low points of Sam Manekshaw who became the first Indian Army officer to be promoted to the rank of Field Marshal.",
+      "background": "https://images.metahub.space/background/medium/tt10786774/img",
+      "runtime": "150 min"
+    },
+    {
+      "id": "tt9263550",
+      "type": "movie",
+      "name": "Rocketry: The Nambi Effect",
+      "poster": "https://images.justwatch.com/poster/294067090/s718/rocketry-the-nambi-effect.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.6",
+      "genres": [
+        "Hindi",
+        "Drama",
+        "History"
+      ],
+      "description": "★ Reddit: 8.5/10 | Mom Fit: 8.7/10\n🔊 Hindi • Kannada Audio Available | 📺 Amazon MX Player, Amazon Prime Video Free, JioHotstar\n💬 R. Madhavan's passionate tribute to ISRO scientist Nambi Narayanan—deeply inspiring, well-crafted, and available with Kannada audio.\n\nThe story of the great Indian rocket scientist, Shri Nambi Narayanan's life, a true patriot, who was turned into a villain in the blink of an eye after being falsely accused of treason.",
+      "background": "https://images.metahub.space/background/medium/tt9263550/img",
+      "runtime": "154 min"
+    },
+    {
+      "id": "tt13671922",
+      "type": "movie",
+      "name": "Madhuram",
+      "poster": "https://images.justwatch.com/poster/242350645/s718/madhuram-2021.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.6",
+      "genres": [
+        "Malayalam-Dub",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 8.9/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 Hungama Play, SonyLIV, Vi Movies & TV\n💬 Joju George & Shruti Ramachandran shine in this tender, soul-warming story of love and kindness inside a hospital ward (Kannada audio on SonyLIV).\n\nSabu, Thaju, Ravi and others wait for their loved ones to be treated at a government hospital. Despite their sadness about loved ones, they help each other while learning from each other's lives.",
+      "background": "https://images.metahub.space/background/medium/tt13671922/img",
+      "runtime": "122 min"
+    },
+    {
+      "id": "tt14295590",
+      "type": "movie",
+      "name": "Mrs. Chatterjee Vs Norway",
+      "poster": "https://images.justwatch.com/poster/303801251/s718/mrs-chatterjee-v-s-norway.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.3",
+      "genres": [
+        "Hindi",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.8/10 | Mom Fit: 8.8/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Rani Mukerji delivers a fierce, tear-jerking performance as an Indian mother battling a foreign foster-care system to reunite with her children.\n\nAn immigrant Indian mother fights the Norwegian foster care system and legal machinery to win back custody of her children.",
+      "runtime": "135 min"
+    },
+    {
+      "id": "tt13623916",
+      "type": "movie",
+      "name": "Toolsidas Junior",
+      "poster": "https://images.justwatch.com/poster/280587826/s718/toolsidas-junior.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.4",
+      "genres": [
+        "Hindi",
+        "Drama",
+        "Kids & Family",
+        "Sport"
+      ],
+      "description": "★ Reddit: 8.0/10 | Mom Fit: 9.0/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Sanjay Dutt & Rajiv Kapoor star in a sweet, nostalgic Netflix snooker family drama about a young boy defending his father's honor.\n\nA young boy seeks to master the game of snooker to defend his father’s legacy after a humiliating loss. But first, he’ll need help from a hardened pro.",
+      "runtime": "130 min"
+    },
+    {
+      "id": "tt11306926",
+      "type": "movie",
+      "name": "Badava Rascal",
+      "poster": "https://images.justwatch.com/poster/258040802/s718/badava-rascal-2021.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.1",
+      "genres": [
+        "Kannada",
+        "Action & Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.1/10 | Mom Fit: 8.9/10\n🔊 Kannada Original | 📺 JioHotstar, SonyLIV, Vi Movies & TV\n💬 Dhananjaya's beloved Kannada middle-class comedy-family entertainer full of hilarious friends banter, warm parent scenes, and heart.\n\nBadava Rascal is the journey of Shankar who lives life on his own terms. When he gets kidnapped along with his friend over trivial issues by goons, how does he get out of the trouble and what is the motto of abduction unravels the theme of the story.",
+      "runtime": "133 min"
+    },
+    {
+      "id": "tt27056012",
+      "type": "movie",
+      "name": "Khel Khel Mein",
+      "poster": "https://images.justwatch.com/poster/321402308/s718/khel-khel-mein.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "6.5",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 7.7/10 | Mom Fit: 8.3/10\n🔊 Hindi Audio | 📺 Netflix\n💬 r/bollywood warmly recommends Akshay Kumar & Taapsee Pannu's witty dinner-party secrets comedy on Netflix—funny, poignant, and zero boredom.\n\nRevolves around a group of friends who gather for a dinner and end up revealing secrets about each other.",
+      "runtime": "135 min"
+    },
+    {
+      "id": "tt4306300",
+      "type": "movie",
+      "name": "Mr & Mrs Ramachari",
+      "poster": "https://images.justwatch.com/poster/142184858/s718/mr-and-mrs-ramachari.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "7.3",
+      "genres": [
+        "Kannada",
+        "Action & Adventure",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 8.8/10\n🔊 Kannada Original | 📺 Sun NXT\n💬 Yash & Radhika Pandit's blockbuster Kannada family romance packed with humor, emotion, and nostalgic Vishnuvardhan tributes.\n\nLovers Ramachari and Divya part ways when Divya begins to question Ramachari's love, trust and way of life. Will they reconcile?",
+      "runtime": "157 min"
+    },
+    {
+      "id": "tt18413766",
+      "type": "movie",
+      "name": "Kathal",
+      "poster": "https://images.justwatch.com/poster/331859343/s718/kathal-a-jackfruit-mystery.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "6.7",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "description": "★ Reddit: 7.7/10 | Mom Fit: 8.8/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Sanya Malhotra charms in this witty, lighthearted Netflix small-town police satire about two missing prized jackfruits—clean, clever family fun.\n\nWhen two prized jackfruits disappear from a politician's garden, a spirited cop's investigation takes an unexpected turn as she digs for the truth.",
+      "runtime": "115 min"
+    },
+    {
+      "id": "tt32801217",
+      "type": "movie",
+      "name": "Roopanthara",
+      "poster": "https://images.justwatch.com/poster/319876936/s718/roopanthara.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "6.9",
+      "genres": [
+        "Kannada",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.0/10 | Mom Fit: 8.0/10\n🔊 Kannada Original | 📺 Prime Video\n💬 Acclaimed Raj B Shetty Kannada anthology on Prime Video weaving four poignant, surprising stories of human transformation.\n\nEvery worm at least once in its lifetime gets an opportunity to transform itself into a butterfly. But the road to transformation is painful. Will the worm decide to continue existing as a worm, or will it choose to break its cocoon?",
+      "background": "https://live.metahub.space/background/medium/tt32801217/img",
+      "runtime": "124 min"
+    },
+    {
+      "id": "tt15373594",
+      "type": "movie",
+      "name": "Ashoka Vanamlo Arjuna Kalyanam",
+      "poster": "https://images.justwatch.com/poster/320693790/s718/ashoka-vanamlo-arjuna-kalyanam.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.4",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.0/10 | Mom Fit: 8.9/10\n🔊 Telugu Audio | 📺 Prime Video, aha\n💬 Vishwak Sen's charming, clean comedy-drama about a 34-year-old bachelor stuck in a quirky lockdown engagement—relatable, witty, and warm.\n\nArjun, a 34-year-old Bachelor, who is constantly pestered by society about him being unmarried. Does he get married? How does he overcome the pesters in the life?",
+      "background": "https://live.metahub.space/background/medium/tt15373594/img",
+      "runtime": "149 min"
+    },
+    {
+      "id": "tt3142764",
+      "type": "movie",
+      "name": "Race Gurram",
+      "poster": "https://images.justwatch.com/poster/338424033/s718/race-gurram.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "7.3",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Comedy"
+      ],
+      "description": "★ Reddit: 8.1/10 | Mom Fit: 8.8/10\n🔊 Telugu Audio | 📺 ShemarooMe, SonyLIV, Sun NXT\n💬 Allu Arjun & Brahmanandam's iconic Kill Bill Pandey climax makes this colorful Telugu action-comedy an unstoppable family laugh riot.\n\nRam and Lakshman, aka Lucky, are brothers who are polar opposites in nature. Their mother wishes to see them united.",
+      "runtime": "162 min"
+    },
+    {
+      "id": "tt13349716",
+      "type": "movie",
+      "name": "Shyam Singha Roy",
+      "poster": "https://images.justwatch.com/poster/267208424/s718/shyam-singha-roy.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.6",
+      "genres": [
+        "Telugu",
+        "Drama",
+        "Fantasy",
+        "Mystery & Thriller",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 8.7/10\n🔊 Telugu Audio | 📺 Netflix\n💬 Nani & Sai Pallavi shine in this sweeping, emotionally rich Kolkata reincarnation drama on Netflix.\n\nA young filmmaker is in a soup right when he’s about to find his footing in the film industry. When he sets out to find an answer, turns out it’s in the past.",
+      "runtime": "157 min"
+    },
+    {
+      "id": "tt15128068",
+      "type": "movie",
+      "name": "Monica, O My Darling",
+      "poster": "https://images.justwatch.com/poster/322542494/s718/monica-o-my-darling.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.4",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Crime",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.4/10 | Mom Fit: 8.5/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Rajkummar Rao, Huma Qureshi & Radhika Apte sparkle in Vasan Bala's wickedly funny, stylish murder-mystery caper on Netflix.\n\nA slick robotics expert joins a murderous plot after a passionate affair takes a sudden turn, but nothing — not even death — is what it seems to be.",
+      "runtime": "129 min"
+    },
+    {
+      "id": "tt9569610",
+      "type": "movie",
+      "name": "Kaagaz",
+      "poster": "https://images.justwatch.com/poster/331240406/s718/kaagaz.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.3",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.0/10 | Mom Fit: 8.8/10\n🔊 Hindi Audio | 📺 Vi Movies & TV, ZEE5\n💬 Pankaj Tripathi is brilliant as a real-life farmer declared dead on paper fighting hilarious bureaucratic absurdity to prove he's alive.\n\nKaagaz (transl. Paper) is a biographical drama about a farmer, Lal Bihari's 19-year struggle to make himself come alive again when he is declared dead in Government records by interests keen to take over his assets.",
+      "background": "https://images.metahub.space/background/medium/tt9569610/img",
+      "runtime": "109 min"
+    },
+    {
+      "id": "tt27930683",
+      "type": "movie",
+      "name": "Agni",
+      "poster": "https://images.justwatch.com/poster/322476076/s718/agni.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.1",
+      "genres": [
+        "Hindi",
+        "Action & Adventure",
+        "Drama"
+      ],
+      "description": "★ Reddit: 7.6/10 | Mom Fit: 8.2/10\n🔊 Hindi Audio | 📺 Prime Video\n💬 r/bollywood praises Pratik Gandhi & Divyenndu's gripping firefighter mystery-drama on Prime Video—fast-paced with the right dose of heart.\n\nIn a city plagued by a strange rise in fires, fireman Vithal and his policeman brother-in-law Samit reluctantly team up to solve the escalating crisis. Battling personal conflicts, they race against time to crack the case and save Mumbai.",
+      "background": "https://images.metahub.space/background/medium/tt27930683/img",
+      "runtime": "122 min"
+    },
+    {
       "id": "tt6054758",
       "type": "movie",
       "name": "Kirik Party",
@@ -343,20 +3084,177 @@
       "runtime": "165 min"
     },
     {
-      "id": "tt9430780",
+      "id": "tt27205444",
       "type": "movie",
-      "name": "Bell Bottom",
-      "poster": "https://images.justwatch.com/poster/240413219/s718/bell-bottom.jpg",
+      "name": "Kousalya Supraja Rama",
+      "poster": "https://images.justwatch.com/poster/320898252/s718/kousalya-supraja-rama.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "8.1",
+      "releaseInfo": "2023",
+      "imdbRating": "7.1",
       "genres": [
         "Kannada",
         "Comedy",
         "Drama",
+        "Kids & Family",
+        "Romance"
+      ],
+      "description": "★ Reddit: 7.6/10 | Mom Fit: 8.7/10\n🔊 Kannada Original | 📺 Prime Video\n💬 Darling Krishna & director Shashank's clean Kannada family romantic comedy-drama on Prime Video celebrating respect and warmth.\n\nKSR is a Romantic Comedy Drama which describes the definition of a real man. Directed by Shashank, starring Darling Krishna and Brinda Acharya in prominent roles",
+      "runtime": "147 min"
+    },
+    {
+      "id": "tt11947256",
+      "type": "movie",
+      "name": "Oh Manapenne",
+      "poster": "https://images.justwatch.com/poster/247544550/s718/oh-manapenne.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.1",
+      "genres": [
+        "Tamil-Dub",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 7.9/10 | Mom Fit: 8.8/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 JioHotstar\n💬 Harish Kalyan & Priya Bhavani Shankar charm in this breezy Tamil remake of Pelli Choopulu streaming with Kannada audio on JioHotstar.\n\nA wannabe businesswoman and a happy-go-lucky guy meet each other during an arranged marriage blind date but eventually team up to start a food truck on their own.",
+      "background": "https://images.metahub.space/background/medium/tt11947256/img",
+      "runtime": "140 min"
+    },
+    {
+      "id": "tt14993250",
+      "type": "movie",
+      "name": "Rocky Aur Rani Kii Prem Kahaani",
+      "poster": "https://images.justwatch.com/poster/319733402/s718/rocky-aur-rani-ki-prem-kahani.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "6.5",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Drama",
+        "Kids & Family",
+        "Romance"
+      ],
+      "description": "★ Reddit: 7.7/10 | Mom Fit: 8.6/10\n🔊 Hindi Audio | 📺 Amazon MX Player, Amazon Prime Video Free, MX Player\n💬 Ranveer Singh & Alia Bhatt bring vibrant music, big family laughs, and heartfelt progressive warmth in this lively Karan Johar entertainer.\n\nFlamboyant Punjabi Rocky and intellectual Bengali journalist Rani fall in love despite their differences. After facing family opposition, they decide to live with each other's families for three months before getting married.",
+      "runtime": "168 min"
+    },
+    {
+      "id": "tt13249198",
+      "type": "movie",
+      "name": "Raja Raja Chora",
+      "poster": "https://images.justwatch.com/poster/321373153/s718/raja-raja-chora.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.5",
+      "genres": [
+        "Telugu",
+        "Comedy"
+      ],
+      "description": "★ Reddit: 8.1/10 | Mom Fit: 8.5/10\n🔊 Telugu Audio | 📺 JioHotstar, ZEE5\n💬 Sree Vishnu shines as a witty part-time thief in this charming, heartfelt Telugu comedy-drama with a satisfying moral arc.\n\nBhaskar, a Xerox shop helper and a part time burglar, whose greed for better settlement, he resorts to very risky and quick that lead him into trouble. To be with a software engineer he pretends to be a software engineer. One thing leads to another which becomes a cat-mouse chase.",
+      "background": "https://images.metahub.space/background/medium/tt13249198/img",
+      "runtime": "145 min"
+    },
+    {
+      "id": "tt28820189",
+      "type": "movie",
+      "name": "Mad",
+      "poster": "https://images.justwatch.com/poster/355198766/s718/mad-2023.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.3",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.0/10 | Mom Fit: 8.2/10\n🔊 Telugu • Kannada Audio Available | 📺 Netflix\n💬 Widely praised on Telugu Reddit as a brisk, hilarious engineering-college comedy entertainer on Netflix with great comic timing.\n\nSet in an engineering college and revolves around the antics of the students there, primarily the boys, who get a kick out of torturing the hostel warden.",
+      "runtime": "127 min"
+    },
+    {
+      "id": "tt23770924",
+      "type": "movie",
+      "name": "Hostel Hudugaru Bekagiddare",
+      "poster": "https://images.justwatch.com/poster/306631531/s718/hostel-hudugaru-bekagiddare.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.2",
+      "genres": [
+        "Kannada",
+        "Comedy"
+      ],
+      "description": "★ Reddit: 8.0/10 | Mom Fit: 8.1/10\n🔊 Kannada Original | 📺 Vi Movies & TV, ZEE5\n💬 r/ChitraLoka's breakout 2023 Kannada comedy hit—a wild, inventive one-night hostel-warden farce packed with energetic laughs.\n\nWhen a boys' hostel warden commits suicide, he leaves behind a note blaming some students residing on the premises for his death. The suspects must now come up with a plan to hide the body.",
+      "runtime": "144 min"
+    },
+    {
+      "id": "tt25376056",
+      "type": "movie",
+      "name": "Keedaa Cola",
+      "poster": "https://images.justwatch.com/poster/320301095/s718/keedaa-cola.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.3",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Comedy",
+        "Crime"
+      ],
+      "description": "★ Reddit: 8.0/10 | Mom Fit: 8.0/10\n🔊 Telugu Audio | 📺 Prime Video, aha\n💬 r/tollywood loves Tharun Bhascker's insanely quirky, laugh-out-loud cockroach-in-soda crime caper with Vivek Sagar's killer music.\n\nA hilarious group takes on a challenge of a lifetime when they decide to make quick money by planting a cockroach into a soft drink bottle. Will they hit the jackpot?",
+      "background": "https://images.metahub.space/background/medium/tt25376056/img",
+      "runtime": "120 min"
+    },
+    {
+      "id": "tt15600222",
+      "type": "movie",
+      "name": "An Action Hero",
+      "poster": "https://images.justwatch.com/poster/302594302/s718/an-action-hero.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.0",
+      "genres": [
+        "Hindi",
+        "Action & Adventure",
+        "Comedy",
+        "Crime",
         "Mystery & Thriller"
       ],
-      "description": "★ Reddit: 8.1/10 | Mom Fit: 8.1/10\n🔊 Kannada Original | 📺 JioHotstar\n💬 Curated Indian OTT pick (add GEMINI_API_KEY for full AI Reddit review summaries).\n\nA fun ride to the 80s where a detective solves the mystery of serial police station robbery.",
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 8.2/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Ayushmann Khurrana & Jaideep Ahlawat light up this fast, hilarious, self-aware action-comedy thriller on Netflix.\n\nAt the age of just 30, Maanav at the peak of his acting career gets caught up in a murder accusation, which turns his own life into an eccentric action thriller as he flees the country, with a vengeful politician hot on his heels.",
+      "runtime": "128 min"
+    },
+    {
+      "id": "tt14099334",
+      "type": "movie",
+      "name": "Bhediya",
+      "poster": "https://images.justwatch.com/poster/310328164/s718/bhediya.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "6.7",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Horror",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.8/10 | Mom Fit: 8.4/10\n🔊 Hindi • Kannada Audio Available | 📺 JioHotstar\n💬 Varun Dhawan & Abhishek Banerjee deliver big laughs and spooky werewolf fun in this clean Stree-universe comedy on JioHotstar (with Kannada audio).\n\nSet in the forests of Arunachal, Bhediya is a story of Bhaskar, a man who gets bitten by a wolf, and begins to transform into the creature. As Bhaskar and his buddies try to find answers, a bunch of twists, turns, and laughs ensue.",
+      "background": "https://images.metahub.space/background/medium/tt14099334/img",
+      "runtime": "156 min"
+    },
+    {
+      "id": "tt29041237",
+      "type": "movie",
+      "name": "Gam Gam Ganesha",
+      "poster": "https://images.justwatch.com/poster/320712733/s718/gam-gam-ganesha.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "5.3",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Comedy",
+        "Crime"
+      ],
+      "description": "★ Reddit: 7.2/10 | Mom Fit: 7.8/10\n🔊 Telugu Audio | 📺 Prime Video\n💬 r/tollywood viewers enjoyed Anand Deverakonda's quirky Ganesh Chaturthi heist comedy as a fun, brisk start-to-end entertainer.\n\nDuring a Ganesh Chaturthi celebration, small-time thief Ganesh attempts a major heist that goes awry, leading to a comical clash with Rudra and his boss Kishore Reddy, who are also searching for a valuable item amidst the festive chaos.",
+      "background": "https://live.metahub.space/background/medium/tt29041237/img",
       "runtime": "140 min"
     },
     {

@@ -1011,6 +1011,28 @@ class DiscoveryAndRedditTests(unittest.TestCase):
             recent = json.loads((docs_dir / "catalog" / "movie" / "recent_ott.json").read_text(encoding="utf-8"))["metas"]
             self.assertEqual([m["id"] for m in recent], ["tt9991111"])
 
+        # Quota protection: already-approved high-confidence movies (even with 0 cached threads)
+        # must NOT burn free Gemini API quota on megathread or 14-day low-evidence triggers!
+        approved_recent = MovieCandidate(
+            imdb_id="tt34365591", title="Mahavatar Narsimha", year=2025,
+            original_language="hi", kannada_audio_confirmed=True, is_recent_ott=True,
+        )
+        approved_cached = {
+            "candidate": approved_recent.to_dict(),
+            "reddit_threads": [],
+            "score": {
+                "approved": True, "reddit_score": 8.8, "mom_fit_score": 9.5,
+                "scored_with": "gemini:gemini-4-neon", "scored_at": "2026-11-10T10:00:00+00:00",
+                "evidence_threads": 0, "evidence_comments": 0, "confidence": "high",
+            },
+        }
+        self.assertFalse(
+            _needs_scoring(
+                approved_cached, approved_recent, SETTINGS, using_llm=True,
+                has_new_official_thread=True, live_buzz_comments=150,
+            )
+        )
+
 
 if __name__ == "__main__":
     unittest.main()
