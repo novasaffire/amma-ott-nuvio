@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       max_score:
-        description: "Max new movies to score this run (default 45)"
+        description: "Max new movies to score this run (default 75)"
         required: false
-        default: "45"
+        default: "75"
       force_rescore:
         description: "Force re-scoring cached movies (true/false)"
         required: false

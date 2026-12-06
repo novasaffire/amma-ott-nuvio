@@ -6,6 +6,7 @@ import argparse
 import datetime
 import json
 import logging
+import math
 import sys
 from pathlib import Path
 from typing import Any
@@ -71,20 +72,52 @@ def _needs_scoring(
     return False
 
 
+def _recent_priority_score(c: MovieCandidate, current_year: int) -> float:
+    """Rank recent Indian OTT candidates by real audience buzz, JustWatch Trending, and quality."""
+    score = 0.0
+    # 1. Live Reddit buzz across Indian movie subreddits (strongest organic signal!)
+    score += min(int(c.reddit_buzz_posts or 0), 6) * 20.0
+    score += min(int(c.reddit_buzz_comments or 0), 200) * 0.25
+
+    # 2. JustWatch India Trending / Popular rank (#1..#80)
+    if c.trending_rank is not None:
+        score += max(0.0, 120.0 - float(c.trending_rank) * 1.4)
+
+    # 3. IMDb popularity (log-scaled votes prevent 50-vote dumps from beating real hits)
+    votes = int(c.imdb_votes or 0)
+    if votes > 0:
+        score += math.log10(max(1, votes)) * 18.0
+
+    # 4. IMDb quality signal (only trust rating once meaningful votes exist)
+    rating = float(c.imdb_rating or 0.0)
+    if rating > 0 and votes >= 300:
+        if rating >= 7.0:
+            score += (rating - 6.0) * 14.0
+        elif rating < 5.5:
+            score -= 45.0
+
+    # 5. Gentle tiebreakers: confirmed Kannada audio & current-year freshness
+    if c.kannada_audio_confirmed:
+        score += 10.0
+    if c.year >= current_year:
+        score += 8.0
+    return score
+
+
 def _select_balanced_batch(to_score: list[MovieCandidate], max_score: int) -> list[MovieCandidate]:
-    """Balance scoring budget between recent OTT releases and classics across all 5 languages."""
+    """Balance scoring budget between buzzing recent OTT releases and multi-language classics."""
     if len(to_score) <= max_score:
         return to_score
 
+    current_year = datetime.datetime.now(datetime.timezone.utc).year
     recent = [c for c in to_score if c.is_recent_ott]
     classics = [c for c in to_score if not c.is_recent_ott]
 
     recent.sort(
         key=lambda c: (
-            1 if c.kannada_audio_confirmed else 0,
-            1 if any(s.startswith("ottplay") for s in c.discovery_sources) else 0,
-            float(c.imdb_rating or 0),
+            _recent_priority_score(c, current_year),
             int(c.imdb_votes or 0),
+            float(c.imdb_rating or 0),
         ),
         reverse=True,
     )
@@ -112,7 +145,7 @@ def _select_balanced_batch(to_score: list[MovieCandidate], max_score: int) -> li
             if by_lang[k]:
                 interleaved_classics.append(by_lang[k].pop(0))
 
-    recent_quota = max_score // 2
+    recent_quota = int(round(max_score * 0.6)) if max_score >= 20 else (max_score // 2)
     picked_recent = recent[:recent_quota]
     remaining = max_score - len(picked_recent)
     picked_classics = interleaved_classics[:remaining]
@@ -152,11 +185,24 @@ def run_pipeline(args: argparse.Namespace) -> int:
         else set()
     )
 
+    cached_audio_hints: dict[str, dict[str, Any]] = {}
+    for iid, entry in cache.items():
+        cd = entry.get("candidate") or {}
+        if cd.get("audio_languages"):
+            cached_audio_hints[iid] = {
+                "audio_languages": cd.get("audio_languages") or [],
+                "kannada_audio_confirmed": bool(cd.get("kannada_audio_confirmed")),
+                "kannada_audio_source": cd.get("kannada_audio_source") or "",
+                "original_language": cd.get("original_language"),
+                "original_language_authoritative": bool(cd.get("original_language_authoritative")),
+            }
+
     candidates = discoverer.discover_all(
         seeds_doc.get("seeds", []),
         include_seeds=not args.skip_seeds,
         max_seeds=args.max_seeds,
         cached_seed_titles=cached_seed_titles,
+        cached_audio_hints=cached_audio_hints,
     )
 
     # Refresh OTT/audio metadata for already-cached movies so OTT availability stays current
@@ -195,20 +241,38 @@ def run_pipeline(args: argparse.Namespace) -> int:
             cand_dict = entry.get("candidate") or {}
             if not cand_dict.get("imdb_id"):
                 continue
-            cand = MovieCandidate(**cand_dict)
+            cand = MovieCandidate.from_dict(cand_dict)
             if _needs_scoring(entry, cand, settings, force_rescore=args.force_rescore, using_llm=True):
                 to_score.append(cand)
 
+    # Preload live Reddit feeds once so recent OTT hits buzzing on Reddit shoot to the top of the queue
+    if to_score:
+        reddit.preload_live_feeds()
+        for cand in to_score:
+            if cand.is_recent_ott:
+                posts, comments = reddit.estimate_live_buzz(cand)
+                cand.reddit_buzz_posts = posts
+                cand.reddit_buzz_comments = comments
+
     max_score = args.max_score if args.max_score is not None else int(
-        settings["discovery"].get("max_new_candidates_to_score_per_run", 45)
+        settings["discovery"].get("max_new_candidates_to_score_per_run", 75)
     )
     batch = _select_balanced_batch(to_score, max_score)
+    recent_in_batch = [c for c in batch if c.is_recent_ott]
     log.info(
-        "Found %d candidates needing scoring; scoring top %d this run (cache has %d movies)",
+        "Found %d candidates needing scoring; scoring top %d this run (%d recent, %d classics; cache has %d movies)",
         len(to_score),
         len(batch),
+        len(recent_in_batch),
+        len(batch) - len(recent_in_batch),
         len(cache),
     )
+    if recent_in_batch:
+        top_preview = ", ".join(
+            f"{c.title} ({c.year}) [rank={c.trending_rank or '-'}, buzz={c.reddit_buzz_posts}]"
+            for c in recent_in_batch[:10]
+        )
+        log.info("Top prioritized recent OTT picks: %s", top_preview)
 
     approved_this_run = 0
     chunk_size = scorer.batch_size

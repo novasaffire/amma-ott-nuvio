@@ -8,9 +8,17 @@ import unittest
 from pathlib import Path
 
 from src.catalog_builder import build_static_addon
-from src.discover import check_audio_eligibility, merge_candidate, normalize_provider_name
+from src.discover import (
+    _node_to_candidate,
+    check_audio_eligibility,
+    merge_candidate,
+    normalize_provider_name,
+    normalize_title,
+    parse_netflix_audio_tracks,
+)
 from src.models import MovieCandidate
-from src.pipeline import _select_balanced_batch
+from src.pipeline import _recent_priority_score, _select_balanced_batch
+from src.reddit import _title_matches
 from src.scorer import GeminiReviewOutput, MovieScorer, _apply_guardrails
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -310,6 +318,160 @@ class BatchSelectionTests(unittest.TestCase):
         classic_langs = {c.original_language for c in picked if not c.is_recent_ott}
         self.assertEqual(recent_count, 5)
         self.assertEqual(classic_langs, {"kn", "te", "hi", "ml", "ta"})
+
+    def test_buzzing_trending_hits_beat_obscure_ottplay_dumps(self) -> None:
+        scene = MovieCandidate(
+            imdb_id="tt38192494",
+            title="Scene",
+            year=2026,
+            original_language="ta",
+            kannada_audio_confirmed=True,
+            is_recent_ott=True,
+            trending_rank=1,
+            reddit_buzz_posts=4,
+            reddit_buzz_comments=150,
+        )
+        vishwanath = MovieCandidate(
+            imdb_id="tt35836025",
+            title="Vishwanath & Sons",
+            year=2026,
+            original_language="ta",
+            kannada_audio_confirmed=True,
+            is_recent_ott=True,
+            trending_rank=26,
+            imdb_rating=7.1,
+            imdb_votes=10871,
+        )
+        obscure = MovieCandidate(
+            imdb_id="tt9999991",
+            title="Obscure Dump",
+            year=2026,
+            original_language="ml",
+            kannada_audio_confirmed=True,
+            discovery_sources=["ottplay_kannada_audio"],
+            is_recent_ott=True,
+            imdb_rating=8.5,
+            imdb_votes=40,
+        )
+        self.assertGreater(_recent_priority_score(scene, 2026), _recent_priority_score(obscure, 2026))
+        self.assertGreater(_recent_priority_score(vishwanath, 2026), _recent_priority_score(obscure, 2026))
+
+
+class DiscoveryAndRedditTests(unittest.TestCase):
+    def test_netflix_audio_track_parser(self) -> None:
+        html = (
+            '{"__typename":"AudioTrack","language":"Hindi"},'
+            '{"__typename":"AudioTrack","language":"Kannada"},'
+            '{"__typename":"AudioTrack","language":"Malayalam"},'
+            '{"__typename":"AudioTrack","language":"Tamil\\x20-\\x20Audio\\x20Description"},'
+            '{"__typename":"AudioTrack","language":"Tamil\\x20[Original]"},'
+            '{"__typename":"AudioTrack","language":"Telugu"}'
+        )
+        orig, audios = parse_netflix_audio_tracks(html)
+        self.assertEqual(orig, "ta")
+        self.assertEqual(audios, ["hi", "kn", "ml", "ta", "te"])
+
+        hollywood = '{"__typename":"AudioTrack","language":"English\\x20[Original]"}'
+        orig_h, audios_h = parse_netflix_audio_tracks(hollywood)
+        self.assertEqual(orig_h, "other")
+        self.assertEqual(audios_h, [])
+
+    def test_filters_non_indian_and_short_films_and_resolves_missing_imdb(self) -> None:
+        foreign_node = {
+            "content": {
+                "title": "Our Girls",
+                "originalReleaseYear": 2025,
+                "productionCountries": ["NL"],
+                "runtime": 98,
+                "externalIds": {"imdbId": "tt1234567"},
+            },
+            "offers": [{"monetizationType": "FLATRATE", "audioLanguages": ["kn"], "package": {"clearName": "Prime Video"}}],
+        }
+        self.assertIsNone(_node_to_candidate(foreign_node, "test", {"kn", "te", "hi", "ml", "ta"}, 2025))
+
+        short_node = {
+            "content": {
+                "title": "Random Short",
+                "originalReleaseYear": 2026,
+                "productionCountries": ["IN"],
+                "runtime": 22,
+                "externalIds": {"imdbId": "tt1234568"},
+            },
+            "offers": [{"monetizationType": "FLATRATE", "audioLanguages": ["kn"], "package": {"clearName": "Prime Video"}}],
+        }
+        self.assertIsNone(_node_to_candidate(short_node, "test", {"kn", "te", "hi", "ml", "ta"}, 2025))
+
+        scene_node = {
+            "content": {
+                "title": "Scene",
+                "originalReleaseYear": 2026,
+                "productionCountries": ["IN"],
+                "runtime": 145,
+                "credits": [{"name": "Suriya", "role": "ACTOR"}, {"name": "Jithu Madhavan", "role": "DIRECTOR"}],
+                "externalIds": {"imdbId": None, "tmdbId": "1402181"},
+            },
+            "offers": [{
+                "monetizationType": "FLATRATE",
+                "audioLanguages": [],
+                "standardWebURL": "https://www.netflix.com/title/82685003",
+                "package": {"clearName": "Netflix"},
+            }],
+        }
+        cand = _node_to_candidate(
+            scene_node,
+            "justwatch_trending_recent",
+            {"kn", "te", "hi", "ml", "ta"},
+            2025,
+            imdb_resolver=lambda t, y, c, d: "tt38192494" if t == "Scene" and y == 2026 else None,
+            trending_rank=1,
+        )
+        self.assertIsNotNone(cand)
+        assert cand is not None
+        self.assertEqual(cand.imdb_id, "tt38192494")
+        self.assertEqual(cand.netflix_id, "82685003")
+        self.assertEqual(cand.trending_rank, 1)
+        self.assertEqual(cand.director, "Jithu Madhavan")
+        self.assertIn("Suriya", cand.cast)
+
+    def test_ampersand_and_scene_reddit_matching(self) -> None:
+        self.assertEqual(normalize_title("Vishwanath & Sons"), normalize_title("Vishwanath and Sons"))
+        self.assertTrue(_title_matches("Vishwanath & Sons", "Vishwanath and Sons (2026) Official Review Thread", 2026))
+        self.assertTrue(
+            _title_matches(
+                "Scene",
+                "who dubbed for naslen in (scene movie) telugu??",
+                2026,
+                cast=["Suriya", "Nazriya Nazim", "Naslen Gafoor"],
+                director="Jithu Madhavan",
+            )
+        )
+        self.assertTrue(
+            _title_matches(
+                "Scene",
+                "Suriya's Scene on Netflix was actually hilarious",
+                2026,
+                cast=["Suriya", "Nazriya Nazim"],
+                director="Jithu Madhavan",
+            )
+        )
+        self.assertFalse(
+            _title_matches(
+                "Scene",
+                "What is the best fight scene in a Tamil movie?",
+                2026,
+                cast=["Suriya", "Nazriya Nazim"],
+                director="Jithu Madhavan",
+            )
+        )
+        self.assertFalse(
+            _title_matches(
+                "Scene",
+                "That climax scene in this movie gave me goosebumps",
+                2026,
+                cast=["Suriya", "Nazriya Nazim"],
+                director="Jithu Madhavan",
+            )
+        )
 
 
 if __name__ == "__main__":

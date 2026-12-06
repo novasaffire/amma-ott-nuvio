@@ -106,6 +106,7 @@ def _format_evidence(candidate: MovieCandidate, threads: list[RedditThread]) -> 
         f"OTT Audio Tracks Detected: {', '.join(candidate.audio_languages) or 'Not listed'}",
         f"Kannada Audio Confirmed: {candidate.kannada_audio_confirmed} ({candidate.kannada_audio_source or 'n/a'})",
         f"Genres: {', '.join(candidate.genres) or 'Unknown'}",
+        f"Director: {candidate.director or 'Unknown'} | Cast: {', '.join(candidate.cast[:5]) or 'Unknown'}",
         f"Age Certification: {candidate.age_certification or 'Unknown'}",
         f"IMDb Rating: {candidate.imdb_rating or 'N/A'} ({candidate.imdb_votes or 'N/A'} votes)",
         f"Synopsis: {candidate.description[:400] or 'N/A'}",

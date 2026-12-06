@@ -83,9 +83,20 @@ class MovieCandidate:
     discovery_sources: list[str] = field(default_factory=list)
     is_recent_ott: bool = False
     is_evergreen_seed: bool = False
+    cast: list[str] = field(default_factory=list)
+    director: str = ""
+    netflix_id: Optional[str] = None
+    trending_rank: Optional[int] = None
+    reddit_buzz_posts: int = 0
+    reddit_buzz_comments: int = 0
 
     def to_dict(self) -> dict[str, Any]:
         return asdict(self)
+
+    @classmethod
+    def from_dict(cls, data: dict[str, Any]) -> "MovieCandidate":
+        valid_keys = cls.__dataclass_fields__.keys()
+        return cls(**{k: v for k, v in (data or {}).items() if k in valid_keys})
 
 
 @dataclass

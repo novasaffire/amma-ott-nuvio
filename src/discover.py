@@ -8,7 +8,8 @@ import logging
 import os
 import re
 import unicodedata
-from typing import Any, Optional
+from typing import Any, Callable, Optional
+from urllib.parse import quote
 
 from .http_utils import PoliteSession
 from .models import MovieCandidate, normalize_lang
@@ -17,6 +18,9 @@ log = logging.getLogger(__name__)
 
 JUSTWATCH_URL = "https://apis.justwatch.com/graphql"
 CINEMETA_URL = "https://v3-cinemeta.strem.io/meta/movie/{imdb_id}.json"
+CINEMETA_SEARCH_URL = "https://v3-cinemeta.strem.io/catalog/movie/top/search={query}.json"
+IMDB_SUGGEST_URL = "https://v3.sg.media-imdb.com/suggestion/{first}/{query}.json"
+NETFLIX_TITLE_URL = "https://www.netflix.com/in/title/{netflix_id}"
 OTTPLAY_PAGES = [
     ("https://www.ottplay.com/movies/kannada", "ottplay_kannada_audio"),
     ("https://www.ottplay.com/movies/telugu", "ottplay_telugu"),
@@ -24,11 +28,35 @@ OTTPLAY_PAGES = [
 ]
 
 OTT_MONETIZATION_TYPES = {"FLATRATE", "FREE", "ADS"}
+MIN_FEATURE_RUNTIME_MINUTES = 65
 
 # Indian OTT platforms prioritized for clean display
 IGNORED_PACKAGES = {"Plex", "MUBI"}  # Keep mainstream OTTs when others exist, fallback if only one
 
-JUSTWATCH_POPULAR_QUERY = """
+JUSTWATCH_CONTENT_FIELDS = """
+          title
+          originalTitle
+          originalReleaseYear
+          originalReleaseDate
+          shortDescription
+          runtime
+          ageCertification
+          posterUrl
+          productionCountries
+          credits { name role }
+          externalIds { imdbId tmdbId }
+          scoring { imdbScore imdbVotes tmdbScore }
+          genres { translation(language: $language) }
+"""
+
+JUSTWATCH_OFFER_FIELDS = """
+          monetizationType
+          audioLanguages
+          standardWebURL
+          package { clearName shortName }
+"""
+
+JUSTWATCH_POPULAR_QUERY = f"""
 query GetPopularIndianOTT(
   $country: Country!,
   $language: Language!,
@@ -37,128 +65,81 @@ query GetPopularIndianOTT(
   $sortBy: PopularTitlesSorting!,
   $minYear: Int!,
   $maxYear: Int!
-) {
+) {{
   popularTitles(
     country: $country
     first: $first
     after: $after
     sortBy: $sortBy
-    filter: {
+    filter: {{
       objectTypes: [MOVIE]
       monetizationTypes: [FLATRATE, FREE, ADS]
       productionCountries: ["IN"]
-      releaseYear: { min: $minYear, max: $maxYear }
-    }
-  ) {
-    pageInfo { hasNextPage endCursor }
-    edges {
-      node {
+      releaseYear: {{ min: $minYear, max: $maxYear }}
+    }}
+  ) {{
+    pageInfo {{ hasNextPage endCursor }}
+    edges {{
+      node {{
         id
-        content(country: $country, language: $language) {
-          title
-          originalTitle
-          originalReleaseYear
-          originalReleaseDate
-          shortDescription
-          runtime
-          ageCertification
-          posterUrl
-          externalIds { imdbId tmdbId }
-          scoring { imdbScore imdbVotes tmdbScore }
-          genres { translation(language: $language) }
-        }
-        offers(country: $country, platform: WEB) {
-          monetizationType
-          audioLanguages
-          package { clearName shortName }
-        }
-      }
-    }
-  }
-}
+        content(country: $country, language: $language) {{{JUSTWATCH_CONTENT_FIELDS}}}
+        offers(country: $country, platform: WEB) {{{JUSTWATCH_OFFER_FIELDS}}}
+      }}
+    }}
+  }}
+}}
 """
 
-JUSTWATCH_NEW_QUERY = """
-query GetNewIndianOTT($country: Country!, $language: Language!, $first: Int!, $after: String) {
+JUSTWATCH_NEW_QUERY = f"""
+query GetNewIndianOTT($country: Country!, $language: Language!, $first: Int!, $after: String) {{
   newTitles(
     country: $country
     first: $first
     after: $after
-    filter: {
+    filter: {{
       objectTypes: [MOVIE]
       monetizationTypes: [FLATRATE, FREE, ADS]
       productionCountries: ["IN"]
-    }
-  ) {
-    pageInfo { hasNextPage endCursor }
-    edges {
-      node {
+    }}
+  ) {{
+    pageInfo {{ hasNextPage endCursor }}
+    edges {{
+      node {{
         id
-        content(country: $country, language: $language) {
-          title
-          originalTitle
-          originalReleaseYear
-          originalReleaseDate
-          shortDescription
-          runtime
-          ageCertification
-          posterUrl
-          externalIds { imdbId tmdbId }
-          scoring { imdbScore imdbVotes tmdbScore }
-          genres { translation(language: $language) }
-        }
-        offers(country: $country, platform: WEB) {
-          monetizationType
-          audioLanguages
-          package { clearName shortName }
-        }
-      }
-    }
-  }
-}
+        content(country: $country, language: $language) {{{JUSTWATCH_CONTENT_FIELDS}}}
+        offers(country: $country, platform: WEB) {{{JUSTWATCH_OFFER_FIELDS}}}
+      }}
+    }}
+  }}
+}}
 """
 
-JUSTWATCH_SEARCH_QUERY = """
-query SearchIndianMovie($country: Country!, $language: Language!, $searchQuery: String!) {
+JUSTWATCH_SEARCH_QUERY = f"""
+query SearchIndianMovie($country: Country!, $language: Language!, $searchQuery: String!) {{
   popularTitles(
     country: $country
     first: 8
-    filter: {
+    filter: {{
       objectTypes: [MOVIE]
       searchQuery: $searchQuery
-    }
-  ) {
-    edges {
-      node {
+    }}
+  ) {{
+    edges {{
+      node {{
         id
-        content(country: $country, language: $language) {
-          title
-          originalTitle
-          originalReleaseYear
-          originalReleaseDate
-          shortDescription
-          runtime
-          ageCertification
-          posterUrl
-          externalIds { imdbId tmdbId }
-          scoring { imdbScore imdbVotes tmdbScore }
-          genres { translation(language: $language) }
-        }
-        offers(country: $country, platform: WEB) {
-          monetizationType
-          audioLanguages
-          package { clearName shortName }
-        }
-      }
-    }
-  }
-}
+        content(country: $country, language: $language) {{{JUSTWATCH_CONTENT_FIELDS}}}
+        offers(country: $country, platform: WEB) {{{JUSTWATCH_OFFER_FIELDS}}}
+      }}
+    }}
+  }}
+}}
 """
 
 
 def normalize_title(text: str) -> str:
     text = unicodedata.normalize("NFKD", text or "").encode("ascii", "ignore").decode("ascii")
     text = text.lower()
+    text = re.sub(r"\s*&\s*", " and ", text)
     text = re.sub(r"[^a-z0-9]+", " ", text).strip()
     return text
 
@@ -199,10 +180,15 @@ def normalize_provider_name(name: str) -> str:
     return PROVIDER_ALIASES.get(clean.lower(), clean)
 
 
-def _extract_ott_info(offers: list[dict[str, Any]]) -> tuple[list[str], list[str]]:
-    """Return (ott_providers, audio_languages) for live India OTT offers (FLATRATE/FREE/ADS)."""
+NETFLIX_TITLE_ID_RE = re.compile(r"netflix\.com/(?:[a-z-]+/)?title/(\d+)", re.I)
+NETFLIX_AUDIO_TRACK_RE = re.compile(r'"__typename"\s*:\s*"AudioTrack"\s*,\s*"language"\s*:\s*"([^"]+)"')
+
+
+def _extract_ott_info(offers: list[dict[str, Any]]) -> tuple[list[str], list[str], Optional[str]]:
+    """Return (ott_providers, audio_languages, netflix_id) for live India OTT offers."""
     providers: set[str] = set()
     audios: set[str] = set()
+    netflix_id: Optional[str] = None
     for offer in offers or []:
         if offer.get("monetizationType") not in OTT_MONETIZATION_TYPES:
             continue
@@ -211,13 +197,61 @@ def _extract_ott_info(offers: list[dict[str, Any]]) -> tuple[list[str], list[str
             clean_pkg = normalize_provider_name(pkg)
             if clean_pkg:
                 providers.add(clean_pkg)
+        web_url = offer.get("standardWebURL") or ""
+        if not netflix_id and web_url:
+            m = NETFLIX_TITLE_ID_RE.search(web_url)
+            if m:
+                netflix_id = m.group(1)
         for lang in offer.get("audioLanguages") or []:
             code = normalize_lang(lang)
             if code:
                 audios.add(code)
             elif isinstance(lang, str) and len(lang) == 2:
                 audios.add(lang.lower())
-    return sorted(providers), sorted(audios)
+    return sorted(providers), sorted(audios), netflix_id
+
+
+def _extract_credits(credits: list[dict[str, Any]]) -> tuple[list[str], str]:
+    """Extract top cast (up to 6 actors) and primary director from JustWatch credits."""
+    cast: list[str] = []
+    director = ""
+    seen_cast: set[str] = set()
+    for item in credits or []:
+        name = str(item.get("name") or "").strip()
+        role = str(item.get("role") or "").upper()
+        if not name:
+            continue
+        if role == "DIRECTOR" and not director:
+            director = name
+        elif role == "ACTOR" and len(cast) < 6 and name not in seen_cast:
+            seen_cast.add(name)
+            cast.append(name)
+    return cast, director
+
+
+def parse_netflix_audio_tracks(html: str) -> tuple[Optional[str], list[str]]:
+    """Parse exact original_language and available audio tracks from Netflix India title HTML."""
+    raw_tracks = NETFLIX_AUDIO_TRACK_RE.findall(html or "")
+    if not raw_tracks:
+        return None, []
+
+    orig_lang: Optional[str] = None
+    audios: set[str] = set()
+    for raw in raw_tracks:
+        track = raw.replace("\\x20", " ").replace("\\u0020", " ").strip()
+        is_orig = "[original]" in track.lower()
+        base = re.sub(r"\s*\[original\]", "", track, flags=re.I)
+        base = re.sub(r"\s*-\s*audio description.*$", "", base, flags=re.I)
+        base = re.sub(r"\s*\([^)]*\)", "", base).strip()
+        code = normalize_lang(base)
+        if code:
+            audios.add(code)
+            if is_orig:
+                orig_lang = code
+        elif is_orig and base:
+            orig_lang = "other"
+
+    return orig_lang, sorted(audios)
 
 
 def _infer_original_language(
@@ -228,7 +262,7 @@ def _infer_original_language(
     indian = [a for a in audios if a in allowed]
     if len(indian) == 1:
         return indian[0]
-    # If non-Indian Indian language (e.g., gu, pa, bn, mr) is sole track, return it so we reject it
+    # If non-target Indian/foreign language (e.g., gu, pa, bn, mr) is sole track, return it so we reject it
     non_english = [a for a in audios if a != "en"]
     if len(non_english) == 1:
         return non_english[0]
@@ -241,22 +275,43 @@ def _node_to_candidate(
     allowed_langs: set[str],
     recent_cutoff_year: int,
     forced_orig_lang: Optional[str] = None,
+    forced_orig_authoritative: bool = True,
     ottplay_kannada_audio: bool = False,
+    imdb_resolver: Optional[Callable[[str, int, list[str], str], Optional[str]]] = None,
+    trending_rank: Optional[int] = None,
 ) -> Optional[MovieCandidate]:
     content = node.get("content") or {}
-    ext = content.get("externalIds") or {}
-    imdb_id = ext.get("imdbId")
-    if not imdb_id or not str(imdb_id).startswith("tt"):
-        return None
-
     offers = node.get("offers") or []
-    providers, audios = _extract_ott_info(offers)
+    providers, audios, netflix_id = _extract_ott_info(offers)
     if not providers:
         return None  # Not currently streaming on OTT in India
+
+    # Filter out non-Indian foreign productions (e.g., dubbed European/US titles on OTTplay)
+    prod_countries = [str(c).upper() for c in (content.get("productionCountries") or []) if c]
+    if prod_countries and "IN" not in prod_countries:
+        return None
 
     year = int(content.get("originalReleaseYear") or 0)
     if year < 1990:
         return None
+
+    runtime_min = content.get("runtime")
+    if isinstance(runtime_min, (int, float)) and 0 < runtime_min < MIN_FEATURE_RUNTIME_MINUTES:
+        return None  # Skip short films
+
+    title = str(content.get("title") or "").strip()
+    if not title:
+        return None
+
+    cast, director = _extract_credits(content.get("credits") or [])
+
+    ext = content.get("externalIds") or {}
+    imdb_id = ext.get("imdbId")
+    if not imdb_id or not str(imdb_id).startswith("tt"):
+        if imdb_resolver:
+            imdb_id = imdb_resolver(title, year, cast, director)
+        if not imdb_id or not str(imdb_id).startswith("tt"):
+            return None
 
     scoring = content.get("scoring") or {}
     genres = [g.get("translation") for g in (content.get("genres") or []) if g.get("translation")]
@@ -274,7 +329,6 @@ def _node_to_candidate(
         kannada_confirmed = True
         kannada_source = "Original Kannada"
 
-    runtime_min = content.get("runtime")
     runtime_str = f"{runtime_min} min" if runtime_min else ""
 
     rel_date = content.get("originalReleaseDate") or (f"{year}-01-01" if year else "")
@@ -282,10 +336,10 @@ def _node_to_candidate(
 
     return MovieCandidate(
         imdb_id=str(imdb_id),
-        title=str(content.get("title") or "").strip(),
+        title=title,
         year=year,
         original_language=orig_lang,
-        original_language_authoritative=bool(forced_orig_lang),
+        original_language_authoritative=bool(forced_orig_lang and forced_orig_authoritative),
         audio_languages=audios,
         kannada_audio_confirmed=kannada_confirmed,
         kannada_audio_source=kannada_source,
@@ -301,6 +355,10 @@ def _node_to_candidate(
         tmdb_id=str(ext.get("tmdbId")) if ext.get("tmdbId") else None,
         discovery_sources=[source_tag],
         is_recent_ott=is_recent,
+        cast=cast,
+        director=director,
+        netflix_id=netflix_id,
+        trending_rank=trending_rank,
     )
 
 
@@ -336,6 +394,15 @@ def merge_candidate(existing: MovieCandidate, incoming: MovieCandidate) -> Movie
         existing.imdb_votes = incoming.imdb_votes
     if not existing.tmdb_id and incoming.tmdb_id:
         existing.tmdb_id = incoming.tmdb_id
+    if not existing.cast and incoming.cast:
+        existing.cast = list(incoming.cast)
+    if not existing.director and incoming.director:
+        existing.director = incoming.director
+    if not existing.netflix_id and incoming.netflix_id:
+        existing.netflix_id = incoming.netflix_id
+    if incoming.trending_rank is not None:
+        if existing.trending_rank is None or incoming.trending_rank < existing.trending_rank:
+            existing.trending_rank = incoming.trending_rank
     existing.is_recent_ott = existing.is_recent_ott or incoming.is_recent_ott
     existing.is_evergreen_seed = existing.is_evergreen_seed or incoming.is_evergreen_seed
     return existing
@@ -410,6 +477,7 @@ class MovieDiscoverer:
         cutoff_dt = now - datetime.timedelta(days=months * 30)
         self.recent_cutoff_year = cutoff_dt.year
         self.current_year = now.year
+        self._imdb_resolve_cache: dict[tuple[str, int], Optional[str]] = {}
 
     def _jw_post(self, query: str, variables: dict[str, Any]) -> Optional[dict[str, Any]]:
         data = self.http.post_json(
@@ -423,11 +491,193 @@ class MovieDiscoverer:
             return None
         return data.get("data")
 
+    def resolve_missing_imdb_id(
+        self,
+        title: str,
+        year: int,
+        cast: Optional[list[str]] = None,
+        director: str = "",
+    ) -> Optional[str]:
+        """Resolve an IMDb ID for brand-new Indian OTT titles where JustWatch lacks externalIds.imdbId."""
+        norm_target = normalize_title(title)
+        if not norm_target:
+            return None
+        cache_key = (norm_target, int(year or 0))
+        if cache_key in self._imdb_resolve_cache:
+            return self._imdb_resolve_cache[cache_key]
+
+        credit_tokens: set[str] = set()
+        for person in [*(cast or [])[:4], director]:
+            for tok in normalize_title(person).split():
+                if len(tok) >= 4:
+                    credit_tokens.add(tok)
+
+        best_id: Optional[str] = None
+        best_score = 0
+
+        # 1. IMDb public suggestion endpoint (fast, includes cast string 's' and qid='movie')
+        queries = [f"{title} {year}"] if year else [title]
+        if year:
+            queries.append(title)
+        for q_str in queries:
+            first_char = next((ch for ch in norm_target if ch.isalnum()), "x")
+            url = IMDB_SUGGEST_URL.format(first=first_char, query=quote(q_str))
+            data = self.http.get_json(url, min_delay=0.3, retries=2, timeout=10)
+            for item in (data or {}).get("d") or []:
+                iid = str(item.get("id") or "")
+                if not iid.startswith("tt"):
+                    continue
+                qid = str(item.get("qid") or "").lower()
+                if qid and qid not in {"movie", "tvmovie"}:
+                    continue
+                cand_title = normalize_title(str(item.get("l") or ""))
+                cand_year = int(item.get("y") or 0)
+                score = 0
+                if cand_title == norm_target:
+                    score += 10
+                elif norm_target in cand_title or cand_title in norm_target:
+                    score += 4
+                else:
+                    continue
+                if year and cand_year:
+                    diff = abs(cand_year - year)
+                    if diff == 0:
+                        score += 8
+                    elif diff == 1:
+                        score += 4
+                    else:
+                        continue
+                stars_norm = normalize_title(str(item.get("s") or ""))
+                if credit_tokens and stars_norm:
+                    star_words = set(stars_norm.split())
+                    overlap = len(credit_tokens & star_words)
+                    score += overlap * 12
+                if score > best_score:
+                    best_score = score
+                    best_id = iid
+            if best_score >= 18:
+                break
+
+        # 2. Fallback to Cinemeta search (exact title + year match)
+        if best_score < 16:
+            cm = self.http.get_json(
+                CINEMETA_SEARCH_URL.format(query=quote(title)),
+                min_delay=0.2,
+                retries=2,
+                timeout=10,
+            )
+            for meta in (cm or {}).get("metas") or []:
+                iid = str(meta.get("id") or "")
+                if not iid.startswith("tt"):
+                    continue
+                cand_title = normalize_title(str(meta.get("name") or ""))
+                if cand_title != norm_target:
+                    continue
+                rel = str(meta.get("releaseInfo") or "")
+                m_yr = re.search(r"(19|20)\d{2}", rel)
+                cand_year = int(m_yr.group(0)) if m_yr else 0
+                if year and cand_year and abs(cand_year - year) <= 1:
+                    score = 18 if cand_year == year else 14
+                    if score > best_score:
+                        best_score = score
+                        best_id = iid
+
+        resolved = best_id if best_score >= 16 else None
+        self._imdb_resolve_cache[cache_key] = resolved
+        if resolved:
+            log.info("Resolved missing IMDb ID: %s (%s) -> %s", title, year, resolved)
+        return resolved
+
+    def probe_netflix_audio(self, candidate: MovieCandidate) -> bool:
+        """Fetch Netflix India public title page to verify exact original language & Kannada dub."""
+        if not candidate.netflix_id:
+            return False
+        url = NETFLIX_TITLE_URL.format(netflix_id=candidate.netflix_id)
+        html = self.http.get_text(url, min_delay=0.35, retries=2, timeout=12)
+        if not html:
+            return False
+        orig_lang, audios = parse_netflix_audio_tracks(html)
+        if not orig_lang and not audios:
+            return False
+
+        if orig_lang:
+            candidate.original_language = orig_lang
+            candidate.original_language_authoritative = True
+        if audios:
+            candidate.audio_languages = sorted(set(candidate.audio_languages) | set(audios))
+        if "kn" in audios or orig_lang == "kn":
+            candidate.kannada_audio_confirmed = True
+            candidate.kannada_audio_source = (
+                "Original Kannada" if orig_lang == "kn" else "Netflix India audio"
+            )
+        return True
+
+    def enrich_netflix_audio(
+        self,
+        pool: dict[str, MovieCandidate],
+        cached_audio_hints: Optional[dict[str, dict[str, Any]]] = None,
+    ) -> None:
+        """Populate missing Netflix India audio tracks & original languages."""
+        hints = cached_audio_hints or {}
+        restored = 0
+        to_probe: list[MovieCandidate] = []
+
+        for cand in pool.values():
+            if not cand.netflix_id:
+                continue
+            hint = hints.get(cand.imdb_id)
+            if hint and hint.get("audio_languages"):
+                if not cand.audio_languages:
+                    cand.audio_languages = sorted(set(hint["audio_languages"]))
+                if hint.get("kannada_audio_confirmed") and not cand.kannada_audio_confirmed:
+                    cand.kannada_audio_confirmed = True
+                    cand.kannada_audio_source = hint.get("kannada_audio_source") or "Netflix India audio"
+                if hint.get("original_language") and not cand.original_language_authoritative:
+                    cand.original_language = hint["original_language"]
+                    cand.original_language_authoritative = bool(hint.get("original_language_authoritative", True))
+                restored += 1
+                continue
+
+            if not cand.kannada_audio_confirmed or not cand.original_language_authoritative:
+                to_probe.append(cand)
+
+        # Prioritize recent & trending Netflix titles first
+        to_probe.sort(
+            key=lambda c: (
+                1 if c.is_recent_ott else 0,
+                -(c.trending_rank if c.trending_rank is not None else 9999),
+                int(c.imdb_votes or 0),
+            ),
+            reverse=True,
+        )
+        max_probes = int(self.settings["discovery"].get("max_netflix_probes_per_run", 60))
+        probed = 0
+        confirmed_kn = 0
+        confirmed_lang = 0
+
+        for cand in to_probe[:max_probes]:
+            probed += 1
+            if self.probe_netflix_audio(cand):
+                if cand.kannada_audio_confirmed:
+                    confirmed_kn += 1
+                if cand.original_language_authoritative:
+                    confirmed_lang += 1
+
+        if probed or restored:
+            log.info(
+                "Netflix audio enrichment: probed %d pages (orig_lang=%d, kannada_dub=%d), restored %d from cache",
+                probed,
+                confirmed_lang,
+                confirmed_kn,
+                restored,
+            )
+
     def resolve_on_justwatch(
         self,
         title: str,
         year: Optional[int] = None,
         forced_orig_lang: Optional[str] = None,
+        forced_orig_authoritative: bool = True,
         ottplay_kannada_audio: bool = False,
         source_tag: str = "justwatch_search",
         allow_non_ott_fallback: bool = False,
@@ -446,8 +696,8 @@ class MovieDiscoverer:
         for edge in edges:
             node = edge.get("node") or {}
             content = node.get("content") or {}
-            ext = content.get("externalIds") or {}
-            if not ext.get("imdbId"):
+            prod_countries = [str(c).upper() for c in (content.get("productionCountries") or []) if c]
+            if prod_countries and "IN" not in prod_countries:
                 continue
             cand_title = normalize_title(content.get("title") or "")
             cand_orig_title = normalize_title(content.get("originalTitle") or "")
@@ -470,11 +720,15 @@ class MovieDiscoverer:
                 elif diff > 2:
                     continue
 
-            providers, _ = _extract_ott_info(node.get("offers") or [])
+            providers, _, _ = _extract_ott_info(node.get("offers") or [])
             if providers:
                 score += 4
             elif not allow_non_ott_fallback:
                 continue
+
+            ext = content.get("externalIds") or {}
+            if ext.get("imdbId"):
+                score += 2
 
             if score > best_rank:
                 best_rank = score
@@ -489,12 +743,23 @@ class MovieDiscoverer:
             allowed_langs=self.allowed_langs,
             recent_cutoff_year=self.recent_cutoff_year,
             forced_orig_lang=forced_orig_lang,
+            forced_orig_authoritative=forced_orig_authoritative,
             ottplay_kannada_audio=ottplay_kannada_audio,
+            imdb_resolver=self.resolve_missing_imdb_id,
         )
 
-    def fetch_ottplay_candidates(self) -> list[MovieCandidate]:
+    def fetch_ottplay_candidates(
+        self,
+        existing_pool: Optional[dict[str, MovieCandidate]] = None,
+    ) -> list[MovieCandidate]:
         """Scrape OTTplay's __NEXT_DATA__ JSON for Kannada-audio, Telugu, and Hindi OTT drops."""
         found: dict[str, MovieCandidate] = {}
+        existing_by_title: dict[str, MovieCandidate] = {
+            normalize_title(c.title): c for c in (existing_pool or {}).values()
+        }
+        matched_in_pool = 0
+        consecutive_misses = 0
+
         for url, tag in OTTPLAY_PAGES:
             html = self.http.get_text(url, min_delay=0.6)
             if not html:
@@ -528,6 +793,8 @@ class MovieDiscoverer:
                 prim_lang = normalize_lang((item.get("primary_language") or {}).get("name"))
                 if not name or prim_lang not in self.allowed_langs:
                     continue
+                if "shortfilm" in name.lower() or "short film" in name.lower():
+                    continue
                 # On /movies/telugu or /movies/hindi, only take native te/hi to avoid unverified ml/ta
                 if tag == "ottplay_telugu" and prim_lang != "te":
                     continue
@@ -543,15 +810,40 @@ class MovieDiscoverer:
                     if isinstance(w, dict) and (w.get("provider") or {}).get("name")
                 ]
 
+                # Fast path: enrich an already-discovered JustWatch candidate directly
+                clean_name = re.sub(r"\s*\((?:Tamil|Telugu|Kannada|Malayalam|Hindi)\)\s*$", "", name, flags=re.I)
+                nt = normalize_title(clean_name)
+                if nt in existing_by_title:
+                    existing = existing_by_title[nt]
+                    if ottplay_providers:
+                        existing.ott_providers = sorted(set(existing.ott_providers) | set(ottplay_providers))
+                    if tag not in existing.discovery_sources:
+                        existing.discovery_sources.append(tag)
+                    if is_kannada_audio_page:
+                        existing.kannada_audio_confirmed = True
+                        if not existing.kannada_audio_source:
+                            existing.kannada_audio_source = "OTTplay Kannada catalog"
+                        if "kn" not in existing.audio_languages:
+                            existing.audio_languages = sorted(set(existing.audio_languages) | {"kn"})
+                    existing.is_recent_ott = True
+                    matched_in_pool += 1
+                    continue
+
+                if consecutive_misses >= 5:
+                    continue
+
                 resolved = self.resolve_on_justwatch(
-                    title=name,
+                    title=clean_name,
                     year=year,
                     forced_orig_lang=prim_lang,
+                    forced_orig_authoritative=(not is_kannada_audio_page),
                     ottplay_kannada_audio=is_kannada_audio_page,
                     source_tag=tag,
                 )
                 if not resolved:
+                    consecutive_misses += 1
                     continue
+                consecutive_misses = 0
                 if ottplay_providers:
                     resolved.ott_providers = sorted(set(resolved.ott_providers) | set(ottplay_providers))
                 if is_kannada_audio_page:
@@ -567,50 +859,26 @@ class MovieDiscoverer:
                 else:
                     found[resolved.imdb_id] = resolved
 
-        log.info("OTTplay resolved %d verified Indian OTT movies", len(found))
+        log.info(
+            "OTTplay: enriched %d existing JustWatch titles, resolved %d additional Indian OTT movies",
+            matched_in_pool,
+            len(found),
+        )
         return list(found.values())
 
     def fetch_justwatch_recent(self) -> list[MovieCandidate]:
         """Pull newest & trending Indian OTT movies from JustWatch India."""
         found: dict[str, MovieCandidate] = {}
         page_size = int(self.settings["discovery"].get("justwatch_page_size", 40))
-        max_pages = int(self.settings["discovery"].get("justwatch_recent_pages", 3))
+        max_pages = int(self.settings["discovery"].get("justwatch_recent_pages", 4))
 
-        # 1. Brand-new OTT drops via newTitles
-        cursor = None
-        for _ in range(max_pages):
-            data = self._jw_post(
-                JUSTWATCH_NEW_QUERY,
-                {"country": "IN", "language": "en", "first": page_size, "after": cursor},
-            )
-            if not data:
-                break
-            nt = data.get("newTitles") or {}
-            for edge in nt.get("edges") or []:
-                cand = _node_to_candidate(
-                    edge.get("node") or {},
-                    source_tag="justwatch_new_ott",
-                    allowed_langs=self.allowed_langs,
-                    recent_cutoff_year=self.recent_cutoff_year,
-                )
-                if not cand:
-                    continue
-                cand.is_recent_ott = cand.year >= self.recent_cutoff_year
-                if cand.imdb_id in found:
-                    merge_candidate(found[cand.imdb_id], cand)
-                else:
-                    found[cand.imdb_id] = cand
-            pi = nt.get("pageInfo") or {}
-            if not pi.get("hasNextPage") or not pi.get("endCursor"):
-                break
-            cursor = pi["endCursor"]
-
-        # 2. Trending & Popular recent Indian OTT movies (catches top-rated recent hits, not just weekly drops)
-        for sort_mode, tag, pages in (
-            ("TRENDING", "justwatch_trending_recent", max_pages),
-            ("POPULAR", "justwatch_popular_recent", max(2, max_pages - 1)),
+        # 1. Trending & Popular recent Indian OTT movies first (captures top hits + exact Trending rank!)
+        for sort_mode, tag, pages, rank_offset in (
+            ("TRENDING", "justwatch_trending_recent", max_pages, 0),
+            ("POPULAR", "justwatch_popular_recent", max(3, max_pages), 25),
         ):
             cursor = None
+            rank_counter = 0
             for _ in range(pages):
                 data = self._jw_post(
                     JUSTWATCH_POPULAR_QUERY,
@@ -628,11 +896,14 @@ class MovieDiscoverer:
                     break
                 pt = data.get("popularTitles") or {}
                 for edge in pt.get("edges") or []:
+                    rank_counter += 1
                     cand = _node_to_candidate(
                         edge.get("node") or {},
                         source_tag=tag,
                         allowed_langs=self.allowed_langs,
                         recent_cutoff_year=self.recent_cutoff_year,
+                        imdb_resolver=self.resolve_missing_imdb_id,
+                        trending_rank=rank_counter + rank_offset,
                     )
                     if not cand:
                         continue
@@ -645,6 +916,36 @@ class MovieDiscoverer:
                 if not pi.get("hasNextPage") or not pi.get("endCursor"):
                     break
                 cursor = pi["endCursor"]
+
+        # 2. Brand-new OTT drops via newTitles
+        cursor = None
+        for _ in range(max_pages):
+            data = self._jw_post(
+                JUSTWATCH_NEW_QUERY,
+                {"country": "IN", "language": "en", "first": page_size, "after": cursor},
+            )
+            if not data:
+                break
+            nt = data.get("newTitles") or {}
+            for edge in nt.get("edges") or []:
+                cand = _node_to_candidate(
+                    edge.get("node") or {},
+                    source_tag="justwatch_new_ott",
+                    allowed_langs=self.allowed_langs,
+                    recent_cutoff_year=self.recent_cutoff_year,
+                    imdb_resolver=self.resolve_missing_imdb_id,
+                )
+                if not cand:
+                    continue
+                cand.is_recent_ott = cand.year >= self.recent_cutoff_year
+                if cand.imdb_id in found:
+                    merge_candidate(found[cand.imdb_id], cand)
+                else:
+                    found[cand.imdb_id] = cand
+            pi = nt.get("pageInfo") or {}
+            if not pi.get("hasNextPage") or not pi.get("endCursor"):
+                break
+            cursor = pi["endCursor"]
 
         log.info("JustWatch recent OTT fetched %d candidates", len(found))
         return list(found.values())
@@ -836,6 +1137,7 @@ class MovieDiscoverer:
         include_seeds: bool = True,
         max_seeds: Optional[int] = None,
         cached_seed_titles: Optional[set[str]] = None,
+        cached_audio_hints: Optional[dict[str, dict[str, Any]]] = None,
     ) -> dict[str, MovieCandidate]:
         """Run full multi-source discovery and return deduplicated IMDb-keyed candidates."""
         pool: dict[str, MovieCandidate] = {}
@@ -847,8 +1149,11 @@ class MovieDiscoverer:
                 else:
                     pool[item.imdb_id] = item
 
-        _add(self.fetch_ottplay_candidates())
+        # 1. JustWatch recent first (Trending/Popular/New + rescues missing IMDb IDs like Scene)
         _add(self.fetch_justwatch_recent())
+        # 2. OTTplay enriches existing pool + adds extra regional OTT releases
+        _add(self.fetch_ottplay_candidates(existing_pool=pool))
+        # 3. Popular classics & evergreen seeds
         _add(self.fetch_justwatch_classics())
 
         if include_seeds and evergreen_seeds:
@@ -881,7 +1186,10 @@ class MovieDiscoverer:
             )
             _add([cand])
 
-        # Pre-filter by audio eligibility (preserving unknown original_language for Gemini check)
+        # 4. Probe Netflix India title pages so Netflix Tamil/Malayalam Kannada dubs are verified!
+        self.enrich_netflix_audio(pool, cached_audio_hints=cached_audio_hints)
+
+        # 5. Pre-filter by audio eligibility (preserving unknown original_language for Gemini check)
         eligible: dict[str, MovieCandidate] = {}
         rejected_audio = 0
         for imdb_id, cand in pool.items():

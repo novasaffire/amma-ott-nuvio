@@ -39,18 +39,47 @@ NOISE_SIGNAL_WORDS = {
 COMMON_SHORT_WORDS = {
     "2018", "96", "dia", "pk", "arm", "rrr", "queen", "doctor", "dada", "bala",
     "good night", "dragon", "blink", "lucia", "jersey", "animal", "jailer",
-    "vikram", "manam", "scene", "anna", "aura",
+    "vikram", "manam", "scene", "anna", "aura", "cult", "vibe", "spark", "retro",
+    "hero", "king", "love", "game", "family", "home", "life", "dream", "light",
 }
+
+GENERIC_SCENE_MODIFIERS = (
+    r"(?:best|worst|favorite|favourite|fight|action|comedy|climax|intro|entry|"
+    r"interval|opening|ending|final|last|first|second|third|one|that|this|every|"
+    r"any|some|post\s+credit|mid\s+credit|end\s+credit|deleted|emotional|romantic|"
+    r"iconic|goosebumps|mass|cringe|sad|funny|horror|scary|hospital|court|bar|"
+    r"train|bus|car|chase|death|murder|kiss|item|dance|song|love|family|epic|"
+    r"single|whole|entire|crazy|wild|insane|brutal|violent|funny|hilarious)\s+scene\b"
+)
+GENERIC_SCENE_RE = re.compile(GENERIC_SCENE_MODIFIERS, re.I)
 
 
 def _norm(text: str) -> str:
     text = unicodedata.normalize("NFKD", text or "").encode("ascii", "ignore").decode("ascii")
     text = text.lower()
+    text = re.sub(r"\s*&\s*", " and ", text)
     text = re.sub(r"[^a-z0-9\s]+", " ", text)
     return re.sub(r"\s+", " ", text).strip()
 
 
-def _title_matches(movie_title: str, post_title: str, movie_year: int) -> bool:
+def _credit_tokens(cast: Optional[list[str]], director: str) -> set[str]:
+    tokens: set[str] = set()
+    for person in [*(cast or [])[:5], director or ""]:
+        for tok in _norm(person).split():
+            if len(tok) >= 4:
+                tokens.add(tok)
+    return tokens
+
+
+def _title_matches(
+    movie_title: str,
+    post_title: str,
+    movie_year: int,
+    *,
+    cast: Optional[list[str]] = None,
+    director: str = "",
+    selftext: str = "",
+) -> bool:
     norm_movie = _norm(movie_title)
     norm_post = _norm(post_title)
     if not norm_movie or len(norm_movie) < 2:
@@ -61,15 +90,40 @@ def _title_matches(movie_title: str, post_title: str, movie_year: int) -> bool:
     if not re.search(pattern, norm_post):
         return False
 
-    # For very short or ambiguous titles (like "2018", "96", "Doctor", "Queen"),
-    # require either the movie year or a review/movie context keyword in the post title
+    # For very short or ambiguous titles (like "Scene", "Cult", "2018", "96", "Doctor", "Queen"),
+    # require strict movie/cast/OTT context and reject generic cinema noun phrases like "fight scene".
     if len(norm_movie) <= 5 or norm_movie in COMMON_SHORT_WORDS:
+        credits = _credit_tokens(cast, director)
+        combined = f"{norm_post} {_norm(selftext[:400])}" if selftext else norm_post
+        combined_words = set(combined.split())
+        has_credit = bool(credits and (credits & combined_words))
         has_year = str(movie_year) in norm_post
+
+        if norm_movie == "scene":
+            # Guard against "best fight scene", "climax scene", "that scene", etc.
+            if GENERIC_SCENE_RE.search(norm_post) and not has_credit:
+                return False
+            has_direct_phrase = bool(
+                re.search(
+                    r"\b(?:scene\s+(?:movie|film|review|reviews|megathread|discussion|ott|"
+                    r"netflix|verdict|spoiler|spoilers|tamil|telugu|kannada|hindi|dub|dubbed|2026)|"
+                    r"(?:watched|watching|about|regarding|review\s+of|review\s+for)\s+scene)\b",
+                    norm_post,
+                )
+            )
+            has_streaming_title = ("netflix" in norm_post) and (
+                norm_post.startswith("scene ") or " scene " in f" {norm_post} "
+            )
+            return has_credit or has_direct_phrase or has_year or has_streaming_title
+
         has_context = any(
             w in norm_post
-            for w in ("movie", "film", "review", "megathread", "ott", "watched", "discussion", "spoiler", "verdict")
+            for w in (
+                "movie", "film", "review", "megathread", "ott", "watched",
+                "discussion", "spoiler", "verdict", "netflix", "prime", "hotstar",
+            )
         )
-        return has_year or has_context
+        return has_credit or has_year or has_context
 
     return True
 
@@ -181,7 +235,30 @@ class RedditCollector:
     def _target_subreddits(self, candidate: MovieCandidate) -> list[str]:
         if candidate.original_language and candidate.original_language in self.subs_by_lang:
             return self.subs_by_lang[candidate.original_language]
-        return ["IndianOTTbestof", "IndianCinema", "ChitraLoka", "tollywood", "bollywood"]
+        return list(self.all_subs)
+
+    def estimate_live_buzz(self, candidate: MovieCandidate) -> tuple[int, int]:
+        """Fast in-memory buzz count (matching_posts, total_comments) from preloaded live feeds."""
+        self.preload_live_feeds()
+        base_title = _clean_search_title(candidate.title)
+        seen_ids: set[str] = set()
+        total_comments = 0
+        for sub in self._target_subreddits(candidate):
+            for post in self._live_feed_by_sub.get(sub, []):
+                pid = str(post.get("id") or "")
+                if not pid or pid in seen_ids:
+                    continue
+                if _title_matches(
+                    base_title,
+                    post.get("title") or "",
+                    candidate.year,
+                    cast=candidate.cast,
+                    director=candidate.director,
+                    selftext=post.get("selftext") or "",
+                ):
+                    seen_ids.add(pid)
+                    total_comments += int(post.get("num_comments") or 0)
+        return len(seen_ids), total_comments
 
     def _fetch_comments(self, post_id: str, source: str) -> list[dict[str, Any]]:
         # Arctic Shift comments endpoint is fast (~0.4s) for both recent & historical posts
@@ -208,6 +285,8 @@ class RedditCollector:
     def _search_pullpush(self, candidate: MovieCandidate, subreddits: list[str]) -> list[dict[str, Any]]:
         matches: list[dict[str, Any]] = []
         base_title = _clean_search_title(candidate.title)
+        # Drop '&' in query string so PullPush matches both "Vishwanath & Sons" and "Vishwanath and Sons"
+        pp_query = re.sub(r"\s*&\s*", " ", base_title).strip()
 
         # PullPush enforces ~15 req/min; stay well below with 3.2s pacing and primary-sub-first search
         for sub in subreddits[:2]:
@@ -215,7 +294,7 @@ class RedditCollector:
                 PULLPUSH_POSTS_URL,
                 params={
                     "subreddit": sub,
-                    "q": base_title,
+                    "q": pp_query,
                     "size": 12,
                     "sort": "desc",
                     "sort_type": "score",
@@ -225,7 +304,21 @@ class RedditCollector:
                 timeout=12,
             )
             for post in (data or {}).get("data") or []:
-                if _title_matches(base_title, post.get("title") or "", candidate.year):
+                ptitle = post.get("title") or ""
+                ptitle_l = ptitle.lower()
+                # Skip pure pre-release promo noise (teasers/trailers/posters) unless it's a review/OTT thread
+                is_promo = any(w in ptitle_l for w in ("teaser", "trailer", "first look", "poster", "glimpse", "song promo"))
+                is_review = any(w in ptitle_l for w in ("review", "megathread", "discussion", "ott", "watched", "verdict"))
+                if is_promo and not is_review:
+                    continue
+                if _title_matches(
+                    base_title,
+                    ptitle,
+                    candidate.year,
+                    cast=candidate.cast,
+                    director=candidate.director,
+                    selftext=post.get("selftext") or "",
+                ):
                     if int(post.get("num_comments") or 0) >= 3:
                         post["_source"] = "pullpush"
                         matches.append(post)
@@ -243,7 +336,14 @@ class RedditCollector:
         base_title = _clean_search_title(candidate.title)
         for sub in subreddits:
             for post in self._live_feed_by_sub.get(sub, []):
-                if _title_matches(base_title, post.get("title") or "", candidate.year):
+                if _title_matches(
+                    base_title,
+                    post.get("title") or "",
+                    candidate.year,
+                    cast=candidate.cast,
+                    director=candidate.director,
+                    selftext=post.get("selftext") or "",
+                ):
                     pid = str(post.get("id") or "")
                     if pid and int(post.get("num_comments") or 0) >= 2:
                         post_copy = dict(post)
