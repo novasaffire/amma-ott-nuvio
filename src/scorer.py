@@ -329,7 +329,7 @@ def heuristic_score(
 
 
 class MovieScorer:
-    """Scores movies using Gemini 2.5 Flash structured output with graceful fallbacks."""
+    """Scores movies using Gemini 4 Hydrogen structured output with automatic model fallbacks."""
 
     def __init__(
         self,
@@ -342,7 +342,10 @@ class MovieScorer:
         self.settings = settings
         self.overrides = overrides
         self.api_key = api_key or os.getenv("GEMINI_API_KEY", "").strip() or None
-        self.model = os.getenv("GEMINI_MODEL") or settings["scoring"].get("gemini_model", "gemini-2.5-flash")
+        primary = os.getenv("GEMINI_MODEL") or settings["scoring"].get("gemini_model", "gemini-4-hydrogen")
+        fallbacks = list(settings["scoring"].get("gemini_fallback_models") or ["gemini-3.8-flash", "gemini-flash-latest"])
+        self.models = list(dict.fromkeys([primary, *fallbacks]))
+        self.model = self.models[0]
         self.use_search_fallback = bool(settings["scoring"].get("use_gemini_search_fallback", True))
         self._search_grounding_blocked = False
         self.client = None
@@ -351,17 +354,17 @@ class MovieScorer:
             try:
                 from google import genai
                 self.client = genai.Client(api_key=self.api_key)
-                log.info("Gemini scorer initialized (model=%s)", self.model)
+                log.info("Gemini scorer initialized (model=%s, fallbacks=%s)", self.model, self.models[1:])
             except Exception as exc:
                 log.warning("Could not initialize google-genai client (%s); using heuristic fallback", exc)
         elif use_llm:
             log.warning("GEMINI_API_KEY not set — running with heuristic Reddit scorer")
 
-    def _call_gemini_structured(self, prompt: str) -> Optional[GeminiReviewOutput]:
+    def _call_gemini_structured(self, prompt: str, model: str) -> Optional[GeminiReviewOutput]:
         from google.genai import types
 
         resp = self.client.models.generate_content(
-            model=self.model,
+            model=model,
             contents=prompt,
             config=types.GenerateContentConfig(
                 system_instruction=SYSTEM_PROMPT,
@@ -374,7 +377,9 @@ class MovieScorer:
             return None
         return GeminiReviewOutput.model_validate_json(resp.text)
 
-    def _call_gemini_with_search(self, candidate: MovieCandidate, prompt: str) -> Optional[GeminiReviewOutput]:
+    def _call_gemini_with_search(
+        self, candidate: MovieCandidate, prompt: str, model: str
+    ) -> Optional[GeminiReviewOutput]:
         """Optional Google Search grounding for brand-new OTT releases with 0 scraped threads."""
         from google.genai import types
 
@@ -388,7 +393,7 @@ class MovieScorer:
             f"mood_buckets must only contain values from ['family_comedy', 'thrillers_mysteries', 'fun_action_horror']."
         )
         resp = self.client.models.generate_content(
-            model=self.model,
+            model=model,
             contents=search_prompt,
             config=types.GenerateContentConfig(
                 system_instruction=SYSTEM_PROMPT,
@@ -398,7 +403,6 @@ class MovieScorer:
         )
         if not resp or not resp.text:
             return None
-        # Extract JSON block cleanly
         text = resp.text.strip()
         m = re.search(r"\{.*\}", text, re.S)
         if not m:
@@ -414,10 +418,15 @@ class MovieScorer:
         # If brand-new OTT drop has no scraped Reddit threads, try Google Search grounding once
         if not threads and self.use_search_fallback and not self._search_grounding_blocked:
             try:
-                raw = self._call_gemini_with_search(candidate, prompt)
+                raw = self._call_gemini_with_search(candidate, prompt, self.models[0])
                 if raw:
                     return _apply_guardrails(
-                        candidate, raw, self.settings, self.overrides, threads, scored_with="gemini-search"
+                        candidate,
+                        raw,
+                        self.settings,
+                        self.overrides,
+                        threads,
+                        scored_with=f"gemini-search:{self.models[0]}",
                     )
             except Exception as exc:
                 msg = str(exc).lower()
@@ -427,14 +436,20 @@ class MovieScorer:
                 else:
                     log.debug("Gemini search fallback failed for %s: %s", candidate.title, exc)
 
-        # Primary structured Gemini call on scraped Reddit threads
-        try:
-            raw = self._call_gemini_structured(prompt)
-            if raw:
-                return _apply_guardrails(
-                    candidate, raw, self.settings, self.overrides, threads, scored_with="gemini"
-                )
-        except Exception as exc:
-            log.warning("Gemini scoring failed for %s (%s); falling back to heuristic", candidate.title, exc)
+        # Primary structured Gemini call with automatic free-tier model fallback chain
+        for model in self.models:
+            try:
+                raw = self._call_gemini_structured(prompt, model)
+                if raw:
+                    return _apply_guardrails(
+                        candidate,
+                        raw,
+                        self.settings,
+                        self.overrides,
+                        threads,
+                        scored_with=f"gemini:{model}",
+                    )
+            except Exception as exc:
+                log.warning("Gemini model '%s' failed for %s (%s); trying next fallback", model, candidate.title, exc)
 
         return heuristic_score(candidate, threads, self.settings, self.overrides)

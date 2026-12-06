@@ -23,7 +23,8 @@
     "max_new_candidates_to_score_per_run": 45
   },
   "scoring": {
-    "gemini_model": "gemini-2.5-flash",
+    "gemini_model": "gemini-4-hydrogen",
+    "gemini_fallback_models": ["gemini-3.8-flash", "gemini-flash-latest"],
     "min_reddit_score_recent": 6.8,
     "min_reddit_score_classic": 7.4,
     "min_entertainment_score": 6.8,

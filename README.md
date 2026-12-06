@@ -9,7 +9,7 @@ A zero-cost, self-updating **Nuvio / Stremio catalog addon** built specifically 
   - **Telugu (`te`) & Hindi (`hi`)**: Always eligible (Mom understands 70–90%!), with a bonus badge when Kannada dub is also available.
   - **Malayalam (`ml`) & Tamil (`ta`)**: **Strictly included ONLY when Kannada dubbed audio is verified on OTT** (via OTTplay Kannada catalog, JustWatch OTT audio tracks, or your manual override).
 - **Reads real Indian movie subreddits** (`r/ChitraLoka`, `r/tollywood`, `r/MalayalamMovies`, `r/kollywood`, `r/bollywood`, `r/IndianOTTbestof`, `r/IndianCinema`) using a 2-layer archival + live feed pipeline (**Arctic Shift + PullPush**) that doesn't break with Reddit `403` errors on GitHub Actions.
-- **Scores for Mom's taste using Gemini 2.5 Flash:**
+- **Scores for Mom's taste using Gemini 4 Hydrogen** (`gemini-4-hydrogen`, with automatic free-tier fallback to `gemini-3.8-flash` / `gemini-flash-latest`):
   - Loves: family entertainers, comedies, feel-good dramas, gripping thrillers/mysteries, romance, supernatural/horror-comedy, and **fun action/mass entertainers that also have comedy & story**.
   - Filters out: heavy gore/extreme violence, explicit/vulgar content, very slow/depressing art-house films, and mindless non-stop fighting action flicks.
 - **Generates 5 clean Nuvio rows + a Companion Web Dashboard** hosted for **\$0/month on GitHub Pages**:
