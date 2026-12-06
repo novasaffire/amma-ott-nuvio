@@ -366,7 +366,7 @@ class MovieScorer:
         self.models = list(dict.fromkeys([primary, *fallbacks]))
         self.model = self.models[0]
         self.batch_size = max(1, int(settings["scoring"].get("gemini_batch_size", 5)))
-        self.thinking_level = str(settings["scoring"].get("gemini_thinking_level", "LOW")).upper()
+        self.thinking_level = str(settings["scoring"].get("gemini_thinking_level", "HIGH")).upper()
         self._consecutive_unavailable: dict[str, int] = {}
         self._no_thinking_models: set[str] = set()
         self.use_search_fallback = bool(settings["scoring"].get("use_gemini_search_fallback", False))

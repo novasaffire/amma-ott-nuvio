@@ -28,7 +28,7 @@
     "gemini_model": "gemini-4-hydrogen",
     "gemini_fallback_models": ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-flash-latest"],
     "gemini_batch_size": 5,
-    "gemini_thinking_level": "LOW",
+    "gemini_thinking_level": "HIGH",
     "min_reddit_score_recent": 6.8,
     "min_reddit_score_classic": 7.4,
     "min_entertainment_score": 6.8,
