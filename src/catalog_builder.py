@@ -15,38 +15,46 @@ from .models import GENRE_FILTER_BY_LANG, LANGUAGE_NAMES, normalize_lang
 
 log = logging.getLogger(__name__)
 
-CATALOG_DEFS = [
-    {
-        "id": "top_picks",
-        "name": "Start Here • Top Picks for Amma",
-        "subtitle": "Best 2026, 2025 & 2024 OTT hits plus timeless classics (refreshed weekly)",
-    },
-    {
-        "id": "recent_ott",
-        "name": "New on OTT • Reddit Approved",
-        "subtitle": "2026 → 2025 → 2024 Indian OTT releases vetted by Redditors for Mom",
-    },
-    {
-        "id": "all_time_entertainers",
-        "name": "All-Time Entertainers",
-        "subtitle": "Beloved classics & hidden gems (rotated weekly)",
-    },
-    {
-        "id": "family_comedy",
-        "name": "Feel-Good, Comedy & Family",
-        "subtitle": "Heartwarming dramas & laugh-out-loud family watches (newest hits first)",
-    },
-    {
-        "id": "thrillers_mysteries",
-        "name": "Gripping Thrillers & Mysteries",
-        "subtitle": "Smart suspense & twists without extreme gore (newest hits first)",
-    },
-    {
-        "id": "fun_action_horror",
-        "name": "Fun Action, Mass & Supernatural",
-        "subtitle": "Entertaining mass flicks with comedy & spooky fun (newest hits first)",
-    },
-]
+def _build_catalog_defs(current_year: int, recent_cutoff_year: int) -> list[dict[str, str]]:
+    yrs = list(range(current_year, recent_cutoff_year - 1, -1))
+    yrs_arrow = " → ".join(str(y) for y in yrs)
+    yrs_comma = ", ".join(str(y) for y in yrs[:-1]) + f" & {yrs[-1]}" if len(yrs) > 1 else str(current_year)
+    return [
+        {
+            "id": "top_picks",
+            "name": "Start Here • Top Picks for Amma",
+            "subtitle": f"Best {yrs_comma} OTT hits across languages plus timeless classics (refreshed weekly)",
+        },
+        {
+            "id": "recent_ott",
+            "name": "New on OTT • Reddit Approved",
+            "subtitle": f"{yrs_arrow} Indian OTT releases vetted by Redditors for Mom",
+        },
+        {
+            "id": "all_time_entertainers",
+            "name": "All-Time Entertainers",
+            "subtitle": "Beloved classics & hidden gems (rotated weekly)",
+        },
+        {
+            "id": "family_comedy",
+            "name": "Feel-Good, Comedy & Family",
+            "subtitle": "Heartwarming dramas & laugh-out-loud family watches (newest hits first)",
+        },
+        {
+            "id": "thrillers_mysteries",
+            "name": "Gripping Thrillers & Mysteries",
+            "subtitle": "Smart suspense & twists without extreme gore (newest hits first)",
+        },
+        {
+            "id": "fun_action_horror",
+            "name": "Fun Action, Mass & Supernatural",
+            "subtitle": "Entertaining mass flicks with comedy & spooky fun (newest hits first)",
+        },
+    ]
+
+
+# Backwards-compatible static reference for external callers
+CATALOG_DEFS = _build_catalog_defs(datetime.datetime.now(datetime.timezone.utc).year, datetime.datetime.now(datetime.timezone.utc).year - 2)
 
 LANGUAGE_FILTER_ORDER = ["Kannada", "Telugu", "Hindi", "Malayalam-Dub", "Tamil-Dub"]
 
@@ -247,6 +255,16 @@ def build_static_addon(
         }
         score = entry["score"]
         is_forced = imdb_id in force_ids
+        if is_forced:
+            forced_cfg = force_entries_by_id[imdb_id]
+            if forced_cfg.get("kannada_audio_confirmed"):
+                entry["candidate"]["kannada_audio_confirmed"] = True
+                if not entry["candidate"].get("kannada_audio_source"):
+                    entry["candidate"]["kannada_audio_source"] = "Manual force_include"
+            if forced_cfg.get("ott_providers"):
+                entry["candidate"]["ott_providers"] = sorted(
+                    set(entry["candidate"].get("ott_providers") or []) | set(forced_cfg["ott_providers"])
+                )
 
         # Honor manual kannada_dub_confirmed_imdb_ids immediately even during --rebuild-only!
         was_only_dub_rejected = (
@@ -368,9 +386,33 @@ def build_static_addon(
         )
         return matched[:max_per_cat]
 
-    # 0. Start Here • Top Picks for Amma (front-loads top 2026 -> 2025 -> 2024 hits + timeless classics)
-    top_recent = recent_pool[:10]
-    top_recent_ids = {e["candidate"]["imdb_id"] for e in top_recent}
+    # 0. Start Here • Top Picks for Amma (blends top 2026/2025/2024 hits with language diversity + timeless classics)
+    def _blended_recent_score(e: dict[str, Any]) -> tuple[float, int]:
+        yr = int(e["candidate"].get("year") or 0)
+        q = float(e["score"].get("mom_fit_score") or 0) * 0.55 + float(e["score"].get("reddit_score") or 0) * 0.45
+        return (q + _recency_boost(yr, current_year) * 0.75, yr)
+
+    recent_by_blended = sorted(recent_pool, key=_blended_recent_score, reverse=True)
+    # Reserve first wave round-robin across target languages (Kannada first) so Mom's home screen stays diverse
+    top_recent: list[dict[str, Any]] = []
+    top_recent_ids: set[str] = set()
+    for lang_code in ("kn", "te", "hi", "ta", "ml"):
+        for e in recent_by_blended:
+            e_lang = e["candidate"].get("original_language") or e["score"].get("original_language")
+            eid = e["candidate"]["imdb_id"]
+            if e_lang == lang_code and eid not in top_recent_ids:
+                top_recent.append(e)
+                top_recent_ids.add(eid)
+                break
+    for e in recent_by_blended:
+        if len(top_recent) >= 12:
+            break
+        eid = e["candidate"]["imdb_id"]
+        if eid not in top_recent_ids:
+            top_recent.append(e)
+            top_recent_ids.add(eid)
+    top_recent.sort(key=_blended_recent_score, reverse=True)
+
     top_classics_candidates = [
         e for e in sorted(
             approved_entries,
@@ -392,8 +434,9 @@ def build_static_addon(
     top_picks = _apply_pins(
         top_recent + top_classics_pick,
         (overrides.get("pinned_recent") or []) + (overrides.get("pinned_classics") or []),
-    )[:18]
+    )[:20]
 
+    catalog_defs = _build_catalog_defs(current_year, recent_cutoff_year)
     catalog_entries_map: dict[str, list[dict[str, Any]]] = {
         "top_picks": top_picks,
         "recent_ott": recent_pool,
@@ -405,7 +448,7 @@ def build_static_addon(
 
     manifest_catalogs: list[dict[str, Any]] = []
 
-    for cdef in CATALOG_DEFS:
+    for cdef in catalog_defs:
         cid = cdef["id"]
         entries = catalog_entries_map.get(cid, [])
         metas = [_build_stremio_meta_preview(e) for e in entries]
@@ -532,10 +575,13 @@ def build_static_addon(
             ],
         }
 
+    recent_years = list(range(current_year, recent_cutoff_year - 1, -1))
     dashboard_payload = {
         "addon_name": addon_cfg["name"],
         "updated_at": now.isoformat(timespec="seconds"),
         "rotation_week": week_seed,
+        "recent_cutoff_year": recent_cutoff_year,
+        "recent_years": recent_years,
         "stats": {
             "total_approved": len(approved_entries),
             "total_evaluated": len(cache),
@@ -550,7 +596,7 @@ def build_static_addon(
                 "subtitle": cdef["subtitle"],
                 "items": [_dash_item(e) for e in catalog_entries_map.get(cdef["id"], [])],
             }
-            for cdef in CATALOG_DEFS
+            for cdef in catalog_defs
         ],
     }
 
@@ -559,6 +605,6 @@ def build_static_addon(
         encoding="utf-8",
     )
 
-    summary = {cdef["id"]: len(catalog_entries_map.get(cdef["id"], [])) for cdef in CATALOG_DEFS}
+    summary = {cdef["id"]: len(catalog_entries_map.get(cdef["id"], [])) for cdef in catalog_defs}
     log.info("Static Nuvio addon built in %s | catalogs=%s", docs_dir, summary)
     return summary

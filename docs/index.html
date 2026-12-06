@@ -318,12 +318,8 @@
         <button class="chip" data-lang="ta">Tamil (Kannada Dub)</button>
         <input class="search-input" id="searchInput" type="search" placeholder="Search title, tag, or OTT..." />
       </div>
-      <div class="filters">
+      <div class="filters" id="yearFilters">
         <button class="chip active" data-year="all">All Years</button>
-        <button class="chip" data-year="2026">2026</button>
-        <button class="chip" data-year="2025">2025</button>
-        <button class="chip" data-year="2024">2024</button>
-        <button class="chip" data-year="classic">Classics (≤2023)</button>
       </div>
     </section>
 
@@ -369,14 +365,31 @@
       });
     });
 
-    document.querySelectorAll(".chip[data-year]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll(".chip[data-year]").forEach((b) => b.classList.remove("active"));
-        btn.classList.add("active");
-        state.year = btn.dataset.year;
-        renderGrid();
+    function renderYearFilters() {
+      const wrap = document.getElementById("yearFilters");
+      const cutoff = Number(state.data.recent_cutoff_year || 2024);
+      const yrs = Array.isArray(state.data.recent_years) && state.data.recent_years.length
+        ? state.data.recent_years
+        : [cutoff + 2, cutoff + 1, cutoff];
+      const options = [
+        { val: "all", label: "All Years" },
+        ...yrs.map((y) => ({ val: String(y), label: String(y) })),
+        { val: "classic", label: `Classics (≤${cutoff - 1})` },
+      ];
+      wrap.innerHTML = "";
+      options.forEach((opt) => {
+        const btn = document.createElement("button");
+        btn.className = "chip" + (state.year === opt.val ? " active" : "");
+        btn.dataset.year = opt.val;
+        btn.textContent = opt.label;
+        btn.addEventListener("click", () => {
+          state.year = opt.val;
+          renderYearFilters();
+          renderGrid();
+        });
+        wrap.appendChild(btn);
       });
-    });
+    }
 
     document.getElementById("searchInput").addEventListener("input", (e) => {
       state.query = e.target.value.trim().toLowerCase();
@@ -413,12 +426,13 @@
       document.getElementById("catTitle").textContent = cat.name;
       document.getElementById("catSubtitle").textContent = cat.subtitle;
 
+      const cutoffYear = Number(state.data.recent_cutoff_year || 2024);
       const items = cat.items.filter((m) => {
         if (state.lang !== "all" && m.original_language !== state.lang) return false;
         if (state.year !== "all") {
           const yr = Number(m.year || 0);
           if (state.year === "classic") {
-            if (yr >= 2024) return false;
+            if (yr >= cutoffYear) return false;
           } else if (String(yr) !== state.year) {
             return false;
           }
@@ -432,6 +446,7 @@
         }
         return true;
       });
+      document.getElementById("catSubtitle").textContent = `${cat.subtitle} • Showing ${items.length} of ${cat.items.length}`;
 
       const grid = document.getElementById("movieGrid");
       if (!items.length) {
@@ -519,6 +534,7 @@
           : dt.toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" });
         state.catalogId = state.data.catalogs[0]?.id;
         renderTabs();
+        renderYearFilters();
         renderGrid();
       } catch (err) {
         document.getElementById("catTitle").textContent = "Catalog not generated yet";

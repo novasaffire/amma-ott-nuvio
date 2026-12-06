@@ -52,12 +52,16 @@ class PoliteSession:
         if rl_reset and resp.status_code in (422, 429):
             try:
                 val = float(rl_reset)
-                # Only treat small relative-seconds values as wait duration
-                if 0 < val <= 60:
+                # Handle both relative seconds and Unix epoch timestamps
+                if val > 1_600_000_000:
+                    delta = val - time.time()
+                    if 0 < delta <= 60:
+                        return min(max_backoff, max(1.5, delta))
+                elif 0 < val <= 60:
                     return min(max_backoff, max(1.5, val))
             except ValueError:
                 pass
-        return min(max_backoff, (2.0 ** attempt) + 1.0)
+        return min(max_backoff, (2.0 ** attempt) + 1.5)
 
     def request(
         self,

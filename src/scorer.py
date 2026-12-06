@@ -91,9 +91,13 @@ MOM'S EXACT TASTE PROFILE:
 
 SCORING RULES:
 - Prioritize honest REDDIT audience consensus (especially from the provided OFFICIAL MAIN REVIEW MEGATHREAD on the movie's primary subreddit) over inflated Day-1 IMDb hype or snobbish critic reviews.
+- Subreddit size calibration: r/ChitraLoka (Kannada) is a smaller subreddit than r/bollywood, r/kollywood, or r/tollywood — 15-40 comments or a detailed OTT review discussion on r/ChitraLoka is strong, authentic Kannada audience buzz; judge the sentiment fairly rather than penalizing smaller comment volume!
 - Be honest and selective: mediocre or mixed-reception movies should get reddit_score <= 6.3. Truly beloved crowd-pleasers deserve 7.8-9.5.
 - Always identify the TRUE original_language of the movie (`kn`, `te`, `hi`, `ml`, `ta`, or `other`).
-- Pick 1-2 mood_buckets strictly from: `family_comedy`, `thrillers_mysteries`, `fun_action_horror`.
+- Pick 1-2 mood_buckets strictly from:
+  * `family_comedy`: Feel-good dramas, clean comedies, family entertainers, heartwarming romances, and emotional/biographical dramas (do NOT put pure emotional/romance dramas in thrillers_mysteries!).
+  * `thrillers_mysteries`: Gripping suspense, whodunits, smart crime/heist dramas, and investigative mysteries.
+  * `fun_action_horror`: Entertaining mass/action-comedy flicks with charm & story, mythological/fantasy spectacles, and fun spooky horror-comedies.
 - Keep `reddit_verdict` concise (max 220 characters), natural, and useful for the son & mom."""
 
 
@@ -444,7 +448,10 @@ class MovieScorer:
                 raise
         if not resp or not resp.text:
             return None
-        return schema.model_validate_json(resp.text)
+        raw_text = resp.text.strip()
+        if raw_text.startswith("```"):
+            raw_text = re.sub(r"^```(?:json)?\s*|\s*```$", "", raw_text, flags=re.S).strip()
+        return schema.model_validate_json(raw_text)
 
     def _handle_model_error(self, model: str, label: str, exc: Exception) -> bool:
         """Record model error; return True if it was a service/quota outage (429/503/404)."""
@@ -453,7 +460,19 @@ class MovieScorer:
         log.warning("Gemini model '%s' failed for %s (%s); trying next fallback", model, label, msg[:150])
 
         # Permanently drop model for the rest of THIS run if daily free-tier RPD quota is exhausted or 404
-        if any(k in msg_l for k in ("per day limit", "requests per day", "not found", "404")):
+        if any(
+            k in msg_l
+            for k in (
+                "per day limit",
+                "requests per day",
+                "requestsperday",
+                "perday",
+                "per_day",
+                "daily limit",
+                "not found",
+                "404",
+            )
+        ):
             self._exhausted_models.add(model)
             if model in self.models and len(self.models) > 1:
                 self.models.remove(model)

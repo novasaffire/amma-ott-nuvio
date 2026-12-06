@@ -1,7 +1,13 @@
 {
   "addon_name": "Amma's Cinema",
-  "updated_at": "2026-12-06T12:29:39+00:00",
+  "updated_at": "2026-12-06T13:47:15+00:00",
   "rotation_week": "2026-W49",
+  "recent_cutoff_year": 2024,
+  "recent_years": [
+    2026,
+    2025,
+    2024
+  ],
   "stats": {
     "total_approved": 38,
     "total_evaluated": 97,
@@ -13,7 +19,7 @@
     {
       "id": "top_picks",
       "name": "Start Here • Top Picks for Amma",
-      "subtitle": "Best 2026, 2025 & 2024 OTT hits plus timeless classics (refreshed weekly)",
+      "subtitle": "Best 2026, 2025 & 2024 OTT hits across languages plus timeless classics (refreshed weekly)",
       "items": [
         {
           "imdb_id": "tt38192494",
@@ -82,6 +88,117 @@
           ]
         },
         {
+          "imdb_id": "tt21626284",
+          "title": "Laapataa Ladies",
+          "year": 2024,
+          "original_language": "hi",
+          "original_language_name": "Hindi",
+          "audio_badge": "Hindi Audio",
+          "kannada_audio_confirmed": false,
+          "ott_providers": [
+            "Netflix"
+          ],
+          "poster": "https://images.justwatch.com/poster/322129290/s718/laapataa-ladies.jpg",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Romance"
+          ],
+          "imdb_rating": 8.3,
+          "reddit_score": 8.8,
+          "entertainment_score": 8.9,
+          "mom_fit_score": 9.5,
+          "mood_buckets": [
+            "family_comedy"
+          ],
+          "tags": [
+            "Family Watch",
+            "Heartwarming",
+            "Clean Comedy",
+            "Crowd Pleaser"
+          ],
+          "reddit_verdict": "Universally praised on Indian film subreddits for its effortless humor, lovable performances, and sweet message. Completely clean, uplifting, and an ideal living-room watch for Mom.",
+          "scored_with": "gemini:gemini-4-hydrogen",
+          "confidence": "medium",
+          "is_recent_ott": true,
+          "reddit_threads": []
+        },
+        {
+          "imdb_id": "tt32284154",
+          "title": "Rekhachithram",
+          "year": 2025,
+          "original_language": "ml",
+          "original_language_name": "Malayalam",
+          "audio_badge": "Malayalam • Kannada Audio Confirmed",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "SonyLIV",
+            "Vi Movies & TV",
+            "aha"
+          ],
+          "poster": "https://images.justwatch.com/poster/323570118/s718/rekhachithram.jpg",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery & Thriller"
+          ],
+          "imdb_rating": 7.8,
+          "reddit_score": 8.2,
+          "entertainment_score": 8.4,
+          "mom_fit_score": 8.8,
+          "mood_buckets": [
+            "thrillers_mysteries"
+          ],
+          "tags": [
+            "Gripping Mystery",
+            "Smart Screenplay",
+            "Clean Thriller",
+            "Emotional Core"
+          ],
+          "reddit_verdict": "Praised on Reddit for its clever cold-case screenplay and emotional, nostalgic twists. A gripping, clean mystery thriller with great suspense and zero graphic gore—an ideal watch for Mom.",
+          "scored_with": "gemini:gemini-4-hydrogen",
+          "confidence": "medium",
+          "is_recent_ott": true,
+          "reddit_threads": []
+        },
+        {
+          "imdb_id": "tt15980138",
+          "title": "Kishkindha Kaandam",
+          "year": 2024,
+          "original_language": "ml",
+          "original_language_name": "Malayalam",
+          "audio_badge": "Malayalam • Kannada Audio Confirmed",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "JioHotstar",
+            "Vi Movies & TV"
+          ],
+          "poster": "https://images.justwatch.com/poster/320694224/s718/kishkkindha-kandam.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Drama",
+            "Mystery & Thriller"
+          ],
+          "imdb_rating": 8,
+          "reddit_score": 8.7,
+          "entertainment_score": 8.6,
+          "mom_fit_score": 8.9,
+          "mood_buckets": [
+            "thrillers_mysteries"
+          ],
+          "tags": [
+            "Great Twists",
+            "Gripping Mystery",
+            "Smart Thriller",
+            "Atmospheric"
+          ],
+          "reddit_verdict": "A huge Reddit favorite praised for its brilliant, tight writing and haunting mystery. It delivers suspense and emotional depth without any vulgarity or cheap jump scares.",
+          "scored_with": "gemini:gemini-3.8-flash",
+          "confidence": "high",
+          "is_recent_ott": true,
+          "reddit_threads": []
+        },
+        {
           "imdb_id": "tt37333137",
           "title": "Main Vaapas Aaunga",
           "year": 2026,
@@ -144,6 +261,106 @@
               "num_comments": 13,
               "is_official_megathread": false,
               "fetched_comments": 9
+            }
+          ]
+        },
+        {
+          "imdb_id": "tt26458038",
+          "title": "Manjummel Boys",
+          "year": 2024,
+          "original_language": "ml",
+          "original_language_name": "Malayalam",
+          "audio_badge": "Malayalam • Kannada Audio Confirmed",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "JioHotstar"
+          ],
+          "poster": "https://images.justwatch.com/poster/316584087/s718/manjummel-boys.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Drama",
+            "Mystery & Thriller"
+          ],
+          "imdb_rating": 8.2,
+          "reddit_score": 8.7,
+          "entertainment_score": 9.0,
+          "mom_fit_score": 8.8,
+          "mood_buckets": [
+            "thrillers_mysteries"
+          ],
+          "tags": [
+            "Edge of Seat",
+            "True Story",
+            "Family Watch",
+            "Emotional"
+          ],
+          "reddit_verdict": "Huge Malayalam crowd-pleaser praised for edge-of-the-seat suspense and genuine friendship. Based on a true cave rescue, it delivers thrilling tension with zero vulgarity or gore.",
+          "scored_with": "gemini:gemini-4-hydrogen",
+          "confidence": "medium",
+          "is_recent_ott": true,
+          "reddit_threads": []
+        },
+        {
+          "imdb_id": "tt32080876",
+          "title": "Dragon",
+          "year": 2025,
+          "original_language": "ta",
+          "original_language_name": "Tamil",
+          "audio_badge": "Tamil • Kannada Audio Confirmed",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "Netflix"
+          ],
+          "poster": "https://images.justwatch.com/poster/326967931/s718/dragon-2025.jpg",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Romance"
+          ],
+          "imdb_rating": 7.8,
+          "reddit_score": 8.4,
+          "entertainment_score": 8.6,
+          "mom_fit_score": 8.0,
+          "mood_buckets": [
+            "family_comedy"
+          ],
+          "tags": [
+            "Hilarious",
+            "Feel-Good Arc",
+            "Crowd Pleaser",
+            "Kannada Audio"
+          ],
+          "reddit_verdict": "r/kollywood loved this surprise hit for its hilarious comedy, strong emotional core, and satisfying redemption story. Great fun for Mom.",
+          "scored_with": "gemini:gemini-4-hydrogen",
+          "confidence": "high",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "kollywood",
+              "title": "Forgot the movie disappointed you this year what's the movie you thought it's gonna fumble hard turned out to be blast - For me it's DRAGON",
+              "permalink": "https://www.reddit.com/r/kollywood/comments/1pi3g8p/forgot_the_movie_disappointed_you_this_year_whats/",
+              "score": 502,
+              "num_comments": 66,
+              "is_official_megathread": false,
+              "fetched_comments": 10
+            },
+            {
+              "subreddit": "kollywood",
+              "title": "From asking Ivana for n$des in Love Today and asking Kayadu for n$des in Dragon to saying \"un kaamam vename, kaadhal podhume\" to Krithi in LIK, Pradeep has come a long way in his moral redemption arc 🥲📈❤️",
+              "permalink": "https://www.reddit.com/r/kollywood/comments/1sid04k/from_asking_ivana_for_ndes_in_love_today_and/",
+              "score": 391,
+              "num_comments": 68,
+              "is_official_megathread": false,
+              "fetched_comments": 10
+            },
+            {
+              "subreddit": "kollywood",
+              "title": "Ashwath Marimuthu received a special award from IMDB for Dragon becoming ‘ TOP 10 MOST POPULAR INDIAN FILMS OF THE YEAR '",
+              "permalink": "https://www.reddit.com/r/kollywood/comments/1pj540c/ashwath_marimuthu_received_a_special_award_from/",
+              "score": 168,
+              "num_comments": 13,
+              "is_official_megathread": false,
+              "fetched_comments": 10
             }
           ]
         },
@@ -442,161 +659,6 @@
           ]
         },
         {
-          "imdb_id": "tt35254624",
-          "title": "Balan - The Boy",
-          "year": 2026,
-          "original_language": "ml",
-          "original_language_name": "Malayalam",
-          "audio_badge": "Malayalam • Kannada Audio Confirmed",
-          "kannada_audio_confirmed": true,
-          "ott_providers": [
-            "ZEE5"
-          ],
-          "poster": "https://images.justwatch.com/poster/348004125/s718/balan-the-boy.jpg",
-          "genres": [
-            "Drama",
-            "Mystery & Thriller"
-          ],
-          "imdb_rating": 8,
-          "reddit_score": 6.8,
-          "entertainment_score": 6.9,
-          "mom_fit_score": 7.0,
-          "mood_buckets": [
-            "thrillers_mysteries"
-          ],
-          "tags": [
-            "Emotional Mystery",
-            "Gripping First Half",
-            "Family Drama"
-          ],
-          "reddit_verdict": "Viewers praise its gripping first half and emotional mystery, though some found the second half cliched and the mother's choices frustrating.",
-          "scored_with": "gemini:gemini-4-hydrogen",
-          "confidence": "medium",
-          "is_recent_ott": true,
-          "reddit_threads": [
-            {
-              "subreddit": "IndianCinema",
-              "title": "Just watched Balan Boy and I’m confused. What are your thoughts?",
-              "permalink": "https://www.reddit.com/r/IndianCinema/comments/1vppm4e/just_watched_balan_boy_and_im_confused_what_are/",
-              "score": 61,
-              "num_comments": 34,
-              "is_official_megathread": false,
-              "fetched_comments": 10
-            },
-            {
-              "subreddit": "ChitraLoka",
-              "title": "Chidambaram - director of Malayalam movies Manjummel Boys and Balan, doing his next film in Kannada with Rishabh Shetty",
-              "permalink": "https://www.reddit.com/r/ChitraLoka/comments/1ycnkjl/chidambaram_director_of_malayalam_movies/",
-              "score": 106,
-              "num_comments": 16,
-              "is_official_megathread": false,
-              "fetched_comments": 0
-            }
-          ]
-        },
-        {
-          "imdb_id": "tt32284154",
-          "title": "Rekhachithram",
-          "year": 2025,
-          "original_language": "ml",
-          "original_language_name": "Malayalam",
-          "audio_badge": "Malayalam • Kannada Audio Confirmed",
-          "kannada_audio_confirmed": true,
-          "ott_providers": [
-            "SonyLIV",
-            "Vi Movies & TV",
-            "aha"
-          ],
-          "poster": "https://images.justwatch.com/poster/323570118/s718/rekhachithram.jpg",
-          "genres": [
-            "Crime",
-            "Drama",
-            "Mystery & Thriller"
-          ],
-          "imdb_rating": 7.8,
-          "reddit_score": 8.2,
-          "entertainment_score": 8.4,
-          "mom_fit_score": 8.8,
-          "mood_buckets": [
-            "thrillers_mysteries"
-          ],
-          "tags": [
-            "Gripping Mystery",
-            "Smart Screenplay",
-            "Clean Thriller",
-            "Emotional Core"
-          ],
-          "reddit_verdict": "Praised on Reddit for its clever cold-case screenplay and emotional, nostalgic twists. A gripping, clean mystery thriller with great suspense and zero graphic gore—an ideal watch for Mom.",
-          "scored_with": "gemini:gemini-4-hydrogen",
-          "confidence": "medium",
-          "is_recent_ott": true,
-          "reddit_threads": []
-        },
-        {
-          "imdb_id": "tt32080876",
-          "title": "Dragon",
-          "year": 2025,
-          "original_language": "ta",
-          "original_language_name": "Tamil",
-          "audio_badge": "Tamil • Kannada Audio Confirmed",
-          "kannada_audio_confirmed": true,
-          "ott_providers": [
-            "Netflix"
-          ],
-          "poster": "https://images.justwatch.com/poster/326967931/s718/dragon-2025.jpg",
-          "genres": [
-            "Comedy",
-            "Drama",
-            "Romance"
-          ],
-          "imdb_rating": 7.8,
-          "reddit_score": 8.4,
-          "entertainment_score": 8.6,
-          "mom_fit_score": 8.0,
-          "mood_buckets": [
-            "family_comedy"
-          ],
-          "tags": [
-            "Hilarious",
-            "Feel-Good Arc",
-            "Crowd Pleaser",
-            "Kannada Audio"
-          ],
-          "reddit_verdict": "r/kollywood loved this surprise hit for its hilarious comedy, strong emotional core, and satisfying redemption story. Great fun for Mom.",
-          "scored_with": "gemini:gemini-4-hydrogen",
-          "confidence": "high",
-          "is_recent_ott": true,
-          "reddit_threads": [
-            {
-              "subreddit": "kollywood",
-              "title": "Forgot the movie disappointed you this year what's the movie you thought it's gonna fumble hard turned out to be blast - For me it's DRAGON",
-              "permalink": "https://www.reddit.com/r/kollywood/comments/1pi3g8p/forgot_the_movie_disappointed_you_this_year_whats/",
-              "score": 502,
-              "num_comments": 66,
-              "is_official_megathread": false,
-              "fetched_comments": 10
-            },
-            {
-              "subreddit": "kollywood",
-              "title": "From asking Ivana for n$des in Love Today and asking Kayadu for n$des in Dragon to saying \"un kaamam vename, kaadhal podhume\" to Krithi in LIK, Pradeep has come a long way in his moral redemption arc 🥲📈❤️",
-              "permalink": "https://www.reddit.com/r/kollywood/comments/1sid04k/from_asking_ivana_for_ndes_in_love_today_and/",
-              "score": 391,
-              "num_comments": 68,
-              "is_official_megathread": false,
-              "fetched_comments": 10
-            },
-            {
-              "subreddit": "kollywood",
-              "title": "Ashwath Marimuthu received a special award from IMDB for Dragon becoming ‘ TOP 10 MOST POPULAR INDIAN FILMS OF THE YEAR '",
-              "permalink": "https://www.reddit.com/r/kollywood/comments/1pj540c/ashwath_marimuthu_received_a_special_award_from/",
-              "score": 168,
-              "num_comments": 13,
-              "is_official_megathread": false,
-              "fetched_comments": 10
-            }
-          ]
-        },
-        {
           "imdb_id": "tt1187043",
           "title": "3 Idiots",
           "year": 2009,
@@ -666,42 +728,6 @@
           "reddit_threads": []
         },
         {
-          "imdb_id": "tt21626284",
-          "title": "Laapataa Ladies",
-          "year": 2024,
-          "original_language": "hi",
-          "original_language_name": "Hindi",
-          "audio_badge": "Hindi Audio",
-          "kannada_audio_confirmed": false,
-          "ott_providers": [
-            "Netflix"
-          ],
-          "poster": "https://images.justwatch.com/poster/322129290/s718/laapataa-ladies.jpg",
-          "genres": [
-            "Comedy",
-            "Drama",
-            "Romance"
-          ],
-          "imdb_rating": 8.3,
-          "reddit_score": 8.8,
-          "entertainment_score": 8.9,
-          "mom_fit_score": 9.5,
-          "mood_buckets": [
-            "family_comedy"
-          ],
-          "tags": [
-            "Family Watch",
-            "Heartwarming",
-            "Clean Comedy",
-            "Crowd Pleaser"
-          ],
-          "reddit_verdict": "Universally praised on Indian film subreddits for its effortless humor, lovable performances, and sweet message. Completely clean, uplifting, and an ideal living-room watch for Mom.",
-          "scored_with": "gemini:gemini-4-hydrogen",
-          "confidence": "medium",
-          "is_recent_ott": true,
-          "reddit_threads": []
-        },
-        {
           "imdb_id": "tt5074352",
           "title": "Dangal",
           "year": 2016,
@@ -734,6 +760,43 @@
             "Heartwarming"
           ],
           "reddit_verdict": "Widely celebrated as an all-time crowd-pleaser with heart, humor, and edge-of-the-seat wrestling drama. Clean, uplifting, and deeply satisfying for a living-room family watch.",
+          "scored_with": "gemini:gemini-4-hydrogen",
+          "confidence": "medium",
+          "is_recent_ott": false,
+          "reddit_threads": []
+        },
+        {
+          "imdb_id": "tt5824826",
+          "title": "Pelli Choopulu",
+          "year": 2016,
+          "original_language": "te",
+          "original_language_name": "Telugu",
+          "audio_badge": "Telugu Audio",
+          "kannada_audio_confirmed": false,
+          "ott_providers": [
+            "Sun NXT",
+            "Vi Movies & TV"
+          ],
+          "poster": "https://images.justwatch.com/poster/332397071/s718/pellichoopulu.jpg",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Romance"
+          ],
+          "imdb_rating": 8.2,
+          "reddit_score": 8.9,
+          "entertainment_score": 9.0,
+          "mom_fit_score": 9.3,
+          "mood_buckets": [
+            "family_comedy"
+          ],
+          "tags": [
+            "Family Watch",
+            "Hilarious",
+            "Feel-Good",
+            "Clean Rom-Com"
+          ],
+          "reddit_verdict": "Adored on Reddit as a breezy, feel-good Telugu classic. Packed with clean, genuinely funny banter, charming leads, and a heartwarming story Mom will love.",
           "scored_with": "gemini:gemini-4-hydrogen",
           "confidence": "medium",
           "is_recent_ott": false,
@@ -814,77 +877,85 @@
           "reddit_threads": []
         },
         {
-          "imdb_id": "tt4909506",
-          "title": "Godhi Banna Sadharana Mykattu",
-          "year": 2016,
-          "original_language": "kn",
-          "original_language_name": "Kannada",
-          "audio_badge": "Kannada Original",
+          "imdb_id": "tt9179430",
+          "title": "Vikram",
+          "year": 2022,
+          "original_language": "ta",
+          "original_language_name": "Tamil",
+          "audio_badge": "Tamil • Kannada Audio Confirmed",
           "kannada_audio_confirmed": true,
           "ott_providers": [
             "JioHotstar",
             "Vi Movies & TV"
           ],
-          "poster": "https://images.justwatch.com/poster/321263443/s718/godhi-banna-sadharana-mykattu.jpg",
+          "poster": "https://images.justwatch.com/poster/281711514/s718/vikram-2021.jpg",
           "genres": [
+            "Action & Adventure",
+            "Crime",
             "Drama",
-            "Kids & Family",
             "Mystery & Thriller"
           ],
-          "imdb_rating": 8.6,
-          "reddit_score": 8.5,
-          "entertainment_score": 8.4,
-          "mom_fit_score": 8.8,
+          "imdb_rating": 8.3,
+          "reddit_score": 8.0,
+          "entertainment_score": 8.6,
+          "mom_fit_score": 7.4,
           "mood_buckets": [
-            "family_comedy",
-            "thrillers_mysteries"
+            "thrillers_mysteries",
+            "fun_action_horror"
           ],
           "tags": [
-            "Heartwarming",
-            "Family Watch",
-            "Emotional Drama",
-            "Mystery"
+            "Gripping",
+            "Great Cast",
+            "Mystery Action",
+            "High Energy"
           ],
-          "reddit_verdict": "Praised across Reddit as a Kannada cinema gem. Anant Nag's stellar performance and the tender father-son story blended with a missing-person mystery make it a heartfelt family watch.",
-          "scored_with": "gemini:gemini-3.8-flash",
+          "reddit_verdict": "Praised for its gripping first-half investigation and standout performances by Kamal, Fahadh, and Vijay Sethupathi. The second half leans into intense gunplay, so best if Mom enjoys action-thrillers.",
+          "scored_with": "gemini:gemini-4-hydrogen",
           "confidence": "medium",
           "is_recent_ott": false,
-          "reddit_threads": []
+          "reddit_threads": [
+            {
+              "subreddit": "IndianCinema",
+              "title": "Vikram was a character-driven film, while Leo felt like a star-driven film.",
+              "permalink": "https://www.reddit.com/r/IndianCinema/comments/1ydjz7u/vikram_was_a_characterdriven_film_while_leo_felt/",
+              "score": 69,
+              "num_comments": 15,
+              "is_official_megathread": false,
+              "fetched_comments": 10
+            }
+          ]
         },
         {
-          "imdb_id": "tt5824826",
-          "title": "Pelli Choopulu",
-          "year": 2016,
+          "imdb_id": "tt8490894",
+          "title": "Ee Nagaraniki Emaindi?",
+          "year": 2018,
           "original_language": "te",
           "original_language_name": "Telugu",
           "audio_badge": "Telugu Audio",
           "kannada_audio_confirmed": false,
           "ott_providers": [
-            "Sun NXT",
-            "Vi Movies & TV"
+            "Prime Video"
           ],
-          "poster": "https://images.justwatch.com/poster/332397071/s718/pellichoopulu.jpg",
+          "poster": "https://images.justwatch.com/poster/306961280/s718/ee-nagaraniki-emaindi.jpg",
           "genres": [
             "Comedy",
-            "Drama",
-            "Romance"
+            "Drama"
           ],
-          "imdb_rating": 8.2,
-          "reddit_score": 8.9,
-          "entertainment_score": 9.0,
-          "mom_fit_score": 9.3,
+          "imdb_rating": 8,
+          "reddit_score": 8.3,
+          "entertainment_score": 8.0,
+          "mom_fit_score": 7.0,
           "mood_buckets": [
             "family_comedy"
           ],
           "tags": [
-            "Family Watch",
             "Hilarious",
-            "Feel-Good",
-            "Clean Rom-Com"
+            "Buddy Comedy",
+            "Feel-Good"
           ],
-          "reddit_verdict": "Adored on Reddit as a breezy, feel-good Telugu classic. Packed with clean, genuinely funny banter, charming leads, and a heartwarming story Mom will love.",
-          "scored_with": "gemini:gemini-4-hydrogen",
-          "confidence": "medium",
+          "reddit_verdict": "A modern Telugu cult classic celebrated for its organic humor and witty dialogue. While centered on a boys' drinking trip to Goa, it is lighthearted and consistently funny.",
+          "scored_with": "gemini:gemini-3.8-flash",
+          "confidence": "high",
           "is_recent_ott": false,
           "reddit_threads": []
         }

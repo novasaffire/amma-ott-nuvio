@@ -1,7 +1,7 @@
 {
   "addon": {
     "id": "com.samarth.ammas.cinema",
-    "version": "1.1.0",
+    "version": "2.0.0",
     "name": "Amma's Cinema",
     "description": "Reddit-vetted Indian OTT movies tailored for Mom — recent OTT drops & entertaining classics in Kannada, Telugu, Hindi, plus Malayalam & Tamil with confirmed Kannada audio.",
     "logo": "https://raw.githubusercontent.com/novasaffire/amma-ott-nuvio/main/docs/icon.svg",
@@ -17,18 +17,21 @@
     "recent_window_months": 30,
     "classic_min_year": 2000,
     "justwatch_recent_pages": 7,
+    "justwatch_quality_min_imdb": 6.8,
+    "justwatch_quality_pages_per_year": 5,
     "justwatch_classic_pages": 6,
     "justwatch_page_size": 40,
-    "max_seed_searches_per_run": 30,
-    "max_netflix_probes_per_run": 100,
+    "max_seed_searches_per_run": 60,
+    "max_netflix_probes_per_run": 150,
+    "max_cinemeta_probes_per_run": 220,
     "min_imdb_votes_for_classics": 1500,
     "min_imdb_score_prefilter": 5.5,
-    "max_new_candidates_to_score_per_run": 90
+    "max_new_candidates_to_score_per_run": 120
   },
   "scoring": {
     "gemini_model": "gemini-4-hydrogen",
     "gemini_fallback_models": ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-flash-latest"],
-    "gemini_batch_size": 5,
+    "gemini_batch_size": 6,
     "gemini_thinking_level": "HIGH",
     "min_reddit_score_recent": 6.8,
     "min_reddit_score_classic": 7.4,
@@ -54,6 +57,7 @@
     "arctic_shift_posts_per_sub": 100,
     "prefer_single_main_review_thread": true,
     "max_threads_per_movie": 2,
-    "max_comments_per_thread": 20
+    "max_comments_per_thread": 20,
+    "max_arctic_adhoc_searches_per_run": 30
   }
 }

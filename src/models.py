@@ -27,6 +27,70 @@ LANGUAGE_NAME_TO_CODE = {
     "ta": "ta",
 }
 
+# Extended language map used to cleanly identify & filter out non-target languages early
+EXTENDED_LANGUAGE_TO_CODE = {
+    **LANGUAGE_NAME_TO_CODE,
+    "marathi": "mr",
+    "mr": "mr",
+    "punjabi": "pa",
+    "panjabi": "pa",
+    "pa": "pa",
+    "bengali": "bn",
+    "bangla": "bn",
+    "bn": "bn",
+    "gujarati": "gu",
+    "gu": "gu",
+    "odia": "or",
+    "oriya": "or",
+    "or": "or",
+    "assamese": "as",
+    "as": "as",
+    "bhojpuri": "bho",
+    "bho": "bho",
+    "tulu": "tcy",
+    "tcy": "tcy",
+    "konkani": "kok",
+    "kok": "kok",
+    "urdu": "ur",
+    "ur": "ur",
+    "rajasthani": "raj",
+    "haryanvi": "bgc",
+    "english": "en",
+    "en": "en",
+    "korean": "ko",
+    "ko": "ko",
+    "japanese": "ja",
+    "ja": "ja",
+    "french": "fr",
+    "fr": "fr",
+    "spanish": "es",
+    "es": "es",
+    "german": "de",
+    "de": "de",
+    "italian": "it",
+    "it": "it",
+    "chinese": "zh",
+    "mandarin": "zh",
+    "cantonese": "zh",
+    "zh": "zh",
+    "turkish": "tr",
+    "tr": "tr",
+    "thai": "th",
+    "th": "th",
+    "dutch": "nl",
+    "nl": "nl",
+    "polish": "pl",
+    "pl": "pl",
+    "portuguese": "pt",
+    "pt": "pt",
+    "russian": "ru",
+    "ru": "ru",
+    "arabic": "ar",
+    "ar": "ar",
+    "persian": "fa",
+    "fa": "fa",
+}
+
 GENRE_FILTER_BY_LANG = {
     "kn": "Kannada",
     "te": "Telugu",
@@ -40,6 +104,18 @@ def normalize_lang(value: Optional[str]) -> Optional[str]:
     if not value:
         return None
     return LANGUAGE_NAME_TO_CODE.get(value.strip().lower())
+
+
+def normalize_any_lang(value: Optional[str]) -> Optional[str]:
+    """Normalize target AND non-target language names/codes so foreign/non-target titles filter cleanly."""
+    if not value:
+        return None
+    clean = value.strip().lower()
+    if clean in EXTENDED_LANGUAGE_TO_CODE:
+        return EXTENDED_LANGUAGE_TO_CODE[clean]
+    if len(clean) == 2 and clean.isalpha():
+        return clean
+    return None
 
 
 @dataclass
@@ -91,6 +167,7 @@ class MovieCandidate:
     trending_rank: Optional[int] = None
     reddit_buzz_posts: int = 0
     reddit_buzz_comments: int = 0
+    has_official_megathread: bool = False
 
     def to_dict(self) -> dict[str, Any]:
         return asdict(self)

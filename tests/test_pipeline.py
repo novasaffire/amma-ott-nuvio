@@ -9,7 +9,9 @@ from pathlib import Path
 
 from src.catalog_builder import build_static_addon
 from src.discover import (
+    MovieDiscoverer,
     _node_to_candidate,
+    _titles_fuzzy_match,
     check_audio_eligibility,
     compute_recent_cutoff_year,
     detect_language_from_script,
@@ -18,12 +20,20 @@ from src.discover import (
     normalize_title,
     parse_netflix_audio_tracks,
 )
-from src.models import MovieCandidate
-from src.pipeline import _needs_scoring, _recent_priority_score, _select_balanced_batch
+from src.models import MovieCandidate, normalize_any_lang
+from src.pipeline import (
+    _needs_scoring,
+    _recent_priority_score,
+    _select_balanced_batch,
+    _should_skip_low_quality_recent,
+)
 from src.reddit import (
     RedditCollector,
+    _best_search_queries,
     _clean_search_title,
     _extract_tree_comments,
+    _is_too_early_for_movie,
+    _is_wrong_era_for_movie,
     _rank_thread,
     _title_matches,
     is_official_review_megathread,
@@ -806,6 +816,200 @@ class DiscoveryAndRedditTests(unittest.TestCase):
             # Strict decreasing order: 2026 -> 2025 -> 2024, and bad Tamil without Kannada dub excluded!
             self.assertEqual(ids, ["tt2026", "tt2025", "tt2024"])
             self.assertNotIn("ttbadta", ids)
+            dash = json.loads((docs_dir / "data" / "dashboard.json").read_text(encoding="utf-8"))
+            self.assertIn("recent_cutoff_year", dash)
+            self.assertIn("recent_years", dash)
+
+    def test_ultimate_title_matching_acronyms_roman_numerals_subtitles_and_emoticons(self) -> None:
+        # Acronym collapse & hyphenated dual titles
+        self.assertTrue(_title_matches("A.R.M", "ARM (2024) | Reviews and Ratings", 2024))
+        self.assertTrue(_title_matches("A.R.M - Ajayante Randam Moshanam", "Ajayante Randam Moshanam Reviews & Ratings", 2024))
+        self.assertTrue(_title_matches("O.M: Operation Mole", "O.M: Operation Mole (2026) - Review Megathread", 2026))
+        self.assertTrue(_title_matches("O.M: Operation Mole", "Operation Mole honest review", 2026))
+
+        # Roman <-> Arabic sequel swaps + subtitle stripping regardless of length
+        self.assertTrue(_title_matches("Vaazha II: Biopic of a Billion Bros", "Vaazha 2 | Reviews & Discussions", 2026))
+        self.assertTrue(_title_matches("Dacoit: A Love Story", "Dacoit (2026) - Review/Discussion Thread. SPOILERS MUST BE TAGGED", 2026))
+        self.assertIn("Kantara Chapter 1", _best_search_queries("Kantara - A Legend: Chapter 1"))
+
+        # Same-year franchise root fallback for 2025 Kantara Chapter 1 vs blocking 2022 Kantara!
+        kantara_2025_post = {
+            "title": "Kantara Review Megathread !",
+            "link_flair_text": "Review",
+            "created_utc": 1759536000,  # Oct 2025
+        }
+        self.assertTrue(
+            _title_matches(
+                "Kantara - A Legend: Chapter 1",
+                kantara_2025_post["title"],
+                2025,
+                flair=kantara_2025_post["link_flair_text"],
+                post_created_utc=kantara_2025_post["created_utc"],
+                is_official=True,
+            )
+        )
+        self.assertTrue(_is_wrong_era_for_movie(kantara_2025_post, 2022))
+
+        # Emoticon & short-word collision guards
+        self.assertTrue(_title_matches("Hi :)", "Hi :) | Review Megathread", 2026, flair="Review/Discussion Megathread"))
+        self.assertFalse(_title_matches("Hi :)", "Hi everyone, my review of Jailer 2", 2026))
+        self.assertFalse(_title_matches("29", "Odum Kuthira Chaadum Kuthira - Reviews and Ratings - 29 August, 2025", 2026))
+        self.assertFalse(_title_matches("With Love", "Even in Thiruchitrambalam we witnessed how friendship turned into love", 2026))
+        self.assertTrue(_title_matches("With Love", "With Love (2026) - Review Megathread", 2026, flair="Review/Discussion Megathread"))
+
+        # Single-word double-letter + aspirated-h Indian transliteration & 1-char typo tolerance
+        self.assertTrue(_title_matches("Shankarabharana", "Shankarabaranna movie honest review", 2026))
+        self.assertTrue(_title_matches("Sankrathiki Vasthunam", "Sankranthiki Vasthunam (2025) - Review/Discussion Thread. SPOILERS MUST BE TAGGED", 2025))
+        self.assertTrue(_title_matches("Hanu-Man", "HanuMan (2024) - Review/Discussion Thread. SPOILERS MUST BE TAGGED", 2024))
+
+    def test_couch_premiere_ott_megathreads_and_ott_release_date_guard(self) -> None:
+        couch_post = {
+            "subreddit": "MalayalamMovies",
+            "title": "I'm Game (2026) - Now streaming on JioHotstar",
+            "link_flair_text": "Couch Premiere Discussion",
+            "author": "6mm_mod",
+            "num_comments": 64,
+            "created_utc": 1793500000,
+        }
+        youth_ott = {
+            "subreddit": "kollywood",
+            "title": "Youth - OTT Discussion Megathread ( Discussion , Memes & More )",
+            "link_flair_text": "💬Discussion",
+            "num_comments": 34,
+        }
+        kannada_bracket = {
+            "subreddit": "ChitraLoka",
+            "title": "Dhurandhar 2 Kannada - [Megathread]",
+            "link_flair_text": "Review",
+            "num_comments": 74,
+        }
+        self.assertTrue(is_official_review_megathread(couch_post))
+        self.assertTrue(is_official_review_megathread(youth_ott))
+        self.assertTrue(is_official_review_megathread(kannada_bracket))
+
+        # Official theatrical megathread posted 60 days before OTT-dated release_date must NOT be rejected!
+        theatrical_mega = {
+            "title": "Baththa | Review Megathread",
+            "link_flair_text": "Review/Discussion Megathread",
+            "created_utc": 1785801600,  # 2026-08-04
+        }
+        self.assertFalse(_is_too_early_for_movie(theatrical_mega, 2026, "2026-10-01"))
+
+    def test_fuzzy_transliteration_standup_filter_and_cinemeta_language_resolution(self) -> None:
+        self.assertGreaterEqual(
+            _titles_fuzzy_match(normalize_title("Sankranthiki Vasthunam"), normalize_title("Sankrathiki Vasthunam")),
+            0.88,
+        )
+        # 61-min Netflix feature Dilwali Diwali is kept; standup special & Shortfundly are dropped
+        feature_61 = {
+            "content": {
+                "title": "Dilwali Diwali",
+                "originalReleaseYear": 2026,
+                "productionCountries": ["IN"],
+                "runtime": 61,
+                "shortDescription": "A festive family comedy on Diwali night.",
+                "genres": [{"translation": "Comedy"}],
+                "externalIds": {"imdbId": "tt50107649"},
+            },
+            "offers": [{"monetizationType": "FLATRATE", "audioLanguages": ["hi"], "package": {"clearName": "Netflix"}}],
+        }
+        self.assertIsNotNone(_node_to_candidate(feature_61, "test", {"kn", "te", "hi", "ml", "ta"}, 2024))
+
+        standup = {
+            "content": {
+                "title": "Comedian: Live Special",
+                "originalReleaseYear": 2026,
+                "productionCountries": ["IN"],
+                "runtime": 62,
+                "shortDescription": "A hilarious stand-up comedy special filmed live in Bengaluru.",
+                "genres": [{"translation": "Comedy"}],
+                "externalIds": {"imdbId": "tt9990001"},
+            },
+            "offers": [{"monetizationType": "FLATRATE", "audioLanguages": ["hi"], "package": {"clearName": "Netflix"}}],
+        }
+        self.assertIsNone(_node_to_candidate(standup, "test", {"kn", "te", "hi", "ml", "ta"}, 2024))
+
+        # Cinemeta overrides weak non-auth mislabel (Varshangalkku Shesham) and identifies non-target Marathi
+        self.assertEqual(normalize_any_lang("Marathi"), "mr")
+        self.assertEqual(normalize_any_lang("Punjabi"), "pa")
+        weak_vs = MovieCandidate(imdb_id="tt28364355", title="Varshangalkku Shesham", year=2024, original_language="ta", original_language_authoritative=False)
+        MovieDiscoverer._apply_cinemeta_record(weak_vs, {"primary_lang": "ml"})
+        self.assertEqual(weak_vs.original_language, "ml")
+
+        auth_ta = MovieCandidate(imdb_id="tt33318732", title="Jailer 2", year=2026, original_language="ta", original_language_authoritative=True)
+        MovieDiscoverer._apply_cinemeta_record(auth_ta, {"primary_lang": "hi"})
+        self.assertEqual(auth_ta.original_language, "ta")
+
+    def test_quality_priority_flop_skip_rescore_healing_and_compact_rpd(self) -> None:
+        # High-rated megathread hit MUST beat a 3.7 IMDb trending flop!
+        flop = MovieCandidate(
+            imdb_id="ttflop", title="Alpha", year=2026, original_language="hi",
+            is_recent_ott=True, trending_rank=10, imdb_rating=3.7, imdb_votes=28880,
+        )
+        hit = MovieCandidate(
+            imdb_id="tthit", title="Baththa", year=2026, original_language="ta",
+            kannada_audio_confirmed=True, is_recent_ott=True, trending_rank=60,
+            imdb_rating=8.5, imdb_votes=16086, has_official_megathread=True,
+            reddit_buzz_posts=1, reddit_buzz_comments=165,
+        )
+        self.assertTrue(_should_skip_low_quality_recent(flop))
+        self.assertFalse(_should_skip_low_quality_recent(hit))
+        self.assertGreater(_recent_priority_score(hit, 2026), _recent_priority_score(flop, 2026))
+
+        # Even when len(to_score) <= max_score, batch is sorted newest-priority-first!
+        old_c = MovieCandidate(imdb_id="ttold", title="Old Classic", year=2015, original_language="hi")
+        ordered = _select_balanced_batch([old_c, hit], 50, current_year=2026)
+        self.assertEqual(ordered[0].imdb_id, "tthit")
+
+        # Vaazha (2024) promoted to recent window triggers rescore!
+        vaazha = MovieCandidate(imdb_id="tt29470244", title="Vaazha", year=2024, original_language="ml", kannada_audio_confirmed=True, is_recent_ott=True)
+        vaazha_cached = {
+            "candidate": vaazha.to_dict(),
+            "reddit_threads": [],
+            "score": {
+                "approved": False, "reddit_score": 6.8, "reject_reason": "Reddit score 6.8 < 7.4",
+                "scored_with": "gemini:gemini-4-hydrogen", "scored_at": "2026-12-06T10:00:00+00:00",
+                "evidence_threads": 0, "evidence_comments": 0, "confidence": "medium",
+            },
+        }
+        self.assertTrue(_needs_scoring(vaazha_cached, vaazha, SETTINGS, using_llm=True))
+
+        # Wrong-subreddit cached entry triggers rescore!
+        vs_cand = MovieCandidate(imdb_id="tt28364355", title="Varshangalkku Shesham", year=2024, original_language="ml", kannada_audio_confirmed=True, is_recent_ott=True)
+        vs_cached = {
+            "candidate": vs_cand.to_dict(),
+            "reddit_threads": [{"subreddit": "kollywood", "title": "Varshangalkku shesham", "is_official_megathread": False}],
+            "score": {
+                "approved": False, "reddit_score": 6.5, "reject_reason": "Reddit score 6.5 < 6.8",
+                "scored_with": "gemini:gemini-4-hydrogen", "scored_at": "2026-12-06T10:00:00+00:00",
+                "evidence_threads": 1, "evidence_comments": 2, "confidence": "low",
+            },
+        }
+        self.assertTrue(_needs_scoring(vs_cached, vs_cand, SETTINGS, using_llm=True, primary_sub="MalayalamMovies"))
+
+        # Compact RPD error string (no spaces) removes exhausted model!
+        scorer = MovieScorer(SETTINGS, {}, use_llm=False)
+        scorer.models = ["gemini-4-hydrogen", "gemini-3.8-flash"]
+        scorer._handle_model_error(
+            "gemini-4-hydrogen",
+            "batch",
+            RuntimeError("429 RESOURCE_EXHAUSTED: GenerateRequestsPerDayPerProjectPerModel exceeded"),
+        )
+        self.assertEqual(scorer.models, ["gemini-3.8-flash"])
+
+        # Cached force_include honors kannada_audio_confirmed override!
+        cache_fi = {
+            "tt9991111": {
+                "candidate": {"imdb_id": "tt9991111", "title": "Forced Tamil", "year": 2026, "original_language": "ta", "kannada_audio_confirmed": False, "ott_providers": ["Netflix"]},
+                "score": {"approved": False, "reddit_score": 8.2, "mom_fit_score": 8.4, "mood_buckets": ["family_comedy"], "original_language": "ta"},
+            }
+        }
+        ov_fi = {"force_include": [{"imdb_id": "tt9991111", "title": "Forced Tamil", "kannada_audio_confirmed": True}]}
+        with tempfile.TemporaryDirectory() as td:
+            docs_dir = Path(td)
+            build_static_addon(cache_fi, SETTINGS, ov_fi, docs_dir)
+            recent = json.loads((docs_dir / "catalog" / "movie" / "recent_ott.json").read_text(encoding="utf-8"))["metas"]
+            self.assertEqual([m["id"] for m in recent], ["tt9991111"])
 
 
 if __name__ == "__main__":
