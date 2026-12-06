@@ -8,16 +8,18 @@ A zero-cost, self-updating **Nuvio / Stremio catalog addon** built specifically 
   - **Kannada (`kn`)**: Always eligible.
   - **Telugu (`te`) & Hindi (`hi`)**: Always eligible (Mom understands 70–90%!), with a bonus badge when Kannada dub is also available.
   - **Malayalam (`ml`) & Tamil (`ta`)**: **Strictly included ONLY when Kannada dubbed audio is verified on OTT** (via OTTplay Kannada catalog, JustWatch OTT audio tracks, or your manual override).
-- **Reads real Indian movie subreddits** (`r/ChitraLoka`, `r/tollywood`, `r/MalayalamMovies`, `r/kollywood`, `r/bollywood`, `r/IndianOTTbestof`, `r/IndianCinema`) using a 2-layer archival + live feed pipeline (**Arctic Shift + PullPush**) that doesn't break with Reddit `403` errors on GitHub Actions.
+- **Reads real Indian movie subreddits** (`r/ChitraLoka`, `r/tollywood`, `r/MalayalamMovies`, `r/kollywood`, `r/bollywood`, `r/IndianOTTbestof`, `r/IndianCinema`) targeting each movie's **single main official review megathread** on its primary subreddit and extracting top-voted reviews via Arctic Shift's comment tree (with PullPush archive fallback) so it doesn't break with Reddit `403` errors on GitHub Actions.
+- **Prioritizes newer Indian OTT drops in decreasing year order** (`2026 → 2025 → 2024 → classics`) across discovery, scoring, and catalog rows.
 - **Scores for Mom's taste using Gemini 4 Hydrogen** (`gemini-4-hydrogen`, with automatic free-tier fallback to `gemini-3.8-flash` / `gemini-flash-latest`):
-  - Loves: family entertainers, comedies, feel-good dramas, gripping thrillers/mysteries, romance, supernatural/horror-comedy, and **fun action/mass entertainers that also have comedy & story**.
+  - Loves: family entertainers, comedies, feel-good dramas, gripping thrillers/mysteries, romance, supernatural/horror-comedy, and **fun action/mass entertainers that also have comedy & story** (like *Jailer 2*, *Doctor*, *Aavesham*).
   - Filters out: heavy gore/extreme violence, explicit/vulgar content, very slow/depressing art-house films, and mindless non-stop fighting action flicks.
-- **Generates 5 clean Nuvio rows + a Companion Web Dashboard** hosted for **\$0/month on GitHub Pages**:
-  1. **New on OTT • Reddit Approved**
-  2. **All-Time Entertainers** *(rotates weekly so her TV home screen stays fresh!)*
-  3. **Feel-Good, Comedy & Family**
-  4. **Gripping Thrillers & Mysteries**
-  5. **Fun Action, Mass & Supernatural**
+- **Generates 6 clean Nuvio rows + a Companion Web Dashboard** hosted for **\$0/month on GitHub Pages**:
+  1. **Start Here • Top Picks for Amma** *(best 2026–2024 OTT hits + timeless classics)*
+  2. **New on OTT • Reddit Approved** *(strictly ordered 2026 → 2025 → 2024)*
+  3. **All-Time Entertainers** *(rotates weekly so her TV home screen stays fresh!)*
+  4. **Feel-Good, Comedy & Family**
+  5. **Gripping Thrillers & Mysteries**
+  6. **Fun Action, Mass & Supernatural**
 
 ---
 

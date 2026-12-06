@@ -1,6 +1,17 @@
 {
-  "_help": "Curated pool of widely Reddit-beloved, entertaining Indian movies (2000-2025). Every title is still verified live against JustWatch India for OTT streaming availability, Kannada-dub audio (for Malayalam/Tamil), and Reddit consensus.",
+  "_help": "Curated pool of widely Reddit-beloved, entertaining Indian movies (2000-2026). Every title is still verified live against JustWatch India for OTT streaming availability, Kannada-dub audio (for Malayalam/Tamil), and Reddit consensus.",
   "seeds": [
+    {"title": "Premada Oorali", "year": 2026, "original_language": "kn"},
+    {"title": "Su from So", "year": 2025, "original_language": "kn"},
+    {"title": "Kantara - A Legend: Chapter 1", "year": 2025, "original_language": "kn"},
+    {"title": "Gatha Vaibhava", "year": 2025, "original_language": "kn"},
+    {"title": "Elumale", "year": 2025, "original_language": "kn"},
+    {"title": "Agnyathavasi", "year": 2025, "original_language": "kn"},
+    {"title": "Ondu Sarala Prema Kathe", "year": 2024, "original_language": "kn"},
+    {"title": "Krishnam Pranaya Sakhi", "year": 2024, "original_language": "kn"},
+    {"title": "Laughing Buddha", "year": 2024, "original_language": "kn"},
+    {"title": "Bagheera", "year": 2024, "original_language": "kn"},
+    {"title": "Murphy", "year": 2024, "original_language": "kn"},
     {"title": "Kantara", "year": 2022, "original_language": "kn"},
     {"title": "777 Charlie", "year": 2022, "original_language": "kn"},
     {"title": "Kirik Party", "year": 2016, "original_language": "kn"},
@@ -84,6 +95,8 @@
     {"title": "Jab We Met", "year": 2007, "original_language": "hi"},
     {"title": "Barfi!", "year": 2012, "original_language": "hi"},
     {"title": "OMG: Oh My God!", "year": 2012, "original_language": "hi"},
+    {"title": "Mahavatar Narsimha", "year": 2025, "original_language": "hi"},
+    {"title": "Drishyam: The Conclusion", "year": 2026, "original_language": "hi"},
     {"title": "Munjya", "year": 2024, "original_language": "hi"},
     {"title": "Madgaon Express", "year": 2024, "original_language": "hi"},
     {"title": "Shaitaan", "year": 2024, "original_language": "hi"},
@@ -103,6 +116,7 @@
     {"title": "Kannur Squad", "year": 2023, "original_language": "ml"},
     {"title": "Sookshmadarshini", "year": 2024, "original_language": "ml"},
     {"title": "A.R.M", "year": 2024, "original_language": "ml"},
+    {"title": "Drishyam 3", "year": 2026, "original_language": "ml"},
     {"title": "Rekhachithram", "year": 2025, "original_language": "ml"},
 
     {"title": "Maharaja", "year": 2024, "original_language": "ta"},
@@ -119,6 +133,9 @@
     {"title": "Doctor", "year": 2021, "original_language": "ta"},
     {"title": "Good Night", "year": 2023, "original_language": "ta"},
     {"title": "Por Thozhil", "year": 2023, "original_language": "ta"},
+    {"title": "Jailer 2", "year": 2026, "original_language": "ta"},
+    {"title": "Scene", "year": 2026, "original_language": "ta"},
+    {"title": "Mookuthi Amman 2", "year": 2026, "original_language": "ta"},
     {"title": "Dragon", "year": 2025, "original_language": "ta"},
     {"title": "Tourist Family", "year": 2025, "original_language": "ta"}
   ]

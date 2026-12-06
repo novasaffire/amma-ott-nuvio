@@ -1,7 +1,7 @@
 {
   "addon": {
     "id": "com.samarth.ammas.cinema",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "name": "Amma's Cinema",
     "description": "Reddit-vetted Indian OTT movies tailored for Mom — recent OTT drops & entertaining classics in Kannada, Telugu, Hindi, plus Malayalam & Tamil with confirmed Kannada audio.",
     "logo": "https://raw.githubusercontent.com/novasaffire/amma-ott-nuvio/main/docs/icon.svg",
@@ -13,16 +13,17 @@
     "allowed_original_languages": ["kn", "te", "hi", "ml", "ta"]
   },
   "discovery": {
-    "recent_window_months": 18,
+    "recent_window_years": 3,
+    "recent_window_months": 30,
     "classic_min_year": 2000,
-    "justwatch_recent_pages": 4,
-    "justwatch_classic_pages": 8,
+    "justwatch_recent_pages": 7,
+    "justwatch_classic_pages": 6,
     "justwatch_page_size": 40,
-    "max_seed_searches_per_run": 20,
-    "max_netflix_probes_per_run": 60,
+    "max_seed_searches_per_run": 30,
+    "max_netflix_probes_per_run": 100,
     "min_imdb_votes_for_classics": 1500,
     "min_imdb_score_prefilter": 5.5,
-    "max_new_candidates_to_score_per_run": 75
+    "max_new_candidates_to_score_per_run": 90
   },
   "scoring": {
     "gemini_model": "gemini-4-hydrogen",
@@ -51,7 +52,8 @@
       "ta": ["kollywood", "IndianCinema", "IndianOTTbestof"]
     },
     "arctic_shift_posts_per_sub": 100,
-    "max_threads_per_movie": 3,
-    "max_comments_per_thread": 10
+    "prefer_single_main_review_thread": true,
+    "max_threads_per_movie": 2,
+    "max_comments_per_thread": 20
   }
 }

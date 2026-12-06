@@ -318,6 +318,13 @@
         <button class="chip" data-lang="ta">Tamil (Kannada Dub)</button>
         <input class="search-input" id="searchInput" type="search" placeholder="Search title, tag, or OTT..." />
       </div>
+      <div class="filters">
+        <button class="chip active" data-year="all">All Years</button>
+        <button class="chip" data-year="2026">2026</button>
+        <button class="chip" data-year="2025">2025</button>
+        <button class="chip" data-year="2024">2024</button>
+        <button class="chip" data-year="classic">Classics (≤2023)</button>
+      </div>
     </section>
 
     <div class="section-head">
@@ -329,7 +336,7 @@
   </div>
 
   <script>
-    const state = { data: null, catalogId: null, lang: "all", query: "" };
+    const state = { data: null, catalogId: null, lang: "all", year: "all", query: "" };
 
     function computeManifestUrl() {
       const url = new URL("./manifest.json", window.location.href);
@@ -358,6 +365,15 @@
         document.querySelectorAll(".chip[data-lang]").forEach((b) => b.classList.remove("active"));
         btn.classList.add("active");
         state.lang = btn.dataset.lang;
+        renderGrid();
+      });
+    });
+
+    document.querySelectorAll(".chip[data-year]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".chip[data-year]").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        state.year = btn.dataset.year;
         renderGrid();
       });
     });
@@ -399,6 +415,14 @@
 
       const items = cat.items.filter((m) => {
         if (state.lang !== "all" && m.original_language !== state.lang) return false;
+        if (state.year !== "all") {
+          const yr = Number(m.year || 0);
+          if (state.year === "classic") {
+            if (yr >= 2024) return false;
+          } else if (String(yr) !== state.year) {
+            return false;
+          }
+        }
         if (state.query) {
           const hay = [
             m.title, m.year, m.reddit_verdict,
@@ -419,9 +443,12 @@
         const audioClass = m.kannada_audio_confirmed ? "audio-pill" : "audio-pill native-alt";
         const providersHtml = (m.ott_providers || []).slice(0, 4).map((p) => `<span class="ott">${esc(p)}</span>`).join("");
         const tagsHtml = (m.tags || []).slice(0, 4).map((t) => `<span class="tag">${esc(t)}</span>`).join("");
-        const threadsHtml = (m.reddit_threads || []).slice(0, 2).map((t, i) =>
-          `<a href="${esc(t.permalink)}" target="_blank" rel="noopener">r/${esc(t.subreddit)} #${i + 1}</a>`
-        ).join("");
+        const threadsHtml = (m.reddit_threads || []).slice(0, 2).map((t, i) => {
+          const label = t.is_official_megathread
+            ? `r/${esc(t.subreddit)} Review Thread${t.num_comments ? ` (${t.num_comments}💬)` : ""}`
+            : `r/${esc(t.subreddit)} #${i + 1}`;
+          return `<a href="${esc(t.permalink)}" target="_blank" rel="noopener" title="${esc(t.title || "")}">${label}</a>`;
+        }).join("");
 
         return `
           <article class="card">

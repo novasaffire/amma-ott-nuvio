@@ -10,8 +10,8 @@ import shutil
 from pathlib import Path
 from typing import Any
 
-from .discover import normalize_provider_name
-from .models import GENRE_FILTER_BY_LANG, LANGUAGE_NAMES
+from .discover import compute_recent_cutoff_year, normalize_provider_name
+from .models import GENRE_FILTER_BY_LANG, LANGUAGE_NAMES, normalize_lang
 
 log = logging.getLogger(__name__)
 
@@ -19,12 +19,12 @@ CATALOG_DEFS = [
     {
         "id": "top_picks",
         "name": "Start Here • Top Picks for Amma",
-        "subtitle": "Hand-picked highest-rated entertainers (recent + classics, refreshed weekly)",
+        "subtitle": "Best 2026, 2025 & 2024 OTT hits plus timeless classics (refreshed weekly)",
     },
     {
         "id": "recent_ott",
         "name": "New on OTT • Reddit Approved",
-        "subtitle": "Recent Indian OTT releases vetted by Redditors for Mom",
+        "subtitle": "2026 → 2025 → 2024 Indian OTT releases vetted by Redditors for Mom",
     },
     {
         "id": "all_time_entertainers",
@@ -34,17 +34,17 @@ CATALOG_DEFS = [
     {
         "id": "family_comedy",
         "name": "Feel-Good, Comedy & Family",
-        "subtitle": "Heartwarming dramas & laugh-out-loud family watches",
+        "subtitle": "Heartwarming dramas & laugh-out-loud family watches (newest hits first)",
     },
     {
         "id": "thrillers_mysteries",
         "name": "Gripping Thrillers & Mysteries",
-        "subtitle": "Smart suspense & twists without extreme gore",
+        "subtitle": "Smart suspense & twists without extreme gore (newest hits first)",
     },
     {
         "id": "fun_action_horror",
         "name": "Fun Action, Mass & Supernatural",
-        "subtitle": "Entertaining mass flicks with comedy & spooky fun",
+        "subtitle": "Entertaining mass flicks with comedy & spooky fun (newest hits first)",
     },
 ]
 
@@ -72,7 +72,8 @@ ADDON_SVG_ICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256
 
 def _audio_badge(entry: dict[str, Any]) -> str:
     cand = entry["candidate"]
-    lang = cand.get("original_language") or entry.get("score", {}).get("original_language") or ""
+    sc = entry.get("score") or {}
+    lang = cand.get("original_language") or sc.get("original_language") or ""
     kn_ok = bool(cand.get("kannada_audio_confirmed"))
     if lang == "kn":
         return "Kannada Original"
@@ -95,9 +96,51 @@ def _clean_providers(raw_providers: list[str] | None) -> list[str]:
     return cleaned
 
 
+def _recency_boost(year: int, current_year: int) -> float:
+    """Decreasing recency bonus: current year (2026) > 2025 > 2024 > 2023 > older."""
+    if year >= current_year:
+        return 1.35
+    if year == current_year - 1:
+        return 0.90
+    if year == current_year - 2:
+        return 0.50
+    if year == current_year - 3:
+        return 0.20
+    return 0.0
+
+
+def _release_month_key(cand: dict[str, Any]) -> str:
+    yr = int(cand.get("year") or 0)
+    rd = str(cand.get("release_date") or "").strip()
+    if len(rd) >= 7 and rd[:4].isdigit():
+        return rd[:7]
+    return f"{yr:04d}-01" if yr else "0000-00"
+
+
+def _entry_passes_audio_rule(
+    entry: dict[str, Any],
+    settings: dict[str, Any],
+    manual_kn_ids: set[str],
+) -> bool:
+    cand = entry["candidate"]
+    sc = entry.get("score") or {}
+    lang = cand.get("original_language") or sc.get("original_language") or ""
+    allowed = set(settings["languages"]["allowed_original_languages"])
+    require_kn = set(settings["languages"]["require_kannada_dub"])
+    if lang not in allowed:
+        return False
+    if cand.get("imdb_id") in manual_kn_ids:
+        cand["kannada_audio_confirmed"] = True
+        if not cand.get("kannada_audio_source"):
+            cand["kannada_audio_source"] = "Manual override"
+    if lang in require_kn and not cand.get("kannada_audio_confirmed"):
+        return False
+    return True
+
+
 def _build_stremio_meta_preview(entry: dict[str, Any]) -> dict[str, Any]:
     cand = entry["candidate"]
-    sc = entry["score"]
+    sc = entry.get("score") or {}
     imdb_id = cand["imdb_id"]
     lang = cand.get("original_language") or sc.get("original_language") or ""
     providers = ", ".join(_clean_providers(cand.get("ott_providers"))[:3]) or "OTT"
@@ -106,7 +149,7 @@ def _build_stremio_meta_preview(entry: dict[str, Any]) -> dict[str, Any]:
     synopsis = (cand.get("description") or "").strip()
 
     rich_desc_lines = [
-        f"★ Reddit: {sc.get('reddit_score', 0):.1f}/10 | Mom Fit: {sc.get('mom_fit_score', 0):.1f}/10",
+        f"★ Reddit: {float(sc.get('reddit_score') or 0):.1f}/10 | Mom Fit: {float(sc.get('mom_fit_score') or 0):.1f}/10",
         f"🔊 {badge} | 📺 {providers}",
     ]
     if verdict:
@@ -172,47 +215,117 @@ def build_static_addon(
     movie_cat_dir.mkdir(parents=True, exist_ok=True)
 
     hidden_ids = set(overrides.get("blocked_imdb_ids") or []) | set(overrides.get("watched_imdb_ids") or [])
-    force_ids = {f.get("imdb_id") for f in (overrides.get("force_include") or []) if f.get("imdb_id")}
+    manual_kn_ids = set(overrides.get("kannada_dub_confirmed_imdb_ids") or [])
+    force_entries_by_id = {
+        f["imdb_id"]: f
+        for f in (overrides.get("force_include") or [])
+        if isinstance(f, dict) and f.get("imdb_id")
+    }
+    force_ids = set(force_entries_by_id.keys())
+
     max_per_cat = int(settings["catalogs"].get("max_items_per_catalog", 50))
     now = datetime.datetime.now(datetime.timezone.utc)
+    current_year = now.year
     iso_year, iso_week, _ = now.isocalendar()
     week_seed = f"{iso_year}-W{iso_week:02d}"
-    recent_cutoff_year = now.year - max(1, int(settings["discovery"].get("recent_window_months", 18)) // 12)
+    recent_cutoff_year = compute_recent_cutoff_year(settings, now)
 
-    # Filter to approved, non-hidden movies
+    # Filter to approved, audio-compliant, non-hidden movies
     approved_entries: list[dict[str, Any]] = []
     rejected_entries: list[dict[str, Any]] = []
-    for imdb_id, entry in cache.items():
+    seen_in_cache: set[str] = set()
+
+    for imdb_id, raw_entry in cache.items():
+        seen_in_cache.add(imdb_id)
         if imdb_id in hidden_ids:
             continue
-        score = entry.get("score") or {}
-        if score.get("approved") or imdb_id in force_ids:
+        # Shallow copy candidate so manual overrides never mutate caller's in-memory cache unexpectedly
+        entry = {
+            **raw_entry,
+            "candidate": dict(raw_entry.get("candidate") or {}),
+            "score": dict(raw_entry.get("score") or {}),
+        }
+        score = entry["score"]
+        is_forced = imdb_id in force_ids
+
+        # Honor manual kannada_dub_confirmed_imdb_ids immediately even during --rebuild-only!
+        was_only_dub_rejected = (
+            not score.get("approved")
+            and imdb_id in manual_kn_ids
+            and "without confirmed kannada" in str(score.get("reject_reason") or "").lower()
+            and ";" not in str(score.get("reject_reason") or "")
+        )
+
+        if (score.get("approved") or was_only_dub_rejected or is_forced) and _entry_passes_audio_rule(
+            entry, settings, manual_kn_ids
+        ):
             approved_entries.append(entry)
         else:
             rejected_entries.append(entry)
 
-    # 1. Recent OTT catalog (recent releases sorted by year/recency + Reddit/Mom score)
+    # Support force_include items even if not yet cached (e.g. after editing overrides.json + --rebuild-only)
+    for imdb_id, forced in force_entries_by_id.items():
+        if imdb_id in seen_in_cache or imdb_id in hidden_ids:
+            continue
+        title = str(forced.get("title") or "").strip()
+        if not title:
+            continue
+        lang = normalize_lang(forced.get("original_language")) or "kn"
+        yr = int(forced.get("year") or current_year)
+        kn_ok = bool(forced.get("kannada_audio_confirmed", lang == "kn"))
+        synth_entry = {
+            "candidate": {
+                "imdb_id": imdb_id,
+                "title": title,
+                "year": yr,
+                "original_language": lang,
+                "kannada_audio_confirmed": kn_ok or (imdb_id in manual_kn_ids),
+                "kannada_audio_source": "Manual force_include",
+                "ott_providers": list(forced.get("ott_providers") or ["OTT"]),
+                "poster": forced.get("poster") or f"https://images.metahub.space/poster/medium/{imdb_id}/img",
+                "genres": list(forced.get("genres") or []),
+                "is_recent_ott": bool(forced.get("is_recent_ott", yr >= recent_cutoff_year)),
+                "release_date": str(forced.get("release_date") or f"{yr}-01-01"),
+            },
+            "reddit_threads": [],
+            "score": {
+                "approved": True,
+                "reddit_score": float(forced.get("reddit_score") or 8.0),
+                "entertainment_score": float(forced.get("entertainment_score") or 8.0),
+                "mom_fit_score": float(forced.get("mom_fit_score") or 8.2),
+                "original_language": lang,
+                "mood_buckets": list(forced.get("mood_buckets") or ["family_comedy"]),
+                "tags": list(forced.get("tags") or ["Handpicked"]),
+                "reddit_verdict": str(forced.get("reddit_verdict") or "Handpicked addition for Mom."),
+                "scored_with": "manual_override",
+                "confidence": "high",
+            },
+        }
+        if _entry_passes_audio_rule(synth_entry, settings, manual_kn_ids):
+            approved_entries.append(synth_entry)
+
+    # 1. Recent OTT catalog — STRICT decreasing year order (2026 -> 2025 -> 2024), then quality + release month
     recent_pool = [
         e for e in approved_entries
-        if e["candidate"].get("is_recent_ott") or int(e["candidate"].get("year") or 0) >= recent_cutoff_year
+        if int(e["candidate"].get("year") or 0) >= recent_cutoff_year
     ]
     recent_pool.sort(
         key=lambda e: (
-            str(e["candidate"].get("release_date") or "")[:7],
-            float(e["score"].get("mom_fit_score") or 0),
-            float(e["score"].get("reddit_score") or 0),
+            int(e["candidate"].get("year") or 0),
+            float(e["score"].get("mom_fit_score") or 0) * 0.55
+            + float(e["score"].get("reddit_score") or 0) * 0.45,
+            _release_month_key(e["candidate"]),
         ),
         reverse=True,
     )
     recent_pool = _apply_pins(recent_pool, overrides.get("pinned_recent") or [])[:max_per_cat]
 
-    # 2. All-Time Entertainers (older classics + top gems, with weekly gentle rotation)
+    # 2. All-Time Entertainers (older classics + evergreen gems, with weekly gentle rotation)
     classics_pool = [
         e for e in approved_entries
         if int(e["candidate"].get("year") or 0) < recent_cutoff_year
         or e["candidate"].get("is_evergreen_seed")
     ]
-    # Fallback: if classics pool is smaller than 15, include top approved entries
     if len(classics_pool) < 15:
         seen_ids = {e["candidate"]["imdb_id"] for e in classics_pool}
         for e in approved_entries:
@@ -237,7 +350,7 @@ def build_static_addon(
         classics_pool = head + tail
     classics_pool = _apply_pins(classics_pool, overrides.get("pinned_classics") or [])[:max_per_cat]
 
-    # 3-5. Mood catalogs (all approved movies sorted by Mom fit + Reddit score)
+    # 3-5. Mood catalogs (recency-boosted 2026 > 2025 > 2024 > classics blended with MomFit & Reddit score)
     def _mood_list(bucket: str) -> list[dict[str, Any]]:
         matched = [
             e for e in approved_entries
@@ -245,20 +358,18 @@ def build_static_addon(
         ]
         matched.sort(
             key=lambda e: (
-                float(e["score"].get("mom_fit_score") or 0),
-                float(e["score"].get("reddit_score") or 0),
+                float(e["score"].get("mom_fit_score") or 0) * 0.55
+                + float(e["score"].get("reddit_score") or 0) * 0.45
+                + _recency_boost(int(e["candidate"].get("year") or 0), current_year),
                 int(e["candidate"].get("year") or 0),
+                float(e["score"].get("mom_fit_score") or 0),
             ),
             reverse=True,
         )
         return matched[:max_per_cat]
 
-    # 0. Start Here • Top Picks for Amma (top 14 highest MomFit combining recent + classics, lightly rotated)
-    top_recent = sorted(
-        recent_pool,
-        key=lambda e: (float(e["score"].get("mom_fit_score") or 0), float(e["score"].get("reddit_score") or 0)),
-        reverse=True,
-    )[:5]
+    # 0. Start Here • Top Picks for Amma (front-loads top 2026 -> 2025 -> 2024 hits + timeless classics)
+    top_recent = recent_pool[:10]
     top_recent_ids = {e["candidate"]["imdb_id"] for e in top_recent}
     top_classics_candidates = [
         e for e in sorted(
@@ -275,13 +386,13 @@ def build_static_addon(
         top_classics_pick = top_classics_candidates[:4] + sorted(
             top_classics_candidates[4:],
             key=lambda e: _weekly_rotation_key(e["candidate"]["imdb_id"], f"top:{week_seed}"),
-        )[:6]
+        )[:4]
     else:
         top_classics_pick = top_classics_candidates
     top_picks = _apply_pins(
         top_recent + top_classics_pick,
         (overrides.get("pinned_recent") or []) + (overrides.get("pinned_classics") or []),
-    )[:15]
+    )[:18]
 
     catalog_entries_map: dict[str, list[dict[str, Any]]] = {
         "top_picks": top_picks,
@@ -384,7 +495,7 @@ def build_static_addon(
 
     def _dash_item(e: dict[str, Any]) -> dict[str, Any]:
         c = e["candidate"]
-        s = e["score"]
+        s = e.get("score") or {}
         lang = c.get("original_language") or s.get("original_language") or ""
         return {
             "imdb_id": c["imdb_id"],
@@ -406,7 +517,7 @@ def build_static_addon(
             "reddit_verdict": s.get("reddit_verdict") or "",
             "scored_with": s.get("scored_with") or "",
             "confidence": s.get("confidence") or "",
-            "is_recent_ott": bool(c.get("is_recent_ott")),
+            "is_recent_ott": int(c.get("year") or 0) >= recent_cutoff_year,
             "reddit_threads": [
                 {
                     "subreddit": t.get("subreddit"),
@@ -414,6 +525,8 @@ def build_static_addon(
                     "permalink": t.get("permalink"),
                     "score": t.get("score"),
                     "num_comments": t.get("num_comments"),
+                    "is_official_megathread": bool(t.get("is_official_megathread")),
+                    "fetched_comments": len(t.get("top_comments") or []),
                 }
                 for t in (e.get("reddit_threads") or [])[:3]
             ],

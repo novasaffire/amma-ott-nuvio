@@ -26,15 +26,38 @@ class PoliteSession:
         self.session.headers.update(DEFAULT_HEADERS)
         self.timeout = timeout
         self._last_request_by_host: dict[str, float] = {}
+        self._cooldown_until_by_host: dict[str, float] = {}
 
     def _throttle(self, host: str, min_delay: float) -> None:
-        if min_delay <= 0:
-            return
-        last = self._last_request_by_host.get(host, 0.0)
-        elapsed = time.monotonic() - last
-        if elapsed < min_delay:
-            time.sleep(min_delay - elapsed)
+        now = time.monotonic()
+        cooldown_until = self._cooldown_until_by_host.get(host, 0.0)
+        if cooldown_until > now:
+            time.sleep(cooldown_until - now)
+            now = time.monotonic()
+        if min_delay > 0:
+            last = self._last_request_by_host.get(host, 0.0)
+            elapsed = now - last
+            if elapsed < min_delay:
+                time.sleep(min_delay - elapsed)
         self._last_request_by_host[host] = time.monotonic()
+
+    def _extract_backoff(self, resp: requests.Response, attempt: int, max_backoff: float = 12.0) -> float:
+        retry_after = resp.headers.get("Retry-After")
+        if retry_after:
+            try:
+                return min(max_backoff, max(1.0, float(retry_after)))
+            except ValueError:
+                pass
+        rl_reset = resp.headers.get("x-ratelimit-reset") or resp.headers.get("X-RateLimit-Reset")
+        if rl_reset and resp.status_code in (422, 429):
+            try:
+                val = float(rl_reset)
+                # Only treat small relative-seconds values as wait duration
+                if 0 < val <= 60:
+                    return min(max_backoff, max(1.5, val))
+            except ValueError:
+                pass
+        return min(max_backoff, (2.0 ** attempt) + 1.0)
 
     def request(
         self,
@@ -46,9 +69,11 @@ class PoliteSession:
         retries: int = 3,
         retry_statuses: tuple[int, ...] = (422, 429, 500, 502, 503, 504),
         timeout: Optional[int] = None,
+        max_backoff: float = 12.0,
         **kwargs: Any,
     ) -> Optional[requests.Response]:
-        host = host_key or url.split("/")[2]
+        parts = url.split("/")
+        host = host_key or (parts[2] if len(parts) > 2 else url)
         for attempt in range(1, retries + 1):
             self._throttle(host, min_delay)
             try:
@@ -58,22 +83,21 @@ class PoliteSession:
                     timeout=timeout or self.timeout,
                     **kwargs,
                 )
-                if resp.status_code in retry_statuses and attempt < retries:
-                    retry_after = resp.headers.get("Retry-After")
-                    if retry_after and retry_after.isdigit():
-                        wait = min(15.0, float(retry_after))
-                    else:
-                        wait = min(12.0, (2.0 ** attempt) + 1.0)
-                    log.debug(
-                        "HTTP %s from %s (attempt %d/%d); backing off %.1fs",
-                        resp.status_code,
-                        url[:80],
-                        attempt,
-                        retries,
-                        wait,
-                    )
-                    time.sleep(wait)
-                    continue
+                if resp.status_code in retry_statuses:
+                    wait = self._extract_backoff(resp, attempt, max_backoff=max_backoff)
+                    if resp.status_code in (422, 429):
+                        self._cooldown_until_by_host[host] = time.monotonic() + min(wait, 6.0)
+                    if attempt < retries:
+                        log.debug(
+                            "HTTP %s from %s (attempt %d/%d); backing off %.1fs",
+                            resp.status_code,
+                            url[:80],
+                            attempt,
+                            retries,
+                            wait,
+                        )
+                        time.sleep(wait)
+                        continue
                 return resp
             except requests.RequestException as exc:
                 if attempt < retries:

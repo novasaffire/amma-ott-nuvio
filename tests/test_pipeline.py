@@ -11,14 +11,24 @@ from src.catalog_builder import build_static_addon
 from src.discover import (
     _node_to_candidate,
     check_audio_eligibility,
+    compute_recent_cutoff_year,
+    detect_language_from_script,
     merge_candidate,
     normalize_provider_name,
     normalize_title,
     parse_netflix_audio_tracks,
 )
 from src.models import MovieCandidate
-from src.pipeline import _recent_priority_score, _select_balanced_batch
-from src.reddit import _title_matches
+from src.pipeline import _needs_scoring, _recent_priority_score, _select_balanced_batch
+from src.reddit import (
+    RedditCollector,
+    _clean_search_title,
+    _extract_tree_comments,
+    _rank_thread,
+    _title_matches,
+    is_official_review_megathread,
+    is_promo_or_noise_post,
+)
 from src.scorer import GeminiReviewOutput, MovieScorer, _apply_guardrails
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -304,19 +314,33 @@ class StaticAddonProtocolTests(unittest.TestCase):
 
 class BatchSelectionTests(unittest.TestCase):
     def test_balanced_split_between_recent_and_multilang_classics(self) -> None:
-        recent = [
-            MovieCandidate(imdb_id=f"tt10000{i}", title=f"Recent {i}", year=2026, original_language="kn", is_recent_ott=True)
-            for i in range(10)
+        y2026 = [
+            MovieCandidate(imdb_id=f"tt26000{i}", title=f"Hit2026 {i}", year=2026, original_language="kn", is_recent_ott=True)
+            for i in range(15)
+        ]
+        y2025 = [
+            MovieCandidate(imdb_id=f"tt25000{i}", title=f"Hit2025 {i}", year=2025, original_language="te", is_recent_ott=True)
+            for i in range(15)
+        ]
+        y2024 = [
+            MovieCandidate(imdb_id=f"tt24000{i}", title=f"Hit2024 {i}", year=2024, original_language="hi", is_recent_ott=True)
+            for i in range(15)
         ]
         classics = [
             MovieCandidate(imdb_id=f"tt20000{i}", title=f"Classic {lang}", year=2018, original_language=lang, is_recent_ott=False, is_evergreen_seed=True)
             for i, lang in enumerate(["kn", "te", "hi", "ml", "ta", "kn", "te", "hi"])
         ]
-        picked = _select_balanced_batch(recent + classics, 10)
-        self.assertEqual(len(picked), 10)
-        recent_count = sum(1 for c in picked if c.is_recent_ott)
-        classic_langs = {c.original_language for c in picked if not c.is_recent_ott}
-        self.assertEqual(recent_count, 5)
+        picked = _select_balanced_batch(y2026 + y2025 + y2024 + classics, 40, current_year=2026)
+        self.assertEqual(len(picked), 40)
+        c2026 = sum(1 for c in picked if c.year == 2026)
+        c2025 = sum(1 for c in picked if c.year == 2025)
+        c2024 = sum(1 for c in picked if c.year == 2024)
+        c_old = sum(1 for c in picked if c.year < 2024)
+        # Strict decreasing focus: 2026 > 2025 > 2024 and all 5 classic languages represented
+        self.assertGreater(c2026, c2025)
+        self.assertGreater(c2025, c2024)
+        self.assertGreaterEqual(c_old, 5)
+        classic_langs = {c.original_language for c in picked if c.year < 2024}
         self.assertEqual(classic_langs, {"kn", "te", "hi", "ml", "ta"})
 
     def test_buzzing_trending_hits_beat_obscure_ottplay_dumps(self) -> None:
@@ -355,6 +379,91 @@ class BatchSelectionTests(unittest.TestCase):
         )
         self.assertGreater(_recent_priority_score(scene, 2026), _recent_priority_score(obscure, 2026))
         self.assertGreater(_recent_priority_score(vishwanath, 2026), _recent_priority_score(obscure, 2026))
+
+    def test_recency_decreasing_priority_2026_over_2025_over_2024(self) -> None:
+        m2026 = MovieCandidate(imdb_id="tt1", title="A", year=2026, imdb_votes=10000, imdb_rating=7.6, is_recent_ott=True)
+        m2025 = MovieCandidate(imdb_id="tt2", title="B", year=2025, imdb_votes=10000, imdb_rating=7.6, is_recent_ott=True)
+        m2024 = MovieCandidate(imdb_id="tt3", title="C", year=2024, imdb_votes=10000, imdb_rating=7.6, is_recent_ott=True)
+        self.assertGreater(_recent_priority_score(m2026, 2026), _recent_priority_score(m2025, 2026))
+        self.assertGreater(_recent_priority_score(m2025, 2026), _recent_priority_score(m2024, 2026))
+
+    def test_kannada_2026_hits_not_crowded_out_by_larger_tamil_telugu_subs(self) -> None:
+        # 20 high-buzz Tamil hits + 3 Kannada hits (like Premada Oorali) -> Kannada MUST get reserved seats!
+        tamil = [
+            MovieCandidate(
+                imdb_id=f"ttta{i}", title=f"Tamil Hit {i}", year=2026, original_language="ta",
+                kannada_audio_confirmed=True, is_recent_ott=True, trending_rank=i + 1,
+                reddit_buzz_posts=5, reddit_buzz_comments=400, imdb_votes=25000, imdb_rating=7.8,
+            )
+            for i in range(20)
+        ]
+        kannada = [
+            MovieCandidate(
+                imdb_id="tt33381528", title="Premada Oorali", year=2026, original_language="kn",
+                kannada_audio_confirmed=True, is_recent_ott=True, trending_rank=16,
+                reddit_buzz_posts=2, reddit_buzz_comments=66, imdb_votes=2503, imdb_rating=7.3,
+            ),
+            MovieCandidate(
+                imdb_id="ttkn2", title="Rakkasapuradhol", year=2026, original_language="kn",
+                kannada_audio_confirmed=True, is_recent_ott=True, trending_rank=140,
+                reddit_buzz_posts=1, reddit_buzz_comments=25, imdb_votes=1070, imdb_rating=6.8,
+            ),
+        ]
+        picked = _select_balanced_batch(tamil + kannada, 15, current_year=2026)
+        picked_ids = {c.imdb_id for c in picked}
+        self.assertIn("tt33381528", picked_ids, "Premada Oorali must be included in 2026 batch")
+        self.assertIn("ttkn2", picked_ids, "Kannada 2026 hits must get balanced seats")
+
+    def test_needs_scoring_retriggers_when_kannada_dub_added_or_megathread_found(self) -> None:
+        cand = MovieCandidate(
+            imdb_id="tt33318732",
+            title="Jailer 2",
+            year=2026,
+            original_language="ta",
+            kannada_audio_confirmed=True,
+            is_recent_ott=True,
+        )
+        cached_dub_rejected = {
+            "candidate": cand.to_dict(),
+            "score": {
+                "approved": False,
+                "reject_reason": "TA without confirmed Kannada audio dub",
+                "scored_with": "gemini:gemini-4-hydrogen",
+                "scored_at": "2026-12-06T09:00:00+00:00",
+                "evidence_threads": 1,
+            },
+        }
+        self.assertTrue(_needs_scoring(cached_dub_rejected, cand, SETTINGS, using_llm=True))
+
+        cached_zero_threads = {
+            "candidate": cand.to_dict(),
+            "score": {
+                "approved": False,
+                "reject_reason": "Insufficient Reddit evidence yet",
+                "scored_with": "gemini:gemini-4-hydrogen",
+                "scored_at": "2026-12-06T09:00:00+00:00",
+                "evidence_threads": 0,
+            },
+        }
+        self.assertTrue(
+            _needs_scoring(cached_zero_threads, cand, SETTINGS, using_llm=True, has_new_official_thread=True)
+        )
+
+        # Also upgrades thin non-megathread cached entries (e.g. Jailer 2 scored on a 2-comment side post)
+        cached_side_thread = {
+            "candidate": cand.to_dict(),
+            "reddit_threads": [{"subreddit": "IndianCinema", "num_comments": 2, "is_official_megathread": False}],
+            "score": {
+                "approved": False,
+                "reject_reason": "Mom-fit score 6.7 < 7.0",
+                "scored_with": "gemini:gemini-4-hydrogen",
+                "scored_at": "2026-12-06T10:00:00+00:00",
+                "evidence_threads": 1,
+            },
+        }
+        self.assertTrue(
+            _needs_scoring(cached_side_thread, cand, SETTINGS, using_llm=True, has_new_official_thread=True)
+        )
 
 
 class DiscoveryAndRedditTests(unittest.TestCase):
@@ -472,6 +581,231 @@ class DiscoveryAndRedditTests(unittest.TestCase):
                 director="Jithu Madhavan",
             )
         )
+
+    def test_unicode_script_language_detection_and_jailer2_node(self) -> None:
+        self.assertEqual(detect_language_from_script("ஜெயிலர் 2"), ("ta", True))
+        self.assertEqual(detect_language_from_script("ദൃശ്യം 3"), ("ml", True))
+        self.assertEqual(detect_language_from_script("రణబాలి"), ("te", True))
+        self.assertEqual(detect_language_from_script("ಅಮೆರಿಕಾ ಅಮೆರಿಕಾ 2"), ("kn", True))
+        self.assertEqual(detect_language_from_script("दृश्यम: आखिरी हिस्सा"), ("hi", False))
+        self.assertEqual(detect_language_from_script("দেশু৭"), ("bn", True))
+        # Corrupted CJK title on an Indian film should not falsely return a language
+        self.assertEqual(detect_language_from_script("初视罪犯"), (None, False))
+
+        # Jailer 2 multi-audio Prime Video node gets exact original_language='ta' + kannada_audio_confirmed=True
+        jailer2_node = {
+            "content": {
+                "title": "Jailer 2",
+                "originalTitle": "ஜெயிலர் 2",
+                "originalReleaseYear": 2026,
+                "originalReleaseDate": "2026-10-14",
+                "productionCountries": ["IN"],
+                "runtime": 165,
+                "externalIds": {"imdbId": "tt33318732", "tmdbId": "1234139"},
+                "scoring": {"imdbScore": 7.7, "imdbVotes": 23390},
+                "genres": [{"translation": "Action & Adventure"}, {"translation": "Comedy"}],
+            },
+            "offers": [{
+                "monetizationType": "FLATRATE",
+                "audioLanguages": ["hi", "kn", "ml", "ta", "te"],
+                "package": {"clearName": "Amazon Prime Video"},
+            }],
+        }
+        cand = _node_to_candidate(jailer2_node, "justwatch_trending_2026", {"kn", "te", "hi", "ml", "ta"}, 2024)
+        self.assertIsNotNone(cand)
+        assert cand is not None
+        self.assertEqual(cand.original_language, "ta")
+        self.assertTrue(cand.original_language_authoritative)
+        self.assertTrue(cand.kannada_audio_confirmed)
+
+        # Dubbed Tamil movie with only Hindi audio on ZEE5 must be identified as Tamil & rejected!
+        dubbed_ta_node = {
+            "content": {
+                "title": "Jana Nayagan",
+                "originalTitle": "ஜன நாயகன்",
+                "originalReleaseYear": 2026,
+                "productionCountries": ["IN"],
+                "runtime": 150,
+                "externalIds": {"imdbId": "tt33379543"},
+            },
+            "offers": [{
+                "monetizationType": "FLATRATE",
+                "audioLanguages": ["hi"],
+                "package": {"clearName": "ZEE5"},
+            }],
+        }
+        cand_jn = _node_to_candidate(dubbed_ta_node, "justwatch_trending_2026", {"kn", "te", "hi", "ml", "ta"}, 2024)
+        self.assertIsNotNone(cand_jn)
+        assert cand_jn is not None
+        self.assertEqual(cand_jn.original_language, "ta")
+        ok, _ = check_audio_eligibility(cand_jn, SETTINGS, {})
+        self.assertFalse(ok)
+
+    def test_official_megathread_detection_sequel_guards_and_promo_filtering(self) -> None:
+        # Preserves sequel subtitles instead of chopping to Part 1!
+        self.assertEqual(_clean_search_title("Dhurandhar: The Revenge"), "Dhurandhar: The Revenge")
+        self.assertEqual(_clean_search_title("Drishyam: The Conclusion"), "Drishyam: The Conclusion")
+
+        # Sequel mismatch guard: Jailer (2023) must NOT match Jailer 2; Kantara (2022) must NOT match Chapter 1
+        self.assertFalse(_title_matches("Jailer", "Jailer 2 - megathread", 2023))
+        self.assertTrue(_title_matches("Jailer 2", "Jailer 2 - megathread", 2026, flair="Review/Discussion Megathread"))
+        self.assertFalse(_title_matches("Kantara", "Kantara Chapter 1 review thread", 2022))
+        self.assertTrue(_title_matches("Kantara - A Legend: Chapter 1", "Kantara Chapter 1 review megathread", 2025))
+
+        # Ambiguous common phrase guard ("Summer Holidays") & double-letter Indian transliteration
+        self.assertFalse(_title_matches("Summer Holidays", "Peddi long weekend + summer holidays", 2026))
+        self.assertTrue(_title_matches("Summer Holidays", "Summer Holidays (2026) - Review/Discussion Thread", 2026))
+        self.assertTrue(_title_matches("Premada Oorali", "Premada Oorali, honest review", 2026))
+        self.assertTrue(_title_matches("Premada Oorali", "The incredulous luck of Premada Ooralli (Not another review post)", 2026))
+
+        # Official megathread detection + shitpost/promo rejection
+        jailer_mega = {
+            "subreddit": "kollywood",
+            "title": "Jailer 2 - megathread",
+            "link_flair_text": "Review/Discussion Megathread",
+            "num_comments": 670,
+            "score": 348,
+            "created_utc": 1791936000,
+        }
+        shitpost_mega = {
+            "subreddit": "tollywood",
+            "title": "Peddi Review Megathread",
+            "link_flair_text": "Shitpost",
+            "num_comments": 114,
+            "score": 697,
+        }
+        announce_mega = {
+            "subreddit": "kollywood",
+            "title": "Jailer 2 Announcement Megathread",
+            "link_flair_text": "News",
+            "num_comments": 50,
+            "score": 100,
+        }
+        bollywood_auto = {
+            "subreddit": "bollywood",
+            "title": "Awarapan 2 - Reviews and Discussions",
+            "author": "AutoModerator",
+            "link_flair_text": "Reviews",
+            "num_comments": 115,
+            "score": 86,
+        }
+        self.assertTrue(is_official_review_megathread(jailer_mega))
+        self.assertTrue(is_official_review_megathread(bollywood_auto))
+        self.assertFalse(is_official_review_megathread(shitpost_mega))
+        self.assertTrue(is_promo_or_noise_post(shitpost_mega))
+        self.assertTrue(is_promo_or_noise_post(announce_mega))
+        self.assertTrue(is_promo_or_noise_post({"title": "Baththa album >> Jailer 2 album", "link_flair_text": "Discussion"}))
+        self.assertTrue(is_promo_or_noise_post({"title": "Jailer 2 rumoured to not have a larger presence", "link_flair_text": "News"}))
+        self.assertTrue(is_promo_or_noise_post({"title": "Badly want Mungaru Male to re-release after watching Premada Oorali", "link_flair_text": "Discussion"}))
+        self.assertTrue(is_promo_or_noise_post({"title": "Paradise was defeated by our premada oorali", "link_flair_text": "Discussion"}))
+        self.assertFalse(is_promo_or_noise_post({"title": "Premada Oorali, honest review", "link_flair_text": "OTT"}))
+
+        # Primary subreddit official megathread ranks massively above side threads
+        side_post = {
+            "subreddit": "IndianCinema",
+            "title": "Jailer 2 thoughts after watching",
+            "link_flair_text": "Discussion",
+            "num_comments": 25,
+            "score": 40,
+            "created_utc": 1792000000,
+        }
+        self.assertGreater(
+            _rank_thread(jailer_mega, 2026, primary_sub="kollywood"),
+            _rank_thread(side_post, 2026, primary_sub="kollywood"),
+        )
+
+    def test_tree_comments_extract_top_level_reviews(self) -> None:
+        tree = [
+            {"kind": "t1", "data": {"author": "AutoModerator", "score": 1, "body": "Welcome to the megathread, follow rules!"}},
+            {"kind": "t1", "data": {"author": "sub_mod", "distinguished": "moderator", "stickied": True, "score": 50, "body": "Please post only reviews and post-viewing opinions of the film in this thread."}},
+            {"kind": "t1", "data": {"author": "gif_user", "score": 99, "body": "https://i.redd.it/c712q5hikajh1.gif"}},
+            {"kind": "t1", "data": {"author": "viewer1", "score": 201, "body": "Mass first half and comedy is way better than Jailer 1, total family entertainer!"}},
+            {"kind": "t1", "data": {"author": "viewer2", "score": 45, "body": "Can someone please tell how the first half is?"}},
+            {"kind": "t1", "data": {"author": "viewer3", "score": 129, "body": "Pure Nelson dark humor with superb elevation scenes and Rajini swagger throughout."}},
+        ]
+        extracted = _extract_tree_comments(tree)
+        self.assertEqual(len(extracted), 6)
+        from src.reddit import _clean_comments
+        cleaned = _clean_comments(extracted, 10)
+        # AutoModerator, stickied mod reminders, and URL/GIF-only comments filtered out;
+        # real reviews come BEFORE the pre-watch question!
+        self.assertEqual(len(cleaned), 3)
+        self.assertEqual(cleaned[0]["score"], 201)
+        self.assertEqual(cleaned[1]["score"], 129)
+        self.assertIn("first half is", cleaned[2]["body"])
+
+    def test_single_main_official_review_thread_selected(self) -> None:
+        from src.http_utils import PoliteSession
+        rc = RedditCollector(PoliteSession(), SETTINGS)
+        rc._live_feed_loaded = True
+        rc._megathreads_by_sub = {
+            "kollywood": [
+                {
+                    "id": "1x5q637",
+                    "subreddit": "kollywood",
+                    "title": "Jailer 2 - megathread",
+                    "link_flair_text": "Review/Discussion Megathread",
+                    "score": 348,
+                    "num_comments": 670,
+                    "created_utc": 1791936000,
+                    "permalink": "/r/kollywood/comments/1x5q637/jailer_2_megathread/",
+                },
+                {
+                    "id": "1x79kck",
+                    "subreddit": "kollywood",
+                    "title": "Jailer 2 - Review & Discussion: My personal take",
+                    "link_flair_text": "Review",
+                    "score": 24,
+                    "num_comments": 49,
+                    "created_utc": 1792108800,
+                    "permalink": "/r/kollywood/comments/1x79kck/jailer_2_take/",
+                },
+            ]
+        }
+        rc._fetch_comments = lambda pid, src: [  # type: ignore[method-assign]
+            {"score": 100 - i, "body": f"Detailed positive review comment #{i} praising comedy and mass moments."}
+            for i in range(10)
+        ]
+        cand = MovieCandidate(
+            imdb_id="tt33318732",
+            title="Jailer 2",
+            year=2026,
+            original_language="ta",
+            release_date="2026-10-14",
+        )
+        threads = rc.collect_for_movie(cand)
+        self.assertEqual(len(threads), 1, "Must select ONLY the single main official review megathread")
+        self.assertEqual(threads[0].id, "1x5q637")
+        self.assertTrue(threads[0].is_official_megathread)
+        self.assertEqual(len(threads[0].top_comments), 10)
+
+    def test_catalog_recent_ordering_and_build_time_audio_enforcement(self) -> None:
+        cache = {
+            "tt2024": {
+                "candidate": {"imdb_id": "tt2024", "title": "Hit 2024", "year": 2024, "original_language": "kn", "kannada_audio_confirmed": True, "ott_providers": ["Prime Video"]},
+                "score": {"approved": True, "reddit_score": 9.2, "mom_fit_score": 9.5, "mood_buckets": ["family_comedy"], "original_language": "kn"},
+            },
+            "tt2025": {
+                "candidate": {"imdb_id": "tt2025", "title": "Hit 2025", "year": 2025, "original_language": "te", "kannada_audio_confirmed": False, "ott_providers": ["Netflix"]},
+                "score": {"approved": True, "reddit_score": 8.5, "mom_fit_score": 8.8, "mood_buckets": ["family_comedy"], "original_language": "te"},
+            },
+            "tt2026": {
+                "candidate": {"imdb_id": "tt2026", "title": "Hit 2026", "year": 2026, "original_language": "ta", "kannada_audio_confirmed": True, "ott_providers": ["Prime Video"]},
+                "score": {"approved": True, "reddit_score": 8.0, "mom_fit_score": 8.2, "mood_buckets": ["family_comedy"], "original_language": "ta"},
+            },
+            "ttbadta": {
+                "candidate": {"imdb_id": "ttbadta", "title": "Bad Tamil No Dub", "year": 2026, "original_language": "ta", "kannada_audio_confirmed": False, "ott_providers": ["ZEE5"]},
+                "score": {"approved": True, "reddit_score": 9.0, "mom_fit_score": 9.0, "mood_buckets": ["family_comedy"], "original_language": "ta"},
+            },
+        }
+        with tempfile.TemporaryDirectory() as td:
+            docs_dir = Path(td)
+            build_static_addon(cache, SETTINGS, {}, docs_dir)
+            recent = json.loads((docs_dir / "catalog" / "movie" / "recent_ott.json").read_text(encoding="utf-8"))["metas"]
+            ids = [m["id"] for m in recent]
+            # Strict decreasing order: 2026 -> 2025 -> 2024, and bad Tamil without Kannada dub excluded!
+            self.assertEqual(ids, ["tt2026", "tt2025", "tt2024"])
+            self.assertNotIn("ttbadta", ids)
 
 
 if __name__ == "__main__":

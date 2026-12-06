@@ -1,22 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt1187043",
-      "type": "movie",
-      "name": "3 Idiots",
-      "poster": "https://images.justwatch.com/poster/115370120/s718/3-idiots.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2009",
-      "imdbRating": "8.4",
-      "genres": [
-        "Hindi",
-        "Comedy",
-        "Drama"
-      ],
-      "description": "★ Reddit: 9.2/10 | Mom Fit: 9.5/10\n🔊 Hindi Audio | 📺 JioHotstar\n💬 An undisputed crowd-pleasing classic. Reddit loves its timeless humor, relatable friendships, and heartwarming emotional beats, making it the ultimate living-room family movie.\n\nRascal. Joker. Dreamer. Genius... You've never met a college student quite like \"Rancho.\" From the moment he arrives at India's most prestigious university, Rancho's outlandish schemes turn the campus upside down—along with the lives of his two newfound best friends. Together, they make life miserable for \"Virus,\" the school’s uptight and heartless dean. But when Rancho catches the eye of the dean's daughter, Virus sets his sights on flunking out the \"3 idiots\" once and for all.",
-      "runtime": "170 min"
-    },
-    {
       "id": "tt21626284",
       "type": "movie",
       "name": "Laapataa Ladies",
@@ -47,6 +31,22 @@
       ],
       "description": "★ Reddit: 9.0/10 | Mom Fit: 9.4/10\n🔊 Hindi • Kannada Audio Available | 📺 JioHotstar\n💬 Universally praised on Indian Reddit as an inspiring, gripping true story. Clean, fast-paced, and deeply uplifting without melodrama, making it an ideal living-room family watch.\n\nBased on the true story of IPS officer Manoj Kumar Sharma, 12th Fail sheds limelight on fearlessly embracing the idea of restarting the academic journey despite the setbacks and challenges and reclaiming one's destiny at a place where millions of students attempt the world's toughest competitive exam: UPSC.",
       "runtime": "147 min"
+    },
+    {
+      "id": "tt1187043",
+      "type": "movie",
+      "name": "3 Idiots",
+      "poster": "https://images.justwatch.com/poster/115370120/s718/3-idiots.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "8.4",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 9.2/10 | Mom Fit: 9.5/10\n🔊 Hindi Audio | 📺 JioHotstar\n💬 An undisputed crowd-pleasing classic. Reddit loves its timeless humor, relatable friendships, and heartwarming emotional beats, making it the ultimate living-room family movie.\n\nRascal. Joker. Dreamer. Genius... You've never met a college student quite like \"Rancho.\" From the moment he arrives at India's most prestigious university, Rancho's outlandish schemes turn the campus upside down—along with the lives of his two newfound best friends. Together, they make life miserable for \"Virus,\" the school’s uptight and heartless dean. But when Rancho catches the eye of the dean's daughter, Virus sets his sights on flunking out the \"3 idiots\" once and for all.",
+      "runtime": "170 min"
     },
     {
       "id": "tt5074352",

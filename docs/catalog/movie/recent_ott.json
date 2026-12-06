@@ -19,21 +19,22 @@
       "runtime": "149 min"
     },
     {
-      "id": "tt37645628",
+      "id": "tt37333137",
       "type": "movie",
-      "name": "Garividi Lakshmi",
-      "poster": "https://images.justwatch.com/poster/358231360/s718/garividi-lakshmi.jpg",
+      "name": "Main Vaapas Aaunga",
+      "poster": "https://images.justwatch.com/poster/346670343/s718/main-vaapas-aaunga.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "8.1",
+      "imdbRating": "7.9",
       "genres": [
-        "Telugu",
+        "Hindi",
+        "Comedy",
         "Drama",
-        "Kids & Family",
-        "Music & Musical"
+        "History",
+        "Mystery & Thriller"
       ],
-      "description": "★ Reddit: 6.8/10 | Mom Fit: 7.8/10\n🔊 Telugu • Kannada Audio Available | 📺 Prime Video\n💬 Reddit buzz is very thin beyond song and cast reveals, so consensus is limited. On paper, this clean folk-singer biopic with Kannada audio looks heartwarming and family-friendly.\n\nThe life of Garividi Lakshmi, a legendary folk singer from Andhra Pradesh who performed Burrakatha and transformed the traditional art form into a movement, winning thousands of hearts with her songs.",
-      "runtime": "150 min"
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 7.8/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Reddit loved this Imtiaz Ali drama, especially Naseeruddin Shah's acting and strong word-of-mouth from parents; emotionally heavy Partition themes.\n\nHaunted by a childhood romance and recollections of love lost during the 1947 Partition of India, 95-year-old Ishar Singh Grewal shares his story with his grandson Nirvair, the past unfolding through memories of migration, longing, and a romance that endures across generations.",
+      "runtime": "167 min"
     },
     {
       "id": "tt37535100",
@@ -89,24 +90,6 @@
       "runtime": "150 min"
     },
     {
-      "id": "tt37333137",
-      "type": "movie",
-      "name": "Main Vaapas Aaunga",
-      "poster": "https://images.justwatch.com/poster/346670343/s718/main-vaapas-aaunga.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.9",
-      "genres": [
-        "Hindi",
-        "Comedy",
-        "Drama",
-        "History",
-        "Mystery & Thriller"
-      ],
-      "description": "★ Reddit: 8.6/10 | Mom Fit: 7.8/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Reddit loved this Imtiaz Ali drama, especially Naseeruddin Shah's acting and strong word-of-mouth from parents; emotionally heavy Partition themes.\n\nHaunted by a childhood romance and recollections of love lost during the 1947 Partition of India, 95-year-old Ishar Singh Grewal shares his story with his grandson Nirvair, the past unfolding through memories of migration, longing, and a romance that endures across generations.",
-      "runtime": "167 min"
-    },
-    {
       "id": "tt41101621",
       "type": "movie",
       "name": "Habeebi",
@@ -120,6 +103,23 @@
         "Romance"
       ],
       "description": "★ Reddit: 7.4/10 | Mom Fit: 7.5/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 SonyLIV\n💬 A heartfelt, poetic romance drama praised by viewers for genuine emotion, good writing, and a refreshing change of pace from loud commercial films.\n\nFollows a boy and girl in a Muslim neighbourhood in southern Tamil Nadu whose romance divides their community.",
+      "runtime": "150 min"
+    },
+    {
+      "id": "tt37645628",
+      "type": "movie",
+      "name": "Garividi Lakshmi",
+      "poster": "https://images.justwatch.com/poster/358231360/s718/garividi-lakshmi.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "genres": [
+        "Telugu",
+        "Drama",
+        "Kids & Family",
+        "Music & Musical"
+      ],
+      "description": "★ Reddit: 6.8/10 | Mom Fit: 7.8/10\n🔊 Telugu • Kannada Audio Available | 📺 Prime Video\n💬 Reddit buzz is very thin beyond song and cast reveals, so consensus is limited. On paper, this clean folk-singer biopic with Kannada audio looks heartwarming and family-friendly.\n\nThe life of Garividi Lakshmi, a legendary folk singer from Andhra Pradesh who performed Burrakatha and transformed the traditional art form into a movement, winning thousands of hearts with her songs.",
       "runtime": "150 min"
     },
     {
@@ -139,6 +139,23 @@
       "runtime": "140 min"
     },
     {
+      "id": "tt32284154",
+      "type": "movie",
+      "name": "Rekhachithram",
+      "poster": "https://images.justwatch.com/poster/323570118/s718/rekhachithram.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.8",
+      "genres": [
+        "Malayalam-Dub",
+        "Crime",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 8.8/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 SonyLIV, Vi Movies & TV, aha\n💬 Praised on Reddit for its clever cold-case screenplay and emotional, nostalgic twists. A gripping, clean mystery thriller with great suspense and zero graphic gore—an ideal watch for Mom.\n\nSuspended cop Vivek Gopinath rejoins after gambling scandal. Tasked with solving 40-year-old murder case with faceless victim, he seeks redemption by cracking the long-unsolved mystery.",
+      "runtime": "147 min"
+    },
+    {
       "id": "tt32080876",
       "type": "movie",
       "name": "Dragon",
@@ -156,21 +173,55 @@
       "runtime": "157 min"
     },
     {
-      "id": "tt32284154",
+      "id": "tt21626284",
       "type": "movie",
-      "name": "Rekhachithram",
-      "poster": "https://images.justwatch.com/poster/323570118/s718/rekhachithram.jpg",
+      "name": "Laapataa Ladies",
+      "poster": "https://images.justwatch.com/poster/322129290/s718/laapataa-ladies.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.8",
+      "releaseInfo": "2024",
+      "imdbRating": "8.3",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.8/10 | Mom Fit: 9.5/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Universally praised on Indian film subreddits for its effortless humor, lovable performances, and sweet message. Completely clean, uplifting, and an ideal living-room watch for Mom.\n\nThe misadventures of two young brides who get lost from the same train. From mistaken identities to laugh-out-aloud escapades, the ensuing chaos guarantees laughter galore and heartwarming moments.",
+      "runtime": "122 min"
+    },
+    {
+      "id": "tt15980138",
+      "type": "movie",
+      "name": "Kishkindha Kaandam",
+      "poster": "https://images.justwatch.com/poster/320694224/s718/kishkkindha-kandam.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.0",
       "genres": [
         "Malayalam-Dub",
-        "Crime",
+        "Action & Adventure",
         "Drama",
         "Mystery & Thriller"
       ],
-      "description": "★ Reddit: 8.2/10 | Mom Fit: 8.8/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 SonyLIV, Vi Movies & TV, aha\n💬 Praised on Reddit for its clever cold-case screenplay and emotional, nostalgic twists. A gripping, clean mystery thriller with great suspense and zero graphic gore—an ideal watch for Mom.\n\nSuspended cop Vivek Gopinath rejoins after gambling scandal. Tasked with solving 40-year-old murder case with faceless victim, he seeks redemption by cracking the long-unsolved mystery.",
-      "runtime": "147 min"
+      "description": "★ Reddit: 8.7/10 | Mom Fit: 8.9/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 JioHotstar, Vi Movies & TV\n💬 A huge Reddit favorite praised for its brilliant, tight writing and haunting mystery. It delivers suspense and emotional depth without any vulgarity or cheap jump scares.\n\nStrange events unfold in a monkey-inhabited village, prompting a newlywed pair and forest officials to embark on a mission to uncover the root cause of the peculiar disturbances.",
+      "runtime": "133 min"
+    },
+    {
+      "id": "tt26458038",
+      "type": "movie",
+      "name": "Manjummel Boys",
+      "poster": "https://images.justwatch.com/poster/316584087/s718/manjummel-boys.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.2",
+      "genres": [
+        "Malayalam-Dub",
+        "Action & Adventure",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.7/10 | Mom Fit: 8.8/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 JioHotstar\n💬 Huge Malayalam crowd-pleaser praised for edge-of-the-seat suspense and genuine friendship. Based on a true cave rescue, it delivers thrilling tension with zero vulgarity or gore.\n\nA group of friends get into a daring rescue mission to save their friend from Guna Caves, a perilously deep pit from where nobody has ever been brought back.",
+      "runtime": "135 min"
     }
   ]
 }

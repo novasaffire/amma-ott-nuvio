@@ -1,21 +1,21 @@
 {
   "metas": [
     {
-      "id": "tt9006564",
+      "id": "tt32284154",
       "type": "movie",
-      "name": "2018 - Everyone Is a Hero",
-      "poster": "https://images.justwatch.com/poster/305267760/s718/2018-2023.jpg",
+      "name": "Rekhachithram",
+      "poster": "https://images.justwatch.com/poster/323570118/s718/rekhachithram.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "8.3",
+      "releaseInfo": "2025",
+      "imdbRating": "7.8",
       "genres": [
         "Malayalam-Dub",
-        "Action & Adventure",
+        "Crime",
         "Drama",
         "Mystery & Thriller"
       ],
-      "description": "★ Reddit: 8.4/10 | Mom Fit: 9.0/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 SonyLIV, Vi Movies & TV\n💬 Reddit praised 2018 as an emotionally stirring, edge-of-the-seat survival thriller that celebrates real human resilience. A gripping, clean family watch that Mom will love.\n\nA disaster film set during the 2018 Kerala Floods where people from all walks of life faced catastrophic consequences and put in collective efforts to survive the calamity.",
-      "runtime": "150 min"
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 8.8/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 SonyLIV, Vi Movies & TV, aha\n💬 Praised on Reddit for its clever cold-case screenplay and emotional, nostalgic twists. A gripping, clean mystery thriller with great suspense and zero graphic gore—an ideal watch for Mom.\n\nSuspended cop Vivek Gopinath rejoins after gambling scandal. Tasked with solving 40-year-old murder case with faceless victim, he seeks redemption by cracking the long-unsolved mystery.",
+      "runtime": "147 min"
     },
     {
       "id": "tt15980138",
@@ -52,21 +52,21 @@
       "runtime": "135 min"
     },
     {
-      "id": "tt32284154",
+      "id": "tt9006564",
       "type": "movie",
-      "name": "Rekhachithram",
-      "poster": "https://images.justwatch.com/poster/323570118/s718/rekhachithram.jpg",
+      "name": "2018 - Everyone Is a Hero",
+      "poster": "https://images.justwatch.com/poster/305267760/s718/2018-2023.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.8",
+      "releaseInfo": "2023",
+      "imdbRating": "8.3",
       "genres": [
         "Malayalam-Dub",
-        "Crime",
+        "Action & Adventure",
         "Drama",
         "Mystery & Thriller"
       ],
-      "description": "★ Reddit: 8.2/10 | Mom Fit: 8.8/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 SonyLIV, Vi Movies & TV, aha\n💬 Praised on Reddit for its clever cold-case screenplay and emotional, nostalgic twists. A gripping, clean mystery thriller with great suspense and zero graphic gore—an ideal watch for Mom.\n\nSuspended cop Vivek Gopinath rejoins after gambling scandal. Tasked with solving 40-year-old murder case with faceless victim, he seeks redemption by cracking the long-unsolved mystery.",
-      "runtime": "147 min"
+      "description": "★ Reddit: 8.4/10 | Mom Fit: 9.0/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 SonyLIV, Vi Movies & TV\n💬 Reddit praised 2018 as an emotionally stirring, edge-of-the-seat survival thriller that celebrates real human resilience. A gripping, clean family watch that Mom will love.\n\nA disaster film set during the 2018 Kerala Floods where people from all walks of life faced catastrophic consequences and put in collective efforts to survive the calamity.",
+      "runtime": "150 min"
     },
     {
       "id": "tt35254624",

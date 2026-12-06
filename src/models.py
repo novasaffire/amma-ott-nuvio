@@ -54,6 +54,8 @@ class RedditThread:
     selftext: str = ""
     top_comments: list[dict[str, Any]] = field(default_factory=list)
     source: str = "pullpush"
+    is_official_megathread: bool = False
+    flair: str = ""
 
     def to_dict(self) -> dict[str, Any]:
         return asdict(self)

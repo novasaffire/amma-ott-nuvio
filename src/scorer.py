@@ -7,6 +7,7 @@ import json
 import logging
 import os
 import re
+import time
 from typing import Any, Literal, Optional
 
 from pydantic import BaseModel, Field
@@ -81,15 +82,15 @@ MOM'S EXACT TASTE PROFILE:
   2. Gripping thrillers, mysteries, and smart crime dramas (high suspense, great twists)
   3. Romance and emotional dramas that feel satisfying (not bleak/hopeless)
   4. Horror / supernatural / horror-comedy (fun/spooky is great, graphic torture/gore is NOT)
-  5. Action / mass entertainers ONLY IF they also have comedy, charm, heart, and entertainment value — NOT non-stop mindless fighting!
+  5. Action / mass entertainers that ALSO have genuine comedy, charm, swagger, family moments, or an engaging story (e.g. Jailer, Jailer 2, Doctor, Aavesham, RRR, Stree 2) — NOT bleak gore-fests or mindless non-stop fighting!
 - STRICT DEALBREAKERS (set the corresponding boolean flag to true):
-  1. Heavy gore, extreme violence, graphic brutality (e.g. Animal, Marco, Kill, Salaar-level relentless bloodshed)
+  1. Heavy gore, extreme violence, graphic brutality, or harrowing torture (e.g. Animal, Marco, Kill, Salaar-level relentless bloodshed, or brutal custodial torture). Note: Do NOT flag fun U/A commercial action-comedy mass entertainers (like Nelson's Jailer/Jailer 2/Doctor) as heavy gore just for stylized masala fights if Reddit viewers highlight comedy and entertainment value!
   2. Explicit sexual scenes, crude vulgarity, or awkward adult content for living-room family TV
   3. Very slow-paced, bleak, depressing, or dry art-house films
   4. Mindless action-only flicks that are just endless fighting with weak comedy/story
 
 SCORING RULES:
-- Prioritize honest REDDIT audience consensus (from the provided Reddit threads/comments) over inflated Day-1 IMDb hype or snobbish critic reviews.
+- Prioritize honest REDDIT audience consensus (especially from the provided OFFICIAL MAIN REVIEW MEGATHREAD on the movie's primary subreddit) over inflated Day-1 IMDb hype or snobbish critic reviews.
 - Be honest and selective: mediocre or mixed-reception movies should get reddit_score <= 6.3. Truly beloved crowd-pleasers deserve 7.8-9.5.
 - Always identify the TRUE original_language of the movie (`kn`, `te`, `hi`, `ml`, `ta`, or `other`).
 - Pick 1-2 mood_buckets strictly from: `family_comedy`, `thrillers_mysteries`, `fun_action_horror`.
@@ -119,16 +120,22 @@ def _format_evidence(candidate: MovieCandidate, threads: list[RedditThread]) -> 
             "If you know the genuine Reddit audience reception for this Indian film (especially on r/ChitraLoka, r/tollywood, r/MalayalamMovies, r/kollywood, r/bollywood, r/IndianOTTbestof), evaluate conservatively and set confidence='low' or 'medium'. If unsure or obscure, score conservatively."
         )
     else:
-        lines.append(f"REDDIT EVIDENCE ({len(threads)} threads):")
+        per_thread_limit = 20 if len(threads) == 1 else 12
+        lines.append(f"REDDIT EVIDENCE ({len(threads)} thread{'s' if len(threads) != 1 else ''}):")
         for idx, t in enumerate(threads, 1):
+            header_tag = (
+                "OFFICIAL MAIN REVIEW MEGATHREAD"
+                if t.is_official_megathread
+                else f"Thread {idx}"
+            )
             lines.append(
-                f"\n--- Thread {idx}: r/{t.subreddit} | score={t.score}, comments={t.num_comments} ---"
+                f"\n--- {header_tag}: r/{t.subreddit} | score={t.score}, comments={t.num_comments} ---"
             )
             lines.append(f"Title: {t.title}")
             if t.selftext:
                 lines.append(f"Post text: {t.selftext[:400]}")
-            for c in t.top_comments[:10]:
-                lines.append(f"  [+{c.get('score', 0)}] {c.get('body', '')[:320]}")
+            for c in t.top_comments[:per_thread_limit]:
+                lines.append(f"  [+{c.get('score', 0)}] {c.get('body', '')[:420]}")
 
     return "\n".join(lines)
 
@@ -148,16 +155,21 @@ def _apply_guardrails(
     )
     min_ent = float(scfg.get("min_entertainment_score", 6.8))
     min_fit = float(scfg.get("min_mom_fit_score", 7.0))
+    allowed_langs = set(settings["languages"]["allowed_original_languages"])
 
-    # Update candidate's original language when Gemini confirms it (or when unknown/guessed)
+    # Update candidate's original language when unknown/non-authoritative, or when Gemini confirms
+    # a non-Indian ('other') film; keep verified authoritative ground truth (Netflix/TMDB/script/seed) intact.
     confirmed_lang = normalize_lang(raw.original_language) or raw.original_language
-    if confirmed_lang in {"kn", "te", "hi", "ml", "ta", "other"} and (
-        scored_with.startswith("gemini")
-        or not candidate.original_language
-        or not candidate.original_language_authoritative
-    ):
-        candidate.original_language = confirmed_lang
-    if confirmed_lang == "kn":
+    if confirmed_lang in {"kn", "te", "hi", "ml", "ta", "other"}:
+        if (
+            not candidate.original_language
+            or not candidate.original_language_authoritative
+            or (scored_with.startswith("gemini") and confirmed_lang == "other")
+        ):
+            candidate.original_language = confirmed_lang
+
+    effective_lang = candidate.original_language or confirmed_lang
+    if effective_lang == "kn":
         candidate.kannada_audio_confirmed = True
         if not candidate.kannada_audio_source:
             candidate.kannada_audio_source = "Original Kannada"
@@ -165,8 +177,7 @@ def _apply_guardrails(
     reject_reasons: list[str] = []
 
     # 1. Re-enforce Mom's strict audio & language eligibility rule!
-    effective_lang = candidate.original_language or confirmed_lang
-    if effective_lang not in set(settings["languages"]["allowed_original_languages"]):
+    if effective_lang not in allowed_langs:
         reject_reasons.append(f"Language '{effective_lang}' not in target 5 Indian languages")
     else:
         candidate.original_language = effective_lang
@@ -287,25 +298,29 @@ def heuristic_score(
     if threads:
         sentiment_delta = max(-1.5, min(1.5, (pos - neg * 1.4) * 0.25))
         reddit_score = max(3.0, min(9.5, base * 0.6 + 2.8 + sentiment_delta))
-        confidence = "medium" if len(threads) >= 2 else "low"
+        has_strong_main = any(t.is_official_megathread and len(t.top_comments) >= 5 for t in threads)
+        confidence = "medium" if (has_strong_main or len(threads) >= 2) else "low"
     else:
         reddit_score = min(8.2, base) if candidate.is_evergreen_seed else max(5.5, base - 0.6)
         confidence = "medium" if candidate.is_evergreen_seed else "low"
 
     genres_l = {g.lower() for g in candidate.genres}
     buckets: list[str] = []
-    if genres_l & {"comedy", "family", "romance", "drama"}:
+    if genres_l & {"comedy", "family", "kids & family", "romance", "drama"}:
         buckets.append("family_comedy")
     if genres_l & {"thriller", "mystery", "crime", "mystery & thriller"}:
         buckets.append("thrillers_mysteries")
-    if genres_l & {"action", "action & adventure", "horror", "fantasy", "sci-fi"}:
+    if genres_l & {"horror", "fantasy", "sci-fi", "science-fiction"} or (
+        (genres_l & {"action", "action & adventure"})
+        and not (genres_l & {"romance"} and "comedy" not in genres_l)
+    ):
         buckets.append("fun_action_horror")
     if not buckets:
         buckets = ["family_comedy"]
 
     is_mindless = (
         ("action" in genres_l or "action & adventure" in genres_l)
-        and not (genres_l & {"comedy", "drama", "family", "mystery", "thriller"})
+        and not (genres_l & {"comedy", "drama", "family", "mystery", "thriller", "crime", "mystery & thriller", "romance"})
         and "comedy" not in corpus
     )
 
@@ -315,7 +330,7 @@ def heuristic_score(
     sub_names = sorted({f"r/{t.subreddit}" for t in threads})
     if threads:
         verdict = (
-            f"Discussed on {', '.join(sub_names[:2])} ({len(threads)} threads): "
+            f"Discussed on {', '.join(sub_names[:2])} ({len(threads)} thread{'s' if len(threads) != 1 else ''}): "
             f"{'positive audience buzz' if pos >= neg else 'mixed audience reactions'}."
         )
     else:
@@ -368,6 +383,7 @@ class MovieScorer:
         self.batch_size = max(1, int(settings["scoring"].get("gemini_batch_size", 5)))
         self.thinking_level = str(settings["scoring"].get("gemini_thinking_level", "HIGH")).upper()
         self._consecutive_unavailable: dict[str, int] = {}
+        self._exhausted_models: set[str] = set()
         self._no_thinking_models: set[str] = set()
         self.use_search_fallback = bool(settings["scoring"].get("use_gemini_search_fallback", False))
         self._search_grounding_blocked = False
@@ -388,6 +404,9 @@ class MovieScorer:
                 log.warning("Could not initialize google-genai client (%s); using heuristic fallback", exc)
         elif use_llm:
             log.warning("GEMINI_API_KEY not set — running with heuristic Reddit scorer")
+
+    def _active_models(self) -> list[str]:
+        return [m for m in self.models if m not in self._exhausted_models]
 
     def _build_config(self, schema: Any, model: str, *, include_thinking: bool = True) -> Any:
         from google.genai import types
@@ -427,24 +446,39 @@ class MovieScorer:
             return None
         return schema.model_validate_json(resp.text)
 
-    def _handle_model_error(self, model: str, label: str, exc: Exception) -> None:
+    def _handle_model_error(self, model: str, label: str, exc: Exception) -> bool:
+        """Record model error; return True if it was a service/quota outage (429/503/404)."""
         msg = str(exc)
         msg_l = msg.lower()
         log.warning("Gemini model '%s' failed for %s (%s); trying next fallback", model, label, msg[:150])
 
-        # Permanently drop model for the rest of THIS run if daily free-tier RPD quota is exhausted
+        # Permanently drop model for the rest of THIS run if daily free-tier RPD quota is exhausted or 404
         if any(k in msg_l for k in ("per day limit", "requests per day", "not found", "404")):
+            self._exhausted_models.add(model)
             if model in self.models and len(self.models) > 1:
                 self.models.remove(model)
-                log.info("Removing exhausted/unavailable model '%s' for rest of run; remaining=%s", model, self.models)
-            return
+            log.info(
+                "Removing exhausted/unavailable model '%s' for rest of run; remaining=%s",
+                model,
+                self._active_models(),
+            )
+            return True
 
         if any(code in msg for code in ("503", "429", "UNAVAILABLE", "RESOURCE_EXHAUSTED")):
             count = self._consecutive_unavailable.get(model, 0) + 1
             self._consecutive_unavailable[model] = count
+            # Brief pause on per-minute 429 spikes so fallback or next batch succeeds cleanly
+            if "429" in msg or "RESOURCE_EXHAUSTED" in msg:
+                m_wait = re.search(r"retry\s+in\s+(\d+(?:\.\d+)?)s", msg_l)
+                wait_sec = min(10.0, float(m_wait.group(1))) if m_wait else 3.0
+                if self.client is not None:
+                    time.sleep(wait_sec)
             if count >= 2 and len(self.models) > 1 and self.models[0] == model:
                 self.models.append(self.models.pop(0))
                 log.info("Demoting overloaded model '%s' for rest of run; using '%s' first", model, self.models[0])
+            return True
+
+        return False
 
     def _call_gemini_structured(self, prompt: str, model: str) -> Optional[GeminiReviewOutput]:
         return self._generate_with_schema(prompt, model, GeminiReviewOutput)
@@ -490,6 +524,10 @@ class MovieScorer:
         if not self.client or len(items) == 1:
             return {c.imdb_id: self.score(c, t) for c, t in items}
 
+        active = self._active_models()
+        if not active:
+            return {c.imdb_id: heuristic_score(c, t, self.settings, self.overrides) for c, t in items}
+
         sections = []
         for idx, (cand, threads) in enumerate(items, 1):
             sections.append(f"=== MOVIE #{idx} ===\n{_format_evidence(cand, threads)}")
@@ -502,14 +540,18 @@ class MovieScorer:
         by_id = {c.imdb_id: (c, t) for c, t in items}
         results: dict[str, MomScore] = {}
         titles_label = f"batch[{len(items)}: {items[0][0].title}, ...]"
+        all_service_errors = True
+        batch_succeeded = False
 
-        for model in list(self.models):
+        for model in active:
             try:
                 batch_out: Optional[GeminiBatchOutput] = self._generate_with_schema(
                     batch_prompt, model, GeminiBatchOutput
                 )
                 if batch_out and batch_out.reviews:
                     self._consecutive_unavailable[model] = 0
+                    batch_succeeded = True
+                    all_service_errors = False
                     for rev in batch_out.reviews:
                         if rev.imdb_id in by_id and rev.imdb_id not in results:
                             cand, threads = by_id[rev.imdb_id]
@@ -522,13 +564,20 @@ class MovieScorer:
                                 scored_with=f"gemini:{model}",
                             )
                     break
+                all_service_errors = False
             except Exception as exc:
-                self._handle_model_error(model, titles_label, exc)
+                is_service_err = self._handle_model_error(model, titles_label, exc)
+                if not is_service_err:
+                    all_service_errors = False
 
-        # Backfill any movie missed by the batch response individually (or heuristically)
+        # If ALL models failed due to a service/quota outage (429/503/RPD), avoid hammering them 5x more;
+        # otherwise backfill any individual movies omitted from a partial batch response.
         for cand, threads in items:
             if cand.imdb_id not in results:
-                results[cand.imdb_id] = self.score(cand, threads)
+                if not batch_succeeded and all_service_errors:
+                    results[cand.imdb_id] = heuristic_score(cand, threads, self.settings, self.overrides)
+                else:
+                    results[cand.imdb_id] = self.score(cand, threads)
 
         return results
 
@@ -536,12 +585,16 @@ class MovieScorer:
         if not self.client:
             return heuristic_score(candidate, threads, self.settings, self.overrides)
 
+        active = self._active_models()
+        if not active:
+            return heuristic_score(candidate, threads, self.settings, self.overrides)
+
         prompt = _format_evidence(candidate, threads)
 
         # Optional Google Search grounding for brand-new releases with 0 scraped threads
-        if not threads and self.use_search_fallback and not self._search_grounding_blocked and self.models:
+        if not threads and self.use_search_fallback and not self._search_grounding_blocked and active:
             try:
-                raw = self._call_gemini_with_search(candidate, prompt, self.models[0])
+                raw = self._call_gemini_with_search(candidate, prompt, active[0])
                 if raw:
                     return _apply_guardrails(
                         candidate,
@@ -549,7 +602,7 @@ class MovieScorer:
                         self.settings,
                         self.overrides,
                         threads,
-                        scored_with=f"gemini-search:{self.models[0]}",
+                        scored_with=f"gemini-search:{active[0]}",
                     )
             except Exception as exc:
                 msg = str(exc).lower()
@@ -560,7 +613,7 @@ class MovieScorer:
                     log.debug("Gemini search fallback failed for %s: %s", candidate.title, exc)
 
         # Primary structured Gemini call with automatic free-tier model fallback chain
-        for model in list(self.models):
+        for model in active:
             try:
                 raw = self._call_gemini_structured(prompt, model)
                 if raw:
