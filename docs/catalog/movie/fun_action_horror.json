@@ -1,21 +1,53 @@
 {
   "metas": [
     {
-      "id": "tt7466810",
+      "id": "tt7392212",
       "type": "movie",
-      "name": "777 Charlie",
-      "poster": "https://images.justwatch.com/poster/191702659/s718/777-charlie.jpg",
+      "name": "Rangasthalam",
+      "poster": "https://images.justwatch.com/poster/135920591/s718/rangasthalam.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.2",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.7/10 | Mom Fit: 8.5/10\n🔊 Telugu • Kannada Audio Available | 📺 Amazon Prime Video, Goldmines Play, JioHotstar\n💬 Widely praised as Ram Charan's career-best performance. A rich 1980s village drama packed with charm, emotional brotherly bonds, foot-tapping music, and a gripping mystery twist.\n\nChitti Babu begins to suspect his elder brother's life is in danger after they team up to lock horns with their village president and overthrow his unlawful 30 year old regime.",
+      "runtime": "179 min"
+    },
+    {
+      "id": "tt4432480",
+      "type": "movie",
+      "name": "RangiTaranga",
+      "poster": "https://images.justwatch.com/poster/142170339/s718/rangitaranga.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.1",
+      "genres": [
+        "Kannada",
+        "Horror",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 8.3/10\n🔊 Kannada Original | 📺 Sun Nxt\n💬 A landmark Kannada mystery thriller praised for its eerie coastal folklore, fantastic music, and gripping twists. Clean, suspenseful, and perfect for moms who love a good whodunit.\n\nMysterious events begin to unfold after a reclusive novelist and his wife move back to her ancestral village, followed by a journalist.",
+      "runtime": "149 min"
+    },
+    {
+      "id": "tt15327088",
+      "type": "movie",
+      "name": "Kantara",
+      "poster": "https://images.justwatch.com/poster/312426388/s718/kantara.jpg",
       "posterShape": "poster",
       "releaseInfo": "2022",
-      "imdbRating": "8.6",
+      "imdbRating": "8.1",
       "genres": [
         "Kannada",
         "Action & Adventure",
-        "Comedy",
-        "Drama"
+        "Drama",
+        "Mystery & Thriller"
       ],
-      "description": "★ Reddit: 8.2/10 | Mom Fit: 8.2/10\n🔊 Kannada Original | 📺 Amazon Prime Video, JioHotstar, VI movies and tv\n💬 Curated Indian OTT pick (add GEMINI_API_KEY for full AI Reddit review summaries).\n\nDharma is stuck in a rut with his negative and lonely lifestyle and spends each day in the comfort of his loneliness. A pup named Charlie who is naughty and energetic which is a complete contrast with the Dharma’s character enters his life and gives him a new perspective towards it.",
-      "runtime": "166 min"
+      "description": "★ Reddit: 8.3/10 | Mom Fit: 8.0/10\n🔊 Kannada Original | 📺 Amazon Prime Video, Netflix\n💬 A phenomenal folklore thriller that blew Indian Reddit away. Blends coastal folklore, mother-son emotion, and an electrifying divine climax that will keep Mom spellbound.\n\nShiva, a tribal vagabond lives with his mother in hamlet, stays away from the traditional Daivaradhane and Bhoota Kola legacy due to an unforgettable childhood incident. He is happy loafing around with his friends and doing petty jobs for his landlord. When Forest officer Murali enters the scene, it gives a fresh dimension to the man-vs-nature fight. Can Shiva save the forest from Murali? Or is Murali just a dummy bait cast by bigger fish?",
+      "runtime": "147 min"
     },
     {
       "id": "tt20850406",
@@ -34,23 +66,6 @@
       ],
       "description": "★ Reddit: 7.9/10 | Mom Fit: 7.9/10\n🔊 Telugu • Kannada Audio Available | 📺 Amazon MX Player, Amazon Prime Video, Amazon Prime Video Free\n💬 Discussed on r/tollywood (1 threads): positive audience buzz.\n\nAfreen, a rebellious Pakistani student sets ablaze the car of an Indian in London. Angered Afreen returns to Pakistan to ask for money from her grandfather that she has to pay in a month's time as damages. However, she gets to know that he is no more and the only thing he has left for her is a letter-delivering task, written by Ram to Sita. As Afreen sets out to find Ram, there begins her journey of discovering the secret behind the 20-year-old letter.",
       "runtime": "158 min"
-    },
-    {
-      "id": "tt38721131",
-      "type": "movie",
-      "name": "Athiradi",
-      "poster": "https://images.justwatch.com/poster/346550703/s718/athiradi.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "genres": [
-        "Malayalam-Dub",
-        "Action & Adventure",
-        "Comedy",
-        "Drama"
-      ],
-      "description": "★ Reddit: 7.1/10 | Mom Fit: 7.1/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 Sony Liv, SonyLIV, Sonyliv\n💬 Discussed on r/MalayalamMovies (1 threads): positive audience buzz.\n\nEnergetic student Samkutty revives a banned college festival, igniting a fierce rivalry that transforms celebration into chaos.",
-      "runtime": "156 min"
     }
   ]
 }

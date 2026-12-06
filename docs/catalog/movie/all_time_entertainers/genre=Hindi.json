@@ -1,22 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt1187043",
-      "type": "movie",
-      "name": "3 Idiots",
-      "poster": "https://images.justwatch.com/poster/115370120/s718/3-idiots.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2009",
-      "imdbRating": "8.4",
-      "genres": [
-        "Hindi",
-        "Comedy",
-        "Drama"
-      ],
-      "description": "★ Reddit: 8.2/10 | Mom Fit: 8.2/10\n🔊 Hindi Audio | 📺 JioHotstar\n💬 Curated Indian OTT pick (add GEMINI_API_KEY for full AI Reddit review summaries).\n\nRascal. Joker. Dreamer. Genius... You've never met a college student quite like \"Rancho.\" From the moment he arrives at India's most prestigious university, Rancho's outlandish schemes turn the campus upside down—along with the lives of his two newfound best friends. Together, they make life miserable for \"Virus,\" the school’s uptight and heartless dean. But when Rancho catches the eye of the dean's daughter, Virus sets his sights on flunking out the \"3 idiots\" once and for all.",
-      "runtime": "170 min"
-    },
-    {
       "id": "tt23849204",
       "type": "movie",
       "name": "12th Fail",
@@ -28,25 +12,25 @@
         "Hindi",
         "Drama"
       ],
-      "description": "★ Reddit: 8.2/10 | Mom Fit: 8.2/10\n🔊 Hindi • Kannada Audio Available | 📺 JioHotstar\n💬 Curated Indian OTT pick (add GEMINI_API_KEY for full AI Reddit review summaries).\n\nBased on the true story of IPS officer Manoj Kumar Sharma, 12th Fail sheds limelight on fearlessly embracing the idea of restarting the academic journey despite the setbacks and challenges and reclaiming one's destiny at a place where millions of students attempt the world's toughest competitive exam: UPSC.",
+      "description": "★ Reddit: 9.2/10 | Mom Fit: 9.8/10\n🔊 Hindi • Kannada Audio Available | 📺 JioHotstar\n💬 Universally cherished across Indian Reddit. An honest, deeply inspiring story of grit and romance that will move Mom to tears and leave her smiling.\n\nBased on the true story of IPS officer Manoj Kumar Sharma, 12th Fail sheds limelight on fearlessly embracing the idea of restarting the academic journey despite the setbacks and challenges and reclaiming one's destiny at a place where millions of students attempt the world's toughest competitive exam: UPSC.",
       "runtime": "147 min"
     },
     {
-      "id": "tt32284154",
+      "id": "tt8108198",
       "type": "movie",
-      "name": "Rekhachithram",
-      "poster": "https://images.justwatch.com/poster/323570118/s718/rekhachithram.jpg",
+      "name": "Andhadhun",
+      "poster": "https://images.justwatch.com/poster/300686552/s718/andhadhun.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.8",
+      "releaseInfo": "2018",
+      "imdbRating": "8.2",
       "genres": [
         "Hindi",
+        "Comedy",
         "Crime",
-        "Drama",
         "Mystery & Thriller"
       ],
-      "description": "★ Reddit: 7.8/10 | Mom Fit: 7.8/10\n🔊 Hindi • Kannada Audio Available | 📺 Sony Liv, SonyLIV, Sonyliv\n💬 Curated Indian OTT pick (add GEMINI_API_KEY for full AI Reddit review summaries).\n\nSuspended cop Vivek Gopinath rejoins after gambling scandal. Tasked with solving 40-year-old murder case with faceless victim, he seeks redemption by cracking the long-unsolved mystery.",
-      "runtime": "147 min"
+      "description": "★ Reddit: 9.0/10 | Mom Fit: 8.8/10\n🔊 Hindi Audio | 📺 Amazon Prime Video, JioHotstar\n💬 Universally hailed on Reddit as one of Bollywood's sharpest thrillers. Packed with wicked twists, tense situations, and dark humor that will keep Mom glued to the screen.\n\nA series of mysterious events changes the life of a blind pianist who now must report a crime that was actually never witnessed by him.",
+      "runtime": "139 min"
     }
   ]
 }

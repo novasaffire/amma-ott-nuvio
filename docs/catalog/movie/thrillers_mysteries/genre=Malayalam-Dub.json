@@ -1,6 +1,23 @@
 {
   "metas": [
     {
+      "id": "tt32284154",
+      "type": "movie",
+      "name": "Rekhachithram",
+      "poster": "https://images.justwatch.com/poster/323570118/s718/rekhachithram.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.8",
+      "genres": [
+        "Malayalam-Dub",
+        "Crime",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 8.8/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 Sony Liv, SonyLIV, Sonyliv\n💬 Praised on Reddit for its clever cold-case screenplay and emotional, nostalgic twists. A gripping, clean mystery thriller with great suspense and zero graphic gore—an ideal watch for Mom.\n\nSuspended cop Vivek Gopinath rejoins after gambling scandal. Tasked with solving 40-year-old murder case with faceless victim, he seeks redemption by cracking the long-unsolved mystery.",
+      "runtime": "147 min"
+    },
+    {
       "id": "tt26458038",
       "type": "movie",
       "name": "Manjummel Boys",
@@ -14,7 +31,7 @@
         "Drama",
         "Mystery & Thriller"
       ],
-      "description": "★ Reddit: 8.2/10 | Mom Fit: 8.2/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 JioHotstar\n💬 Curated Indian OTT pick (add GEMINI_API_KEY for full AI Reddit review summaries).\n\nA group of friends get into a daring rescue mission to save their friend from Guna Caves, a perilously deep pit from where nobody has ever been brought back.",
+      "description": "★ Reddit: 8.7/10 | Mom Fit: 8.5/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 JioHotstar\n💬 A universally praised, nail-biting survival thriller with huge emotional payoff. Reddit loved its grounded friendship and edge-of-the-seat tension without cheap melodrama.\n\nA group of friends get into a daring rescue mission to save their friend from Guna Caves, a perilously deep pit from where nobody has ever been brought back.",
       "runtime": "135 min"
     },
     {

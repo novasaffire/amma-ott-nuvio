@@ -1,23 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt26458038",
-      "type": "movie",
-      "name": "Manjummel Boys",
-      "poster": "https://images.justwatch.com/poster/316584087/s718/manjummel-boys.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "8.2",
-      "genres": [
-        "Malayalam-Dub",
-        "Action & Adventure",
-        "Drama",
-        "Mystery & Thriller"
-      ],
-      "description": "★ Reddit: 8.2/10 | Mom Fit: 8.2/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 JioHotstar\n💬 Curated Indian OTT pick (add GEMINI_API_KEY for full AI Reddit review summaries).\n\nA group of friends get into a daring rescue mission to save their friend from Guna Caves, a perilously deep pit from where nobody has ever been brought back.",
-      "runtime": "135 min"
-    },
-    {
       "id": "tt9006564",
       "type": "movie",
       "name": "2018 - Everyone Is a Hero",
@@ -33,23 +16,6 @@
       ],
       "description": "★ Reddit: 8.2/10 | Mom Fit: 8.2/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 Sony Liv, Sonyliv, VI movies and tv\n💬 Curated Indian OTT pick (add GEMINI_API_KEY for full AI Reddit review summaries).\n\nA disaster film set during the 2018 Kerala Floods where people from all walks of life faced catastrophic consequences and put in collective efforts to survive the calamity.",
       "runtime": "150 min"
-    },
-    {
-      "id": "tt38721131",
-      "type": "movie",
-      "name": "Athiradi",
-      "poster": "https://images.justwatch.com/poster/346550703/s718/athiradi.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "genres": [
-        "Malayalam-Dub",
-        "Action & Adventure",
-        "Comedy",
-        "Drama"
-      ],
-      "description": "★ Reddit: 7.1/10 | Mom Fit: 7.1/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 Sony Liv, SonyLIV, Sonyliv\n💬 Discussed on r/MalayalamMovies (1 threads): positive audience buzz.\n\nEnergetic student Samkutty revives a banned college festival, igniting a fierce rivalry that transforms celebration into chaos.",
-      "runtime": "156 min"
     }
   ]
 }

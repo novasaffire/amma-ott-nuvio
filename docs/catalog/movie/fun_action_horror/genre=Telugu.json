@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt7392212",
+      "type": "movie",
+      "name": "Rangasthalam",
+      "poster": "https://images.justwatch.com/poster/135920591/s718/rangasthalam.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.2",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.7/10 | Mom Fit: 8.5/10\n🔊 Telugu • Kannada Audio Available | 📺 Amazon Prime Video, Goldmines Play, JioHotstar\n💬 Widely praised as Ram Charan's career-best performance. A rich 1980s village drama packed with charm, emotional brotherly bonds, foot-tapping music, and a gripping mystery twist.\n\nChitti Babu begins to suspect his elder brother's life is in danger after they team up to lock horns with their village president and overthrow his unlawful 30 year old regime.",
+      "runtime": "179 min"
+    },
+    {
       "id": "tt20850406",
       "type": "movie",
       "name": "Sita Ramam",

@@ -18,8 +18,6 @@
       "id": "recent_ott",
       "name": "New on OTT • Reddit Approved",
       "genres": [
-        "Telugu",
-        "Hindi",
         "Malayalam-Dub",
         "Tamil-Dub"
       ],
@@ -28,8 +26,6 @@
           "name": "genre",
           "isRequired": false,
           "options": [
-            "Telugu",
-            "Hindi",
             "Malayalam-Dub",
             "Tamil-Dub"
           ]
@@ -44,8 +40,7 @@
         "Kannada",
         "Telugu",
         "Hindi",
-        "Malayalam-Dub",
-        "Tamil-Dub"
+        "Malayalam-Dub"
       ],
       "extra": [
         {
@@ -55,8 +50,7 @@
             "Kannada",
             "Telugu",
             "Hindi",
-            "Malayalam-Dub",
-            "Tamil-Dub"
+            "Malayalam-Dub"
           ]
         }
       ]
@@ -92,9 +86,9 @@
       "name": "Gripping Thrillers & Mysteries",
       "genres": [
         "Kannada",
+        "Telugu",
         "Hindi",
-        "Malayalam-Dub",
-        "Tamil-Dub"
+        "Malayalam-Dub"
       ],
       "extra": [
         {
@@ -102,9 +96,9 @@
           "isRequired": false,
           "options": [
             "Kannada",
+            "Telugu",
             "Hindi",
-            "Malayalam-Dub",
-            "Tamil-Dub"
+            "Malayalam-Dub"
           ]
         }
       ]
@@ -115,8 +109,7 @@
       "name": "Fun Action, Mass & Supernatural",
       "genres": [
         "Kannada",
-        "Telugu",
-        "Malayalam-Dub"
+        "Telugu"
       ],
       "extra": [
         {
@@ -124,8 +117,7 @@
           "isRequired": false,
           "options": [
             "Kannada",
-            "Telugu",
-            "Malayalam-Dub"
+            "Telugu"
           ]
         }
       ]
