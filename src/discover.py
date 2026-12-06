@@ -674,19 +674,50 @@ class MovieDiscoverer:
         self,
         seeds: list[dict[str, Any]],
         skip_normalized_titles: Optional[set[str]] = None,
+        existing_pool: Optional[dict[str, MovieCandidate]] = None,
     ) -> list[MovieCandidate]:
         """Verify curated evergreen seeds live against JustWatch India OTT + audio tracks."""
         found: dict[str, MovieCandidate] = {}
+        existing_by_title: dict[str, MovieCandidate] = {}
+        for cand in (existing_pool or {}).values():
+            existing_by_title[normalize_title(cand.title)] = cand
+
+        max_searches = int(self.settings["discovery"].get("max_seed_searches_per_run", 20))
+        searches_done = 0
+        consecutive_failures = 0
+        matched_in_pool = 0
         skipped = 0
+
         for seed in seeds:
             title = (seed.get("title") or "").strip()
             year = seed.get("year")
             lang = normalize_lang(seed.get("original_language"))
             if not title:
                 continue
-            if skip_normalized_titles and normalize_title(title) in skip_normalized_titles:
+            nt = normalize_title(title)
+
+            # Fast path 1: already matched in JustWatch bulk popularTitles/newTitles!
+            if nt in existing_by_title:
+                existing_cand = existing_by_title[nt]
+                existing_cand.is_evergreen_seed = True
+                if lang:
+                    existing_cand.original_language = lang
+                    existing_cand.original_language_authoritative = True
+                if "evergreen_seed" not in existing_cand.discovery_sources:
+                    existing_cand.discovery_sources.append("evergreen_seed")
+                matched_in_pool += 1
+                continue
+
+            # Fast path 2: already cached from a previous run
+            if skip_normalized_titles and nt in skip_normalized_titles:
                 skipped += 1
                 continue
+
+            # Guard against JustWatch search throttling on cloud runner IPs
+            if searches_done >= max_searches or consecutive_failures >= 4:
+                continue
+
+            searches_done += 1
             resolved = self.resolve_on_justwatch(
                 title=title,
                 year=year,
@@ -694,16 +725,26 @@ class MovieDiscoverer:
                 source_tag="evergreen_seed",
             )
             if not resolved:
+                consecutive_failures += 1
+                if consecutive_failures == 4:
+                    log.warning(
+                        "JustWatch search appears rate-limited after 4 consecutive misses; "
+                        "skipping remaining seed searches this run"
+                    )
                 continue
+
+            consecutive_failures = 0
             resolved.is_evergreen_seed = True
             if resolved.imdb_id in found:
                 merge_candidate(found[resolved.imdb_id], resolved)
             else:
                 found[resolved.imdb_id] = resolved
+
         log.info(
-            "Resolved %d/%d evergreen seeds currently on Indian OTT (%d already cached)",
+            "Evergreen seeds: %d matched from bulk batch, %d resolved via search (%d calls), %d already cached",
+            matched_in_pool,
             len(found),
-            len(seeds),
+            searches_done,
             skipped,
         )
         return list(found.values())
@@ -782,7 +823,13 @@ class MovieDiscoverer:
 
         if include_seeds and evergreen_seeds:
             seed_slice = evergreen_seeds[:max_seeds] if max_seeds else evergreen_seeds
-            _add(self.resolve_evergreen_seeds(seed_slice, skip_normalized_titles=cached_seed_titles))
+            _add(
+                self.resolve_evergreen_seeds(
+                    seed_slice,
+                    skip_normalized_titles=cached_seed_titles,
+                    existing_pool=pool,
+                )
+            )
 
         # Apply manual overrides (blocked/watched filtered later in catalog builder; force-includes added here)
         for forced in self.overrides.get("force_include") or []:

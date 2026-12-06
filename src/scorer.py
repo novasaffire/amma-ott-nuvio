@@ -346,6 +346,7 @@ class MovieScorer:
         fallbacks = list(settings["scoring"].get("gemini_fallback_models") or ["gemini-3.8-flash", "gemini-flash-latest"])
         self.models = list(dict.fromkeys([primary, *fallbacks]))
         self.model = self.models[0]
+        self._consecutive_unavailable: dict[str, int] = {}
         self.use_search_fallback = bool(settings["scoring"].get("use_gemini_search_fallback", True))
         self._search_grounding_blocked = False
         self.client = None
@@ -437,10 +438,11 @@ class MovieScorer:
                     log.debug("Gemini search fallback failed for %s: %s", candidate.title, exc)
 
         # Primary structured Gemini call with automatic free-tier model fallback chain
-        for model in self.models:
+        for model in list(self.models):
             try:
                 raw = self._call_gemini_structured(prompt, model)
                 if raw:
+                    self._consecutive_unavailable[model] = 0
                     return _apply_guardrails(
                         candidate,
                         raw,
@@ -450,6 +452,18 @@ class MovieScorer:
                         scored_with=f"gemini:{model}",
                     )
             except Exception as exc:
-                log.warning("Gemini model '%s' failed for %s (%s); trying next fallback", model, candidate.title, exc)
+                msg = str(exc)
+                log.warning("Gemini model '%s' failed for %s (%s); trying next fallback", model, candidate.title, msg[:140])
+                if any(code in msg for code in ("503", "429", "UNAVAILABLE", "RESOURCE_EXHAUSTED")):
+                    count = self._consecutive_unavailable.get(model, 0) + 1
+                    self._consecutive_unavailable[model] = count
+                    if count >= 3 and len(self.models) > 1 and self.models[0] == model:
+                        # Temporarily demote overloaded primary model for rest of this run
+                        self.models.append(self.models.pop(0))
+                        log.info(
+                            "Demoting overloaded model '%s' for rest of run; using '%s' first",
+                            model,
+                            self.models[0],
+                        )
 
         return heuristic_score(candidate, threads, self.settings, self.overrides)

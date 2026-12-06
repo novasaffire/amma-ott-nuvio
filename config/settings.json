@@ -16,8 +16,9 @@
     "recent_window_months": 18,
     "classic_min_year": 2000,
     "justwatch_recent_pages": 3,
-    "justwatch_classic_pages": 4,
+    "justwatch_classic_pages": 8,
     "justwatch_page_size": 40,
+    "max_seed_searches_per_run": 20,
     "min_imdb_votes_for_classics": 1500,
     "min_imdb_score_prefilter": 5.5,
     "max_new_candidates_to_score_per_run": 45
