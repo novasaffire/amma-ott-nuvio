@@ -1,22 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt4432480",
-      "type": "movie",
-      "name": "RangiTaranga",
-      "poster": "https://images.justwatch.com/poster/142170339/s718/rangitaranga.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "8.1",
-      "genres": [
-        "Kannada",
-        "Horror",
-        "Mystery & Thriller"
-      ],
-      "description": "★ Reddit: 8.2/10 | Mom Fit: 8.3/10\n🔊 Kannada Original | 📺 Sun Nxt\n💬 A landmark Kannada mystery thriller praised for its eerie coastal folklore, fantastic music, and gripping twists. Clean, suspenseful, and perfect for moms who love a good whodunit.\n\nMysterious events begin to unfold after a reclusive novelist and his wife move back to her ancestral village, followed by a journalist.",
-      "runtime": "149 min"
-    },
-    {
       "id": "tt15327088",
       "type": "movie",
       "name": "Kantara",
@@ -30,8 +14,24 @@
         "Drama",
         "Mystery & Thriller"
       ],
-      "description": "★ Reddit: 8.3/10 | Mom Fit: 8.0/10\n🔊 Kannada Original | 📺 Amazon Prime Video, Netflix\n💬 A phenomenal folklore thriller that blew Indian Reddit away. Blends coastal folklore, mother-son emotion, and an electrifying divine climax that will keep Mom spellbound.\n\nShiva, a tribal vagabond lives with his mother in hamlet, stays away from the traditional Daivaradhane and Bhoota Kola legacy due to an unforgettable childhood incident. He is happy loafing around with his friends and doing petty jobs for his landlord. When Forest officer Murali enters the scene, it gives a fresh dimension to the man-vs-nature fight. Can Shiva save the forest from Murali? Or is Murali just a dummy bait cast by bigger fish?",
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 8.5/10\n🔊 Kannada Original | 📺 Netflix, Prime Video\n💬 Hailed on Reddit as a cultural phenomenon with an unforgettable, goosebump-inducing climax. Blends village humor, mystery, and coastal folklore brilliantly.\n\nShiva, a tribal vagabond lives with his mother in hamlet, stays away from the traditional Daivaradhane and Bhoota Kola legacy due to an unforgettable childhood incident. He is happy loafing around with his friends and doing petty jobs for his landlord. When Forest officer Murali enters the scene, it gives a fresh dimension to the man-vs-nature fight. Can Shiva save the forest from Murali? Or is Murali just a dummy bait cast by bigger fish?",
       "runtime": "147 min"
+    },
+    {
+      "id": "tt4432480",
+      "type": "movie",
+      "name": "RangiTaranga",
+      "poster": "https://images.justwatch.com/poster/142170339/s718/rangitaranga.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.1",
+      "genres": [
+        "Kannada",
+        "Horror",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 8.3/10\n🔊 Kannada Original | 📺 Sun NXT\n💬 A landmark Kannada mystery thriller praised for its eerie coastal folklore, fantastic music, and gripping twists. Clean, suspenseful, and perfect for moms who love a good whodunit.\n\nMysterious events begin to unfold after a reclusive novelist and his wife move back to her ancestral village, followed by a journalist.",
+      "runtime": "149 min"
     }
   ]
 }

@@ -1,6 +1,40 @@
 {
   "metas": [
     {
+      "id": "tt2258337",
+      "type": "movie",
+      "name": "Eega",
+      "poster": "https://images.justwatch.com/poster/16969947/s718/eega.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "7.7",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Comedy",
+        "Drama",
+        "Fantasy"
+      ],
+      "description": "★ Reddit: 8.7/10 | Mom Fit: 9.2/10\n🔊 Telugu • Kannada Audio Available | 📺 AP International South Cinema, ManoramaMAX, Netflix\n💬 Adored across Indian film subreddits as peak inventive entertainment, mixing romance, comedy, and clever revenge with Kichcha Sudeepa's iconic villainy. Total joy for Mom.\n\nA passionate flower decorator, Nani, falls for his neighbor, Bindhu, but their budding romance takes an unexpected turn when he crosses paths with Sudeep, a ruthless and powerful businessman.",
+      "runtime": "145 min"
+    },
+    {
+      "id": "tt8178634",
+      "type": "movie",
+      "name": "RRR",
+      "poster": "https://images.justwatch.com/poster/268620858/s718/roudram-ranam-rudhiram.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.8",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Drama"
+      ],
+      "description": "★ Reddit: 8.8/10 | Mom Fit: 8.9/10\n🔊 Telugu • Kannada Audio Available | 📺 Netflix, Vi Movies & TV, ZEE5\n💬 Universally hailed on Reddit for its electrifying emotion, grand spectacle, and heartwarming brotherhood. An unforgettable, high-energy cinematic experience Mom will adore.\n\nA fictional history of two legendary revolutionaries' journey away from home before they began fighting for their country in the 1920s.",
+      "runtime": "187 min"
+    },
+    {
       "id": "tt7392212",
       "type": "movie",
       "name": "Rangasthalam",
@@ -13,24 +47,8 @@
         "Action & Adventure",
         "Drama"
       ],
-      "description": "★ Reddit: 8.7/10 | Mom Fit: 8.5/10\n🔊 Telugu • Kannada Audio Available | 📺 Amazon Prime Video, Goldmines Play, JioHotstar\n💬 Widely praised as Ram Charan's career-best performance. A rich 1980s village drama packed with charm, emotional brotherly bonds, foot-tapping music, and a gripping mystery twist.\n\nChitti Babu begins to suspect his elder brother's life is in danger after they team up to lock horns with their village president and overthrow his unlawful 30 year old regime.",
+      "description": "★ Reddit: 8.7/10 | Mom Fit: 8.5/10\n🔊 Telugu • Kannada Audio Available | 📺 Goldmines Play, JioHotstar, Prime Video\n💬 Widely praised as Ram Charan's career-best performance. A rich 1980s village drama packed with charm, emotional brotherly bonds, foot-tapping music, and a gripping mystery twist.\n\nChitti Babu begins to suspect his elder brother's life is in danger after they team up to lock horns with their village president and overthrow his unlawful 30 year old regime.",
       "runtime": "179 min"
-    },
-    {
-      "id": "tt4432480",
-      "type": "movie",
-      "name": "RangiTaranga",
-      "poster": "https://images.justwatch.com/poster/142170339/s718/rangitaranga.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "8.1",
-      "genres": [
-        "Kannada",
-        "Horror",
-        "Mystery & Thriller"
-      ],
-      "description": "★ Reddit: 8.2/10 | Mom Fit: 8.3/10\n🔊 Kannada Original | 📺 Sun Nxt\n💬 A landmark Kannada mystery thriller praised for its eerie coastal folklore, fantastic music, and gripping twists. Clean, suspenseful, and perfect for moms who love a good whodunit.\n\nMysterious events begin to unfold after a reclusive novelist and his wife move back to her ancestral village, followed by a journalist.",
-      "runtime": "149 min"
     },
     {
       "id": "tt15327088",
@@ -46,26 +64,60 @@
         "Drama",
         "Mystery & Thriller"
       ],
-      "description": "★ Reddit: 8.3/10 | Mom Fit: 8.0/10\n🔊 Kannada Original | 📺 Amazon Prime Video, Netflix\n💬 A phenomenal folklore thriller that blew Indian Reddit away. Blends coastal folklore, mother-son emotion, and an electrifying divine climax that will keep Mom spellbound.\n\nShiva, a tribal vagabond lives with his mother in hamlet, stays away from the traditional Daivaradhane and Bhoota Kola legacy due to an unforgettable childhood incident. He is happy loafing around with his friends and doing petty jobs for his landlord. When Forest officer Murali enters the scene, it gives a fresh dimension to the man-vs-nature fight. Can Shiva save the forest from Murali? Or is Murali just a dummy bait cast by bigger fish?",
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 8.5/10\n🔊 Kannada Original | 📺 Netflix, Prime Video\n💬 Hailed on Reddit as a cultural phenomenon with an unforgettable, goosebump-inducing climax. Blends village humor, mystery, and coastal folklore brilliantly.\n\nShiva, a tribal vagabond lives with his mother in hamlet, stays away from the traditional Daivaradhane and Bhoota Kola legacy due to an unforgettable childhood incident. He is happy loafing around with his friends and doing petty jobs for his landlord. When Forest officer Murali enters the scene, it gives a fresh dimension to the man-vs-nature fight. Can Shiva save the forest from Murali? Or is Murali just a dummy bait cast by bigger fish?",
       "runtime": "147 min"
     },
     {
-      "id": "tt20850406",
+      "id": "tt4432480",
       "type": "movie",
-      "name": "Sita Ramam",
-      "poster": "https://images.justwatch.com/poster/342113326/s718/sita-ramam.jpg",
+      "name": "RangiTaranga",
+      "poster": "https://images.justwatch.com/poster/142170339/s718/rangitaranga.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.1",
+      "genres": [
+        "Kannada",
+        "Horror",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.2/10 | Mom Fit: 8.3/10\n🔊 Kannada Original | 📺 Sun NXT\n💬 A landmark Kannada mystery thriller praised for its eerie coastal folklore, fantastic music, and gripping twists. Clean, suspenseful, and perfect for moms who love a good whodunit.\n\nMysterious events begin to unfold after a reclusive novelist and his wife move back to her ancestral village, followed by a journalist.",
+      "runtime": "149 min"
+    },
+    {
+      "id": "tt9179430",
+      "type": "movie",
+      "name": "Vikram",
+      "poster": "https://images.justwatch.com/poster/281711514/s718/vikram-2021.jpg",
       "posterShape": "poster",
       "releaseInfo": "2022",
-      "imdbRating": "8.5",
+      "imdbRating": "8.3",
       "genres": [
-        "Telugu",
+        "Tamil-Dub",
         "Action & Adventure",
+        "Crime",
         "Drama",
-        "History",
-        "Romance"
+        "Mystery & Thriller"
       ],
-      "description": "★ Reddit: 7.9/10 | Mom Fit: 7.9/10\n🔊 Telugu • Kannada Audio Available | 📺 Amazon MX Player, Amazon Prime Video, Amazon Prime Video Free\n💬 Discussed on r/tollywood (1 threads): positive audience buzz.\n\nAfreen, a rebellious Pakistani student sets ablaze the car of an Indian in London. Angered Afreen returns to Pakistan to ask for money from her grandfather that she has to pay in a month's time as damages. However, she gets to know that he is no more and the only thing he has left for her is a letter-delivering task, written by Ram to Sita. As Afreen sets out to find Ram, there begins her journey of discovering the secret behind the 20-year-old letter.",
-      "runtime": "158 min"
+      "description": "★ Reddit: 8.0/10 | Mom Fit: 7.4/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 JioHotstar, Vi Movies & TV\n💬 Praised for its gripping first-half investigation and standout performances by Kamal, Fahadh, and Vijay Sethupathi. The second half leans into intense gunplay, so best if Mom enjoys action-thrillers.\n\nAmar is assigned to investigate a case of serial killings. When Amar investigates the case, he realizes it is not what it seems to be and following down this path will lead to nothing but war between everyone involved.",
+      "runtime": "174 min"
+    },
+    {
+      "id": "tt11663228",
+      "type": "movie",
+      "name": "Jailer",
+      "poster": "https://images.justwatch.com/poster/306896776/s718/jailer.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.2",
+      "genres": [
+        "Tamil-Dub",
+        "Action & Adventure",
+        "Comedy",
+        "Crime",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.4/10 | Mom Fit: 7.2/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Amazon MX Player, Amazon Prime Video Free, MX Player\n💬 Reddit enjoyed Rajini's effortless mass charisma and the comedic chemistry with Yogi Babu, though dark villain subplots add some edge. A lively, entertaining commercial watch.\n\nMuthuvel Pandian, a retired, stern yet compassionate jailer lives a peaceful life with his family, but trouble knocks his door when his cop son’s tryst with an antique mafia gang goes awry and forces Muthu to step back into a dark world he had voluntarily took a break from.",
+      "runtime": "165 min"
     }
   ]
 }

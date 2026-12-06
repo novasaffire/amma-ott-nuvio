@@ -15,9 +15,12 @@
   "catalogs": [
     {
       "type": "movie",
-      "id": "recent_ott",
-      "name": "New on OTT • Reddit Approved",
+      "id": "top_picks",
+      "name": "Start Here • Top Picks for Amma",
       "genres": [
+        "Kannada",
+        "Telugu",
+        "Hindi",
         "Malayalam-Dub",
         "Tamil-Dub"
       ],
@@ -26,6 +29,32 @@
           "name": "genre",
           "isRequired": false,
           "options": [
+            "Kannada",
+            "Telugu",
+            "Hindi",
+            "Malayalam-Dub",
+            "Tamil-Dub"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "recent_ott",
+      "name": "New on OTT • Reddit Approved",
+      "genres": [
+        "Telugu",
+        "Hindi",
+        "Malayalam-Dub",
+        "Tamil-Dub"
+      ],
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": [
+            "Telugu",
+            "Hindi",
             "Malayalam-Dub",
             "Tamil-Dub"
           ]
@@ -40,7 +69,8 @@
         "Kannada",
         "Telugu",
         "Hindi",
-        "Malayalam-Dub"
+        "Malayalam-Dub",
+        "Tamil-Dub"
       ],
       "extra": [
         {
@@ -50,7 +80,8 @@
             "Kannada",
             "Telugu",
             "Hindi",
-            "Malayalam-Dub"
+            "Malayalam-Dub",
+            "Tamil-Dub"
           ]
         }
       ]
@@ -88,7 +119,8 @@
         "Kannada",
         "Telugu",
         "Hindi",
-        "Malayalam-Dub"
+        "Malayalam-Dub",
+        "Tamil-Dub"
       ],
       "extra": [
         {
@@ -98,7 +130,8 @@
             "Kannada",
             "Telugu",
             "Hindi",
-            "Malayalam-Dub"
+            "Malayalam-Dub",
+            "Tamil-Dub"
           ]
         }
       ]
@@ -109,7 +142,8 @@
       "name": "Fun Action, Mass & Supernatural",
       "genres": [
         "Kannada",
-        "Telugu"
+        "Telugu",
+        "Tamil-Dub"
       ],
       "extra": [
         {
@@ -117,7 +151,8 @@
           "isRequired": false,
           "options": [
             "Kannada",
-            "Telugu"
+            "Telugu",
+            "Tamil-Dub"
           ]
         }
       ]

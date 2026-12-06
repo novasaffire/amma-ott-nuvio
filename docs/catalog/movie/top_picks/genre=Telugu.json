@@ -1,0 +1,37 @@
+{
+  "metas": [
+    {
+      "id": "tt5824826",
+      "type": "movie",
+      "name": "Pelli Choopulu",
+      "poster": "https://images.justwatch.com/poster/332397071/s718/pellichoopulu.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.2",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.9/10 | Mom Fit: 9.3/10\n🔊 Telugu Audio | 📺 Sun NXT, Vi Movies & TV\n💬 Adored on Reddit as a breezy, feel-good Telugu classic. Packed with clean, genuinely funny banter, charming leads, and a heartwarming story Mom will love.\n\nFed up with his carefree attitude, Prasanth's father fixes his marriage to make him responsible. However, meeting an ambitious girl changes his life for the better.",
+      "runtime": "124 min"
+    },
+    {
+      "id": "tt8948790",
+      "type": "movie",
+      "name": "Jersey",
+      "poster": "https://images.justwatch.com/poster/125540483/s718/jersey.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.5",
+      "genres": [
+        "Telugu",
+        "Drama",
+        "Sport"
+      ],
+      "description": "★ Reddit: 9.0/10 | Mom Fit: 9.0/10\n🔊 Telugu • Kannada Audio Available | 📺 JioHotstar, Sun NXT, Vi Movies & TV\n💬 Reddit considers it one of Telugu cinema's finest emotional dramas. Nani's heartfelt performance and the deeply touching father-son bond make it an incredible watch for Mom.\n\nAfter his career fails to take off, a gifted cricketer in his mid-thirties decides that he’s not ready to give up quite yet.",
+      "runtime": "160 min"
+    }
+  ]
+}

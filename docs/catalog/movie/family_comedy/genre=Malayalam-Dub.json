@@ -1,21 +1,21 @@
 {
   "metas": [
     {
-      "id": "tt9006564",
+      "id": "tt37535100",
       "type": "movie",
-      "name": "2018 - Everyone Is a Hero",
-      "poster": "https://images.justwatch.com/poster/305267760/s718/2018-2023.jpg",
+      "name": "Bethlehem Kudumba Unit",
+      "poster": "https://images.justwatch.com/poster/350533103/s718/bethlehem-kudumba-unit.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "8.3",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
       "genres": [
         "Malayalam-Dub",
-        "Action & Adventure",
+        "Comedy",
         "Drama",
-        "Mystery & Thriller"
+        "Romance"
       ],
-      "description": "★ Reddit: 8.2/10 | Mom Fit: 8.2/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 Sony Liv, Sonyliv, VI movies and tv\n💬 Curated Indian OTT pick (add GEMINI_API_KEY for full AI Reddit review summaries).\n\nA disaster film set during the 2018 Kerala Floods where people from all walks of life faced catastrophic consequences and put in collective efforts to survive the calamity.",
-      "runtime": "150 min"
+      "description": "★ Reddit: 7.2/10 | Mom Fit: 8.2/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 JioHotstar\n💬 Reddit compares it fondly to Premalu as a breezy Girish AD rom-com, though slightly less memorable. Clean humor, warm family vibes, and Kannada audio make it a pleasant living-room pick.\n\nAshley's homecoming from abroad takes an emotional turn when a wedding next door stirs memories of her first love, Justin.",
+      "runtime": "156 min"
     }
   ]
 }
