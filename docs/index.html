@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amma's Cinema — Reddit-Curated Indian OTT for Nuvio</title>
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  <style>
+    :root {
+      --bg: #0f0e13;
+      --surface: #181620;
+      --surface-2: #221f2e;
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #f7f4ef;
+      --muted: #a6a0b8;
+      --accent: #f48c06;
+      --accent-2: #e85d04;
+      --green: #2ec4b6;
+      --gold: #ffd166;
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(900px 500px at 10% -10%, rgba(232, 93, 4, 0.18), transparent 60%),
+        radial-gradient(800px 450px at 95% 0%, rgba(46, 196, 182, 0.12), transparent 55%),
+        var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+    .container { max-width: 1280px; margin: 0 auto; padding: 24px 20px 64px; }
+    header.hero {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      align-items: center;
+      justify-content: space-between;
+      background: linear-gradient(135deg, rgba(244, 140, 6, 0.14), rgba(106, 4, 15, 0.22));
+      border: 1px solid rgba(255, 209, 102, 0.2);
+      border-radius: 22px;
+      padding: 24px 28px;
+      margin-bottom: 24px;
+    }
+    .brand { display: flex; align-items: center; gap: 16px; }
+    .brand img { width: 58px; height: 58px; border-radius: 14px; box-shadow: 0 8px 24px rgba(0,0,0,0.4); }
+    .brand h1 { margin: 0; font-size: clamp(1.4rem, 2.5vw, 2rem); letter-spacing: -0.02em; }
+    .brand p { margin: 4px 0 0; color: var(--muted); font-size: 0.95rem; max-width: 560px; }
+    .manifest-box {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      min-width: 280px;
+      flex: 0 1 420px;
+    }
+    .manifest-row {
+      display: flex;
+      gap: 8px;
+      background: rgba(15, 14, 19, 0.72);
+      border: 1px solid var(--border);
+      padding: 6px 6px 6px 12px;
+      border-radius: 12px;
+      align-items: center;
+    }
+    .manifest-row code {
+      flex: 1;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      font-size: 0.82rem;
+      color: var(--gold);
+    }
+    .btn {
+      border: none;
+      border-radius: 10px;
+      padding: 9px 14px;
+      font-weight: 650;
+      font-size: 0.84rem;
+      cursor: pointer;
+      transition: transform 0.12s ease, opacity 0.15s ease;
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #fff;
+      white-space: nowrap;
+    }
+    .btn-ghost {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+    .stat-card .label { color: var(--muted); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; }
+    .stat-card .value { font-size: 1.45rem; font-weight: 750; margin-top: 2px; color: var(--gold); }
+    .controls {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+    .tabs, .filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .tab, .chip {
+      background: var(--surface);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 8px 15px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .tab:hover, .chip:hover { color: var(--text); border-color: rgba(255,255,255,0.22); }
+    .tab.active { background: var(--accent); color: #111; border-color: transparent; }
+    .chip.active { background: rgba(46, 196, 182, 0.18); color: var(--green); border-color: rgba(46, 196, 182, 0.5); }
+    .search-input {
+      margin-left: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 8px 16px;
+      font-size: 0.88rem;
+      min-width: 220px;
+      outline: none;
+    }
+    .search-input:focus { border-color: var(--accent); }
+    .section-head { margin: 8px 0 16px; }
+    .section-head h2 { margin: 0; font-size: 1.25rem; }
+    .section-head p { margin: 2px 0 0; color: var(--muted); font-size: 0.9rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+    .card:hover { transform: translateY(-3px); border-color: rgba(244, 140, 6, 0.4); }
+    .card-top { display: flex; gap: 14px; padding: 14px; }
+    .poster {
+      width: 92px;
+      height: 138px;
+      border-radius: 10px;
+      object-fit: cover;
+      background: var(--surface-2);
+      flex-shrink: 0;
+    }
+    .meta { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+    .title-line { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+    .title { font-weight: 750; font-size: 1.02rem; }
+    .year { color: var(--muted); font-size: 0.85rem; }
+    .scores { display: flex; gap: 6px; flex-wrap: wrap; }
+    .score-pill {
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 7px;
+      background: rgba(255, 209, 102, 0.14);
+      color: var(--gold);
+    }
+    .audio-pill {
+      font-size: 0.75rem;
+      font-weight: 650;
+      padding: 3px 8px;
+      border-radius: 7px;
+      background: rgba(46, 196, 182, 0.15);
+      color: var(--green);
+      display: inline-block;
+      width: fit-content;
+    }
+    .audio-pill.native-alt {
+      background: rgba(166, 160, 184, 0.14);
+      color: #d8d3e8;
+    }
+    .providers { display: flex; flex-wrap: wrap; gap: 5px; }
+    .ott {
+      font-size: 0.72rem;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: var(--surface-2);
+      color: var(--muted);
+      border: 1px solid var(--border);
+    }
+    .card-body { padding: 0 14px 14px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+    .verdict {
+      font-size: 0.86rem;
+      color: #e3deee;
+      background: rgba(255, 255, 255, 0.03);
+      border-left: 3px solid var(--accent);
+      padding: 8px 10px;
+      border-radius: 0 8px 8px 0;
+      margin: 0;
+    }
+    .tags { display: flex; flex-wrap: wrap; gap: 5px; }
+    .tag {
+      font-size: 0.72rem;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(244, 140, 6, 0.12);
+      color: #ffb76b;
+    }
+    .card-footer {
+      margin-top: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+      font-size: 0.78rem;
+    }
+    .links { display: flex; gap: 10px; flex-wrap: wrap; }
+    .links a { color: var(--gold); text-decoration: none; font-weight: 600; }
+    .links a:hover { text-decoration: underline; }
+    .copy-id {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      border-radius: 7px;
+      padding: 4px 8px;
+      font-size: 0.74rem;
+      cursor: pointer;
+    }
+    .copy-id:hover { color: var(--text); border-color: rgba(255,255,255,0.28); }
+    .setup-guide {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px 20px;
+      margin-bottom: 22px;
+      display: none;
+    }
+    .setup-guide.open { display: block; }
+    .setup-guide ol { margin: 8px 0 0; padding-left: 20px; color: #dbd6ea; }
+    .setup-guide li { margin-bottom: 6px; }
+    .empty {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 48px 20px;
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+    }
+    @media (max-width: 640px) {
+      .search-input { margin-left: 0; width: 100%; }
+      header.hero { padding: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="brand">
+        <img src="./icon.svg" alt="Amma's Cinema" />
+        <div>
+          <h1 id="addonTitle">Amma's Cinema</h1>
+          <p>Reddit-vetted Indian OTT movies tailored for Mom — Kannada, Telugu &amp; Hindi, plus Malayalam &amp; Tamil with confirmed Kannada audio.</p>
+        </div>
+      </div>
+      <div class="manifest-box">
+        <div class="manifest-row">
+          <code id="manifestUrl">Loading manifest URL...</code>
+          <button class="btn btn-primary" id="copyManifestBtn">Copy Nuvio URL</button>
+        </div>
+        <div style="display:flex; gap:8px; justify-content:flex-end;">
+          <button class="btn btn-ghost" id="toggleGuideBtn">How to add to Nuvio TV</button>
+        </div>
+      </div>
+    </header>
+
+    <section class="setup-guide" id="setupGuide">
+      <strong>Setting up Mom's Nuvio Android TV Profile (2 minutes):</strong>
+      <ol>
+        <li>Open <strong>Nuvio</strong> on Android TV and create a dedicated <strong>Mom</strong> profile so her home screen stays clutter-free.</li>
+        <li>Go to <strong>Addons → Install Addon</strong> and paste the Manifest URL copied above.</li>
+        <li>Go to <strong>Settings → Player → Preferred Audio Language</strong> and set it to <strong>Kannada</strong>.</li>
+        <li>To mark a movie as watched or hide it, click <em>Copy ID</em> on any movie card and add it to <code>config/overrides.json</code> in your GitHub repo.</li>
+      </ol>
+    </section>
+
+    <section class="stats">
+      <div class="stat-card"><div class="label">Reddit Approved</div><div class="value" id="statApproved">—</div></div>
+      <div class="stat-card"><div class="label">New on OTT</div><div class="value" id="statRecent">—</div></div>
+      <div class="stat-card"><div class="label">Entertaining Classics</div><div class="value" id="statClassics">—</div></div>
+      <div class="stat-card"><div class="label">Updated</div><div class="value" id="statUpdated" style="font-size:1.05rem;">—</div></div>
+    </section>
+
+    <section class="controls">
+      <div class="tabs" id="catalogTabs"></div>
+      <div class="filters">
+        <button class="chip active" data-lang="all">All Languages</button>
+        <button class="chip" data-lang="kn">Kannada</button>
+        <button class="chip" data-lang="te">Telugu</button>
+        <button class="chip" data-lang="hi">Hindi</button>
+        <button class="chip" data-lang="ml">Malayalam (Kannada Dub)</button>
+        <button class="chip" data-lang="ta">Tamil (Kannada Dub)</button>
+        <input class="search-input" id="searchInput" type="search" placeholder="Search title, tag, or OTT..." />
+      </div>
+    </section>
+
+    <div class="section-head">
+      <h2 id="catTitle">Loading catalogs...</h2>
+      <p id="catSubtitle"></p>
+    </div>
+
+    <main class="grid" id="movieGrid"></main>
+  </div>
+
+  <script>
+    const state = { data: null, catalogId: null, lang: "all", query: "" };
+
+    function computeManifestUrl() {
+      const url = new URL("./manifest.json", window.location.href);
+      return url.href;
+    }
+
+    const manifestUrl = computeManifestUrl();
+    document.getElementById("manifestUrl").textContent = manifestUrl;
+
+    document.getElementById("copyManifestBtn").addEventListener("click", async (e) => {
+      try {
+        await navigator.clipboard.writeText(manifestUrl);
+        e.target.textContent = "Copied!";
+        setTimeout(() => (e.target.textContent = "Copy Nuvio URL"), 1800);
+      } catch {
+        prompt("Copy this Nuvio manifest URL:", manifestUrl);
+      }
+    });
+
+    document.getElementById("toggleGuideBtn").addEventListener("click", () => {
+      document.getElementById("setupGuide").classList.toggle("open");
+    });
+
+    document.querySelectorAll(".chip[data-lang]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".chip[data-lang]").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        state.lang = btn.dataset.lang;
+        renderGrid();
+      });
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      state.query = e.target.value.trim().toLowerCase();
+      renderGrid();
+    });
+
+    function esc(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function renderTabs() {
+      const tabsEl = document.getElementById("catalogTabs");
+      tabsEl.innerHTML = "";
+      state.data.catalogs.forEach((cat) => {
+        const btn = document.createElement("button");
+        btn.className = "tab" + (cat.id === state.catalogId ? " active" : "");
+        btn.textContent = `${cat.name} (${cat.items.length})`;
+        btn.addEventListener("click", () => {
+          state.catalogId = cat.id;
+          renderTabs();
+          renderGrid();
+        });
+        tabsEl.appendChild(btn);
+      });
+    }
+
+    function renderGrid() {
+      const cat = state.data.catalogs.find((c) => c.id === state.catalogId);
+      if (!cat) return;
+      document.getElementById("catTitle").textContent = cat.name;
+      document.getElementById("catSubtitle").textContent = cat.subtitle;
+
+      const items = cat.items.filter((m) => {
+        if (state.lang !== "all" && m.original_language !== state.lang) return false;
+        if (state.query) {
+          const hay = [
+            m.title, m.year, m.reddit_verdict,
+            ...(m.tags || []), ...(m.ott_providers || []), ...(m.genres || []),
+          ].join(" ").toLowerCase();
+          if (!hay.includes(state.query)) return false;
+        }
+        return true;
+      });
+
+      const grid = document.getElementById("movieGrid");
+      if (!items.length) {
+        grid.innerHTML = `<div class="empty">No movies match this filter yet. Try another language tab or run the weekly updater!</div>`;
+        return;
+      }
+
+      grid.innerHTML = items.map((m) => {
+        const audioClass = m.kannada_audio_confirmed ? "audio-pill" : "audio-pill native-alt";
+        const providersHtml = (m.ott_providers || []).slice(0, 4).map((p) => `<span class="ott">${esc(p)}</span>`).join("");
+        const tagsHtml = (m.tags || []).slice(0, 4).map((t) => `<span class="tag">${esc(t)}</span>`).join("");
+        const threadsHtml = (m.reddit_threads || []).slice(0, 2).map((t, i) =>
+          `<a href="${esc(t.permalink)}" target="_blank" rel="noopener">r/${esc(t.subreddit)} #${i + 1}</a>`
+        ).join("");
+
+        return `
+          <article class="card">
+            <div class="card-top">
+              <img class="poster" src="${esc(m.poster)}" alt="${esc(m.title)}" loading="lazy"
+                   onerror="this.src='https://images.metahub.space/poster/medium/${esc(m.imdb_id)}/img'"/>
+              <div class="meta">
+                <div class="title-line">
+                  <span class="title">${esc(m.title)}</span>
+                  <span class="year">(${esc(m.year)})</span>
+                </div>
+                <div class="scores">
+                  <span class="score-pill">★ ${Number(m.reddit_score || 0).toFixed(1)} Reddit</span>
+                  <span class="score-pill">♥ ${Number(m.mom_fit_score || 0).toFixed(1)} Mom Fit</span>
+                </div>
+                <span class="${audioClass}">🔊 ${esc(m.audio_badge)}</span>
+                <div class="providers">${providersHtml}</div>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="verdict">${esc(m.reddit_verdict)}</p>
+              <div class="tags">${tagsHtml}</div>
+              <div class="card-footer">
+                <div class="links">
+                  <a href="https://www.imdb.com/title/${esc(m.imdb_id)}/" target="_blank" rel="noopener">IMDb</a>
+                  ${threadsHtml}
+                </div>
+                <button class="copy-id" data-id="${esc(m.imdb_id)}" title="Copy IMDb ID for overrides.json">Copy ID</button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      grid.querySelectorAll(".copy-id").forEach((btn) => {
+        btn.addEventListener("click", async () => {
+          const id = btn.dataset.id;
+          try {
+            await navigator.clipboard.writeText(id);
+            btn.textContent = "Copied!";
+            setTimeout(() => (btn.textContent = "Copy ID"), 1400);
+          } catch {
+            prompt("IMDb ID:", id);
+          }
+        });
+      });
+    }
+
+    async function boot() {
+      try {
+        const res = await fetch("./data/dashboard.json", { cache: "no-store" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        state.data = await res.json();
+        document.getElementById("addonTitle").textContent = state.data.addon_name || "Amma's Cinema";
+        document.getElementById("statApproved").textContent = state.data.stats.total_approved;
+        document.getElementById("statRecent").textContent = state.data.stats.recent_ott_count;
+        document.getElementById("statClassics").textContent = state.data.stats.classics_count;
+        const dt = new Date(state.data.updated_at);
+        document.getElementById("statUpdated").textContent = isNaN(dt)
+          ? state.data.updated_at
+          : dt.toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" });
+        state.catalogId = state.data.catalogs[0]?.id;
+        renderTabs();
+        renderGrid();
+      } catch (err) {
+        document.getElementById("catTitle").textContent = "Catalog not generated yet";
+        document.getElementById("movieGrid").innerHTML =
+          `<div class="empty">Run <code>python3 -m src.pipeline</code> (or trigger the GitHub Action) to populate Mom's catalog! (${esc(err.message)})</div>`;
+      }
+    }
+
+    boot();
+  </script>
+</body>
+</html>

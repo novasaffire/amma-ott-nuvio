@@ -1,0 +1,440 @@
+"""Mom-tailored Gemini review analyzer + heuristic fallback."""
+
+from __future__ import annotations
+
+import datetime
+import json
+import logging
+import os
+import re
+from typing import Any, Literal, Optional
+
+from pydantic import BaseModel, Field
+
+from .discover import check_audio_eligibility
+from .models import LANGUAGE_NAMES, MomScore, MovieCandidate, RedditThread, normalize_lang
+
+log = logging.getLogger(__name__)
+
+
+class GeminiReviewOutput(BaseModel):
+    original_language: Literal["kn", "te", "hi", "ml", "ta", "other"] = Field(
+        description="True original primary language ISO code of the movie: kn, te, hi, ml, ta, or other."
+    )
+    reddit_score: float = Field(
+        ge=1.0, le=10.0,
+        description="Audience verdict on Reddit (1.0-10.0), ignoring PR hype and critic snobbery.",
+    )
+    entertainment_score: float = Field(
+        ge=1.0, le=10.0,
+        description="How genuinely fun, engaging, gripping, and enjoyable to watch (1.0-10.0).",
+    )
+    mom_fit_score: float = Field(
+        ge=1.0, le=10.0,
+        description="Overall suitability for Mom's exact preferences (1.0-10.0).",
+    )
+    has_heavy_gore_or_extreme_violence: bool = Field(
+        description="True if the film features extreme bloodshed, graphic gore, brutal torture, or relentless violent mayhem (e.g. Animal, Marco, Kill)."
+    )
+    has_explicit_or_vulgar_content: bool = Field(
+        description="True if the film has explicit sexual scenes, heavy vulgarity, or awkward adult content unsuitable for family TV viewing."
+    )
+    is_slow_depressing_arthouse: bool = Field(
+        description="True if the film is widely noted as very slow-paced, bleak, deeply depressing, or festival art-house rather than entertaining."
+    )
+    is_mindless_action_only: bool = Field(
+        description="True if the film is mostly non-stop fighting/action without solid comedy, heart, emotional hooks, or engaging story."
+    )
+    mood_buckets: list[Literal["family_comedy", "thrillers_mysteries", "fun_action_horror"]] = Field(
+        description="1 or 2 fitting mood buckets for this movie."
+    )
+    tags: list[str] = Field(
+        description="2 to 4 short pill tags like 'Family Watch', 'Hilarious', 'Great Twists', 'Heartwarming', 'Fun Mass', 'Spooky Fun'."
+    )
+    reddit_verdict: str = Field(
+        description="1 to 2 warm, honest sentences summarizing what Reddit viewers loved (or disliked) and why it fits Mom."
+    )
+    reject_reason: str = Field(
+        default="",
+        description="If not recommended for Mom, explain briefly why; empty string if recommended.",
+    )
+    confidence: Literal["high", "medium", "low"] = Field(
+        description="Confidence based on amount of Reddit review evidence and clear consensus."
+    )
+
+
+SYSTEM_PROMPT = """You are a movie curator helping a son pick genuinely great, entertaining Indian OTT movies for his Mom to watch on Android TV.
+
+MOM'S EXACT TASTE PROFILE:
+- LOVES:
+  1. Family entertainers, clean comedies, and feel-good dramas
+  2. Gripping thrillers, mysteries, and smart crime dramas (high suspense, great twists)
+  3. Romance and emotional dramas that feel satisfying (not bleak/hopeless)
+  4. Horror / supernatural / horror-comedy (fun/spooky is great, graphic torture/gore is NOT)
+  5. Action / mass entertainers ONLY IF they also have comedy, charm, heart, and entertainment value — NOT non-stop mindless fighting!
+- STRICT DEALBREAKERS (set the corresponding boolean flag to true):
+  1. Heavy gore, extreme violence, graphic brutality (e.g. Animal, Marco, Kill, Salaar-level relentless bloodshed)
+  2. Explicit sexual scenes, crude vulgarity, or awkward adult content for living-room family TV
+  3. Very slow-paced, bleak, depressing, or dry art-house films
+  4. Mindless action-only flicks that are just endless fighting with weak comedy/story
+
+SCORING RULES:
+- Prioritize honest REDDIT audience consensus (from the provided Reddit threads/comments) over inflated Day-1 IMDb hype or snobbish critic reviews.
+- Be honest and selective: mediocre or mixed-reception movies should get reddit_score <= 6.3. Truly beloved crowd-pleasers deserve 7.8-9.5.
+- Always identify the TRUE original_language of the movie (`kn`, `te`, `hi`, `ml`, `ta`, or `other`).
+- Pick 1-2 mood_buckets strictly from: `family_comedy`, `thrillers_mysteries`, `fun_action_horror`.
+- Keep `reddit_verdict` concise (max 220 characters), natural, and useful for the son & mom."""
+
+
+def _format_evidence(candidate: MovieCandidate, threads: list[RedditThread]) -> str:
+    lang_label = LANGUAGE_NAMES.get(candidate.original_language or "", candidate.original_language or "Unknown")
+    lines = [
+        f"MOVIE: {candidate.title} ({candidate.year})",
+        f"IMDb ID: {candidate.imdb_id}",
+        f"Tentative Original Language: {lang_label}",
+        f"OTT Platforms (India): {', '.join(candidate.ott_providers) or 'Unknown'}",
+        f"OTT Audio Tracks Detected: {', '.join(candidate.audio_languages) or 'Not listed'}",
+        f"Kannada Audio Confirmed: {candidate.kannada_audio_confirmed} ({candidate.kannada_audio_source or 'n/a'})",
+        f"Genres: {', '.join(candidate.genres) or 'Unknown'}",
+        f"Age Certification: {candidate.age_certification or 'Unknown'}",
+        f"IMDb Rating: {candidate.imdb_rating or 'N/A'} ({candidate.imdb_votes or 'N/A'} votes)",
+        f"Synopsis: {candidate.description[:400] or 'N/A'}",
+        "",
+    ]
+
+    if not threads:
+        lines.append("REDDIT EVIDENCE: No direct threads were scraped for this title.")
+        lines.append(
+            "If you know the genuine Reddit audience reception for this Indian film (especially on r/ChitraLoka, r/tollywood, r/MalayalamMovies, r/kollywood, r/bollywood, r/IndianOTTbestof), evaluate conservatively and set confidence='low' or 'medium'. If unsure or obscure, score conservatively."
+        )
+    else:
+        lines.append(f"REDDIT EVIDENCE ({len(threads)} threads):")
+        for idx, t in enumerate(threads, 1):
+            lines.append(
+                f"\n--- Thread {idx}: r/{t.subreddit} | score={t.score}, comments={t.num_comments} ---"
+            )
+            lines.append(f"Title: {t.title}")
+            if t.selftext:
+                lines.append(f"Post text: {t.selftext[:400]}")
+            for c in t.top_comments[:10]:
+                lines.append(f"  [+{c.get('score', 0)}] {c.get('body', '')[:320]}")
+
+    return "\n".join(lines)
+
+
+def _apply_guardrails(
+    candidate: MovieCandidate,
+    raw: GeminiReviewOutput,
+    settings: dict[str, Any],
+    overrides: dict[str, Any],
+    threads: list[RedditThread],
+    scored_with: str,
+) -> MomScore:
+    """Enforce deterministic Python guardrails on top of Gemini's structured evaluation."""
+    scfg = settings["scoring"]
+    min_reddit = float(
+        scfg["min_reddit_score_recent"] if candidate.is_recent_ott else scfg["min_reddit_score_classic"]
+    )
+    min_ent = float(scfg.get("min_entertainment_score", 6.8))
+    min_fit = float(scfg.get("min_mom_fit_score", 7.0))
+
+    # Update candidate's original language when Gemini confirms it (or when unknown/guessed)
+    confirmed_lang = normalize_lang(raw.original_language) or raw.original_language
+    if confirmed_lang in {"kn", "te", "hi", "ml", "ta", "other"} and (
+        scored_with.startswith("gemini")
+        or not candidate.original_language
+        or not candidate.original_language_authoritative
+    ):
+        candidate.original_language = confirmed_lang
+    if confirmed_lang == "kn":
+        candidate.kannada_audio_confirmed = True
+        if not candidate.kannada_audio_source:
+            candidate.kannada_audio_source = "Original Kannada"
+
+    reject_reasons: list[str] = []
+
+    # 1. Re-enforce Mom's strict audio & language eligibility rule!
+    effective_lang = candidate.original_language or confirmed_lang
+    if effective_lang not in set(settings["languages"]["allowed_original_languages"]):
+        reject_reasons.append(f"Language '{effective_lang}' not in target 5 Indian languages")
+    else:
+        candidate.original_language = effective_lang
+        audio_ok, audio_reason = check_audio_eligibility(candidate, settings, overrides)
+        if not audio_ok:
+            reject_reasons.append(audio_reason)
+
+    # 2. Dealbreaker hard checks
+    if raw.has_heavy_gore_or_extreme_violence:
+        reject_reasons.append("Heavy gore / extreme violence")
+    if raw.has_explicit_or_vulgar_content:
+        reject_reasons.append("Explicit / vulgar content")
+    if raw.is_slow_depressing_arthouse:
+        reject_reasons.append("Too slow / depressing / art-house")
+    if raw.is_mindless_action_only:
+        reject_reasons.append("Mindless action-only without comedy/story")
+
+    # 3. Quality thresholds
+    if raw.reddit_score < min_reddit:
+        reject_reasons.append(f"Reddit score {raw.reddit_score:.1f} < {min_reddit:.1f}")
+    if raw.entertainment_score < min_ent:
+        reject_reasons.append(f"Entertainment score {raw.entertainment_score:.1f} < {min_ent:.1f}")
+    if raw.mom_fit_score < min_fit:
+        reject_reasons.append(f"Mom-fit score {raw.mom_fit_score:.1f} < {min_fit:.1f}")
+
+    # 4. Require at least minimal confidence for recent unknowns
+    if raw.confidence == "low" and not threads and not candidate.is_evergreen_seed:
+        reject_reasons.append("Insufficient Reddit evidence yet")
+
+    approved = len(reject_reasons) == 0
+    final_reason = "; ".join(reject_reasons) if not approved else ""
+    if not approved and raw.reject_reason and raw.reject_reason not in final_reason:
+        final_reason = f"{final_reason} ({raw.reject_reason})" if final_reason else raw.reject_reason
+
+    buckets = list(dict.fromkeys(raw.mood_buckets)) or ["family_comedy"]
+    total_comments = sum(len(t.top_comments) for t in threads)
+
+    return MomScore(
+        approved=approved,
+        reddit_score=round(float(raw.reddit_score), 1),
+        entertainment_score=round(float(raw.entertainment_score), 1),
+        mom_fit_score=round(float(raw.mom_fit_score), 1),
+        original_language=effective_lang or "other",
+        has_heavy_gore_or_extreme_violence=raw.has_heavy_gore_or_extreme_violence,
+        has_explicit_or_vulgar_content=raw.has_explicit_or_vulgar_content,
+        is_slow_depressing_arthouse=raw.is_slow_depressing_arthouse,
+        is_mindless_action_only=raw.is_mindless_action_only,
+        mood_buckets=buckets,
+        tags=raw.tags[:4],
+        reddit_verdict=raw.reddit_verdict.strip()[:280],
+        reject_reason=final_reason[:260],
+        confidence=raw.confidence,
+        scored_with=scored_with,
+        scored_at=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
+        evidence_threads=len(threads),
+        evidence_comments=total_comments,
+    )
+
+
+POSITIVE_WORDS = {
+    "great", "amazing", "loved", "entertaining", "hilarious", "funny", "must watch",
+    "brilliant", "superb", "fantastic", "gem", "underrated", "wholesome", "feel good",
+    "gripping", "thrilling", "worth watching", "enjoyed", "masterpiece", "awesome",
+    "engaging", "classic", "heartwarming", "good watch", "fun watch", "family",
+}
+NEGATIVE_WORDS = {
+    "boring", "terrible", "worst", "waste of time", "cringe", "awful", "horrible",
+    "trash", "disaster", "overrated", "disappointing", "skip", "unwatchable", "pathetic",
+}
+GORE_WORDS = {"extreme gore", "bloodbath", "brutal violence", "gory", "slasher", "torture porn", "too violent"}
+EXPLICIT_WORDS = {"explicit", "nudity", "sex scene", "vulgar", "nsfw", "not family friendly", "don't watch with parents"}
+SLOW_WORDS = {"very slow", "slow burn", "depressing", "bleak", "art house", "boring slow", "sleep inducing"}
+
+
+def _count_non_negated(corpus: str, phrases: set[str]) -> int:
+    hits = 0
+    for w in phrases:
+        for m in re.finditer(re.escape(w), corpus):
+            prefix = corpus[max(0, m.start() - 24) : m.start()]
+            if any(neg in prefix for neg in ("not ", "no ", "without ", "wasn't ", "isn't ", "zero ", "less ")):
+                continue
+            hits += 1
+    return hits
+
+
+def heuristic_score(
+    candidate: MovieCandidate,
+    threads: list[RedditThread],
+    settings: dict[str, Any],
+    overrides: dict[str, Any],
+) -> MomScore:
+    """Offline / no-API-key fallback scorer using real Reddit text + metadata signals."""
+    corpus_parts = []
+    for t in threads:
+        corpus_parts.append(t.title)
+        if t.selftext:
+            corpus_parts.append(t.selftext)
+        for c in t.top_comments:
+            corpus_parts.append(c.get("body", ""))
+    corpus = " ".join(corpus_parts).lower()
+
+    pos = sum(1 for w in POSITIVE_WORDS if w in corpus)
+    neg = sum(1 for w in NEGATIVE_WORDS if w in corpus)
+    is_a_cert = candidate.age_certification.upper() in {"A", "18+", "NC-17"}
+    gore_hits = _count_non_negated(corpus, GORE_WORDS)
+    explicit_hits = _count_non_negated(corpus, EXPLICIT_WORDS)
+    slow_hits = _count_non_negated(corpus, SLOW_WORDS)
+    has_gore = gore_hits >= 2 or (is_a_cert and gore_hits >= 1)
+    has_explicit = explicit_hits >= 2 or (is_a_cert and explicit_hits >= 1)
+    is_slow = slow_hits >= 2
+
+    base = float(candidate.imdb_rating or 7.0)
+    if threads:
+        sentiment_delta = max(-1.5, min(1.5, (pos - neg * 1.4) * 0.25))
+        reddit_score = max(3.0, min(9.5, base * 0.6 + 2.8 + sentiment_delta))
+        confidence = "medium" if len(threads) >= 2 else "low"
+    else:
+        reddit_score = min(8.2, base) if candidate.is_evergreen_seed else max(5.5, base - 0.6)
+        confidence = "medium" if candidate.is_evergreen_seed else "low"
+
+    genres_l = {g.lower() for g in candidate.genres}
+    buckets: list[str] = []
+    if genres_l & {"comedy", "family", "romance", "drama"}:
+        buckets.append("family_comedy")
+    if genres_l & {"thriller", "mystery", "crime", "mystery & thriller"}:
+        buckets.append("thrillers_mysteries")
+    if genres_l & {"action", "action & adventure", "horror", "fantasy", "sci-fi"}:
+        buckets.append("fun_action_horror")
+    if not buckets:
+        buckets = ["family_comedy"]
+
+    is_mindless = (
+        ("action" in genres_l or "action & adventure" in genres_l)
+        and not (genres_l & {"comedy", "drama", "family", "mystery", "thriller"})
+        and "comedy" not in corpus
+    )
+
+    ent_score = max(3.0, min(9.4, reddit_score - (1.2 if is_slow else 0.0)))
+    fit_score = max(3.0, min(9.4, (reddit_score + ent_score) / 2.0))
+
+    sub_names = sorted({f"r/{t.subreddit}" for t in threads})
+    if threads:
+        verdict = (
+            f"Discussed on {', '.join(sub_names[:2])} ({len(threads)} threads): "
+            f"{'positive audience buzz' if pos >= neg else 'mixed audience reactions'}."
+        )
+    else:
+        verdict = "Curated Indian OTT pick (add GEMINI_API_KEY for full AI Reddit review summaries)."
+
+    tags = [g for g in candidate.genres[:3]] or ["Entertainer"]
+    raw = GeminiReviewOutput(
+        original_language=(
+            candidate.original_language
+            if candidate.original_language in {"kn", "te", "hi", "ml", "ta"}
+            else "other"
+        ),
+        reddit_score=reddit_score,
+        entertainment_score=ent_score,
+        mom_fit_score=fit_score,
+        has_heavy_gore_or_extreme_violence=has_gore,
+        has_explicit_or_vulgar_content=has_explicit,
+        is_slow_depressing_arthouse=is_slow,
+        is_mindless_action_only=is_mindless,
+        mood_buckets=buckets[:2],  # type: ignore[arg-type]
+        tags=tags,
+        reddit_verdict=verdict,
+        reject_reason="",
+        confidence=confidence,  # type: ignore[arg-type]
+    )
+    return _apply_guardrails(candidate, raw, settings, overrides, threads, scored_with="heuristic")
+
+
+class MovieScorer:
+    """Scores movies using Gemini 2.5 Flash structured output with graceful fallbacks."""
+
+    def __init__(
+        self,
+        settings: dict[str, Any],
+        overrides: dict[str, Any],
+        *,
+        use_llm: bool = True,
+        api_key: Optional[str] = None,
+    ):
+        self.settings = settings
+        self.overrides = overrides
+        self.api_key = api_key or os.getenv("GEMINI_API_KEY", "").strip() or None
+        self.model = os.getenv("GEMINI_MODEL") or settings["scoring"].get("gemini_model", "gemini-2.5-flash")
+        self.use_search_fallback = bool(settings["scoring"].get("use_gemini_search_fallback", True))
+        self._search_grounding_blocked = False
+        self.client = None
+
+        if use_llm and self.api_key:
+            try:
+                from google import genai
+                self.client = genai.Client(api_key=self.api_key)
+                log.info("Gemini scorer initialized (model=%s)", self.model)
+            except Exception as exc:
+                log.warning("Could not initialize google-genai client (%s); using heuristic fallback", exc)
+        elif use_llm:
+            log.warning("GEMINI_API_KEY not set — running with heuristic Reddit scorer")
+
+    def _call_gemini_structured(self, prompt: str) -> Optional[GeminiReviewOutput]:
+        from google.genai import types
+
+        resp = self.client.models.generate_content(
+            model=self.model,
+            contents=prompt,
+            config=types.GenerateContentConfig(
+                system_instruction=SYSTEM_PROMPT,
+                temperature=0.15,
+                response_mime_type="application/json",
+                response_schema=GeminiReviewOutput,
+            ),
+        )
+        if not resp or not resp.text:
+            return None
+        return GeminiReviewOutput.model_validate_json(resp.text)
+
+    def _call_gemini_with_search(self, candidate: MovieCandidate, prompt: str) -> Optional[GeminiReviewOutput]:
+        """Optional Google Search grounding for brand-new OTT releases with 0 scraped threads."""
+        from google.genai import types
+
+        search_prompt = (
+            f"First search Reddit (r/ChitraLoka, r/tollywood, r/MalayalamMovies, r/kollywood, "
+            f"r/bollywood, r/IndianOTTbestof) for genuine audience reviews of the Indian movie "
+            f"'{candidate.title}' ({candidate.year}).\n\n"
+            f"{prompt}\n\n"
+            f"Return ONLY a single raw JSON object matching these exact keys:\n"
+            f"{json.dumps(list(GeminiReviewOutput.model_fields.keys()))}\n"
+            f"mood_buckets must only contain values from ['family_comedy', 'thrillers_mysteries', 'fun_action_horror']."
+        )
+        resp = self.client.models.generate_content(
+            model=self.model,
+            contents=search_prompt,
+            config=types.GenerateContentConfig(
+                system_instruction=SYSTEM_PROMPT,
+                temperature=0.1,
+                tools=[types.Tool(google_search=types.GoogleSearch())],
+            ),
+        )
+        if not resp or not resp.text:
+            return None
+        # Extract JSON block cleanly
+        text = resp.text.strip()
+        m = re.search(r"\{.*\}", text, re.S)
+        if not m:
+            return None
+        return GeminiReviewOutput.model_validate_json(m.group(0))
+
+    def score(self, candidate: MovieCandidate, threads: list[RedditThread]) -> MomScore:
+        if not self.client:
+            return heuristic_score(candidate, threads, self.settings, self.overrides)
+
+        prompt = _format_evidence(candidate, threads)
+
+        # If brand-new OTT drop has no scraped Reddit threads, try Google Search grounding once
+        if not threads and self.use_search_fallback and not self._search_grounding_blocked:
+            try:
+                raw = self._call_gemini_with_search(candidate, prompt)
+                if raw:
+                    return _apply_guardrails(
+                        candidate, raw, self.settings, self.overrides, threads, scored_with="gemini-search"
+                    )
+            except Exception as exc:
+                msg = str(exc).lower()
+                if any(k in msg for k in ("permission", "billing", "not enabled", "quota", "tool", "403")):
+                    log.info("Gemini Search Grounding unavailable on this API tier; disabling for rest of run")
+                    self._search_grounding_blocked = True
+                else:
+                    log.debug("Gemini search fallback failed for %s: %s", candidate.title, exc)
+
+        # Primary structured Gemini call on scraped Reddit threads
+        try:
+            raw = self._call_gemini_structured(prompt)
+            if raw:
+                return _apply_guardrails(
+                    candidate, raw, self.settings, self.overrides, threads, scored_with="gemini"
+                )
+        except Exception as exc:
+            log.warning("Gemini scoring failed for %s (%s); falling back to heuristic", candidate.title, exc)
+
+        return heuristic_score(candidate, threads, self.settings, self.overrides)

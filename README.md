@@ -1,0 +1,76 @@
+# Amma's Cinema — Reddit-Curated Indian OTT Addon for Nuvio (Android TV)
+
+A zero-cost, self-updating **Nuvio / Stremio catalog addon** built specifically for Mom's Android TV movie nights.
+
+### What It Does Automatically
+- **Tracks Indian OTT releases only** (via OTTplay + JustWatch India GraphQL — no theatre/CAM prints).
+- **Enforces Mom's exact language & audio rules:**
+  - **Kannada (`kn`)**: Always eligible.
+  - **Telugu (`te`) & Hindi (`hi`)**: Always eligible (Mom understands 70–90%!), with a bonus badge when Kannada dub is also available.
+  - **Malayalam (`ml`) & Tamil (`ta`)**: **Strictly included ONLY when Kannada dubbed audio is verified on OTT** (via OTTplay Kannada catalog, JustWatch OTT audio tracks, or your manual override).
+- **Reads real Indian movie subreddits** (`r/ChitraLoka`, `r/tollywood`, `r/MalayalamMovies`, `r/kollywood`, `r/bollywood`, `r/IndianOTTbestof`, `r/IndianCinema`) using a 2-layer archival + live feed pipeline (**Arctic Shift + PullPush**) that doesn't break with Reddit `403` errors on GitHub Actions.
+- **Scores for Mom's taste using Gemini 2.5 Flash:**
+  - Loves: family entertainers, comedies, feel-good dramas, gripping thrillers/mysteries, romance, supernatural/horror-comedy, and **fun action/mass entertainers that also have comedy & story**.
+  - Filters out: heavy gore/extreme violence, explicit/vulgar content, very slow/depressing art-house films, and mindless non-stop fighting action flicks.
+- **Generates 5 clean Nuvio rows + a Companion Web Dashboard** hosted for **\$0/month on GitHub Pages**:
+  1. **New on OTT • Reddit Approved**
+  2. **All-Time Entertainers** *(rotates weekly so her TV home screen stays fresh!)*
+  3. **Feel-Good, Comedy & Family**
+  4. **Gripping Thrillers & Mysteries**
+  5. **Fun Action, Mass & Supernatural**
+
+---
+
+## 5-Minute Free Deployment (GitHub Actions + GitHub Pages)
+
+1. **Create a free Gemini API key** at [Google AI Studio](https://aistudio.google.com/apikey).
+2. **Push this folder to a public GitHub repository** (e.g., `amma-ott-nuvio`).
+3. **Add your secret:**
+   - Go to **Repo Settings → Secrets and variables → Actions → New repository secret**
+   - Name: `GEMINI_API_KEY` → paste your Gemini API key.
+   - *(Optional)* Add `TMDB_API_KEY` (free at themoviedb.org) for extra original-language verification on Netflix titles.
+4. **Enable GitHub Pages:**
+   - Go to **Repo Settings → Pages**
+   - Source: **Deploy from a branch** → Branch: `main`, Folder: `/docs` → **Save**.
+5. **Run it once right now:**
+   - Go to the **Actions** tab → **Update Amma's Cinema Nuvio Catalog** → click **Run workflow**.
+   - From then on, it auto-updates every **Wednesday & Saturday at 08:00 IST**!
+
+---
+
+## Setting Up Mom's Nuvio Android TV Profile
+
+1. Open your companion dashboard at:
+   `https://<your-username>.github.io/<your-repo>/`
+2. Click **Copy Nuvio URL** (`https://<your-username>.github.io/<your-repo>/manifest.json`).
+3. In **Nuvio on Android TV**:
+   - Create a dedicated **Mom** profile so her home screen only shows these curated rows.
+   - Open **Addons → Add/Install Addon** and paste the `manifest.json` URL.
+   - Open **Settings → Player → Preferred Audio Language** and set it to **Kannada**.
+
+---
+
+## Local Testing & Manual Controls
+
+### Run Locally
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+
+# Run with your Gemini API key:
+export GEMINI_API_KEY="your-key-here"
+python3 -m src.pipeline --max-score 30
+
+# Or preview locally right now on your LAN / TV:
+python3 -m src.serve_local --port 8787
+```
+
+### Mark Movies Watched, Pin Favorites, or Override Kannada Dubs
+Edit `config/overrides.json` (you can copy any movie's IMDb ID right from the dashboard):
+- `watched_imdb_ids`: Hide movies Mom already watched.
+- `blocked_imdb_ids`: Permanently hide any movie you don't want shown.
+- `pinned_recent` / `pinned_classics`: Pin specific movies to the very front of a row.
+- `kannada_dub_confirmed_imdb_ids`: Manually confirm a Tamil/Malayalam movie has Kannada audio if OTT trackers missed it.
+
+After editing `overrides.json`, run `python3 -m src.pipeline --rebuild-only` (or trigger the GitHub Action with `rebuild_only: true`) to update `docs/` in under a second!

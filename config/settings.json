@@ -1,0 +1,52 @@
+{
+  "addon": {
+    "id": "com.samarth.ammas.cinema",
+    "version": "1.0.0",
+    "name": "Amma's Cinema",
+    "description": "Reddit-vetted Indian OTT movies tailored for Mom — recent OTT drops & entertaining classics in Kannada, Telugu, Hindi, plus Malayalam & Tamil with confirmed Kannada audio.",
+    "logo": "https://raw.githubusercontent.com/novasaffire/amma-ott-nuvio/main/docs/icon.svg",
+    "enable_meta_verdict": false
+  },
+  "languages": {
+    "native_ok": ["kn", "te", "hi"],
+    "require_kannada_dub": ["ml", "ta"],
+    "allowed_original_languages": ["kn", "te", "hi", "ml", "ta"]
+  },
+  "discovery": {
+    "recent_window_months": 18,
+    "classic_min_year": 2000,
+    "justwatch_recent_pages": 3,
+    "justwatch_classic_pages": 4,
+    "justwatch_page_size": 40,
+    "min_imdb_votes_for_classics": 1500,
+    "min_imdb_score_prefilter": 5.5,
+    "max_new_candidates_to_score_per_run": 45
+  },
+  "scoring": {
+    "gemini_model": "gemini-2.5-flash",
+    "min_reddit_score_recent": 6.8,
+    "min_reddit_score_classic": 7.4,
+    "min_entertainment_score": 6.8,
+    "min_mom_fit_score": 7.0,
+    "rescore_after_days_if_low_evidence": 14,
+    "rescore_after_days_general": 120,
+    "use_gemini_search_fallback": true
+  },
+  "catalogs": {
+    "max_items_per_catalog": 50,
+    "weekly_shuffle_classics": true,
+    "pinned_top_classics_count": 6
+  },
+  "reddit": {
+    "subreddits_by_language": {
+      "kn": ["ChitraLoka", "IndianCinema", "IndianOTTbestof"],
+      "te": ["tollywood", "IndianCinema", "IndianOTTbestof"],
+      "hi": ["bollywood", "IndianOTTbestof", "IndianCinema"],
+      "ml": ["MalayalamMovies", "IndianCinema", "IndianOTTbestof"],
+      "ta": ["kollywood", "IndianCinema", "IndianOTTbestof"]
+    },
+    "arctic_shift_posts_per_sub": 100,
+    "max_threads_per_movie": 3,
+    "max_comments_per_thread": 10
+  }
+}

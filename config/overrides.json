@@ -1,0 +1,9 @@
+{
+  "_help": "Manual controls for Amma's Cinema. Use IMDb IDs (like tt15327088). Changes take effect on the next build or GitHub Actions run.",
+  "pinned_recent": [],
+  "pinned_classics": [],
+  "blocked_imdb_ids": [],
+  "watched_imdb_ids": [],
+  "kannada_dub_confirmed_imdb_ids": [],
+  "force_include": []
+}

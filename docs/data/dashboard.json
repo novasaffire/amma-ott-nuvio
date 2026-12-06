@@ -1,0 +1,1778 @@
+{
+  "addon_name": "Amma's Cinema",
+  "updated_at": "2026-12-06T07:27:19+00:00",
+  "rotation_week": "2026-W49",
+  "stats": {
+    "total_approved": 14,
+    "total_evaluated": 20,
+    "total_rejected": 6,
+    "recent_ott_count": 5,
+    "classics_count": 14
+  },
+  "catalogs": [
+    {
+      "id": "recent_ott",
+      "name": "New on OTT • Reddit Approved",
+      "subtitle": "Recent Indian OTT releases vetted by Redditors for Mom",
+      "items": [
+        {
+          "imdb_id": "tt43089752",
+          "title": "Summer Holidays",
+          "year": 2026,
+          "original_language": "te",
+          "original_language_name": "Telugu",
+          "audio_badge": "Telugu • Kannada Audio Available",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "SonyLIV",
+            "Sonyliv"
+          ],
+          "poster": "https://images.justwatch.com/poster/356465901/s718/summer-holidays.jpg",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Kids & Family"
+          ],
+          "imdb_rating": 9.7,
+          "reddit_score": 8.6,
+          "entertainment_score": 8.6,
+          "mom_fit_score": 8.6,
+          "mood_buckets": [
+            "family_comedy"
+          ],
+          "tags": [
+            "Comedy",
+            "Drama",
+            "Kids & Family"
+          ],
+          "reddit_verdict": "Discussed on r/tollywood (1 threads): positive audience buzz.",
+          "scored_with": "heuristic",
+          "confidence": "low",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "tollywood",
+              "title": "Peddi long weekend + summer holidays",
+              "permalink": "https://www.reddit.com/r/tollywood/comments/1qvuim2/peddi_long_weekend_summer_holidays/",
+              "score": 46,
+              "num_comments": 15
+            }
+          ]
+        },
+        {
+          "imdb_id": "tt37161651",
+          "title": "Chennai Love Story",
+          "year": 2026,
+          "original_language": "te",
+          "original_language_name": "Telugu",
+          "audio_badge": "Telugu • Kannada Audio Available",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "Sony Liv",
+            "SonyLIV",
+            "Sonyliv"
+          ],
+          "poster": "https://images.justwatch.com/poster/346721239/s718/chennai-love-story.jpg",
+          "genres": [
+            "Drama",
+            "Romance"
+          ],
+          "imdb_rating": 6.8,
+          "reddit_score": 7.1,
+          "entertainment_score": 7.1,
+          "mom_fit_score": 7.1,
+          "mood_buckets": [
+            "family_comedy"
+          ],
+          "tags": [
+            "Drama",
+            "Romance"
+          ],
+          "reddit_verdict": "Discussed on r/tollywood (3 threads): positive audience buzz.",
+          "scored_with": "heuristic",
+          "confidence": "medium",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "tollywood",
+              "title": "Just finished watching Chennai Love Story!",
+              "permalink": "https://www.reddit.com/r/tollywood/comments/1va136o/just_finished_watching_chennai_love_story/",
+              "score": 4,
+              "num_comments": 10
+            },
+            {
+              "subreddit": "tollywood",
+              "title": "Watched Chennai Love Story today",
+              "permalink": "https://www.reddit.com/r/tollywood/comments/1v9a6bd/watched_chennai_love_story_today/",
+              "score": 0,
+              "num_comments": 7
+            },
+            {
+              "subreddit": "tollywood",
+              "title": "Chennai Love Story or Cuckold Fantasy of Toxic Boyfriend’s Dead Ghost?",
+              "permalink": "https://www.reddit.com/r/tollywood/comments/1vo642v/chennai_love_story_or_cuckold_fantasy_of_toxic/",
+              "score": 62,
+              "num_comments": 19
+            }
+          ]
+        },
+        {
+          "imdb_id": "tt41101621",
+          "title": "Habeebi",
+          "year": 2026,
+          "original_language": "ta",
+          "original_language_name": "Tamil",
+          "audio_badge": "Tamil • Kannada Audio Confirmed",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "Sony Liv",
+            "SonyLIV",
+            "Sonyliv"
+          ],
+          "poster": "https://images.justwatch.com/poster/347823052/s718/habeebi.jpg",
+          "genres": [
+            "Drama",
+            "Romance"
+          ],
+          "imdb_rating": 7.5,
+          "reddit_score": 7.5,
+          "entertainment_score": 7.5,
+          "mom_fit_score": 7.5,
+          "mood_buckets": [
+            "family_comedy"
+          ],
+          "tags": [
+            "Drama",
+            "Romance"
+          ],
+          "reddit_verdict": "Discussed on r/kollywood (2 threads): positive audience buzz.",
+          "scored_with": "heuristic",
+          "confidence": "medium",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "kollywood",
+              "title": "Habeebi movie- Review Mwga thread",
+              "permalink": "https://www.reddit.com/r/kollywood/comments/1u4r0ea/habeebi_movie_review_mwga_thread/",
+              "score": 14,
+              "num_comments": 5
+            },
+            {
+              "subreddit": "kollywood",
+              "title": "IMDB image for “Habeebi” movie",
+              "permalink": "https://www.reddit.com/r/kollywood/comments/1uxesjw/imdb_image_for_habeebi_movie/",
+              "score": 46,
+              "num_comments": 9
+            }
+          ]
+        },
+        {
+          "imdb_id": "tt38721131",
+          "title": "Athiradi",
+          "year": 2026,
+          "original_language": "ml",
+          "original_language_name": "Malayalam",
+          "audio_badge": "Malayalam • Kannada Audio Confirmed",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "Sony Liv",
+            "SonyLIV",
+            "Sonyliv"
+          ],
+          "poster": "https://images.justwatch.com/poster/346550703/s718/athiradi.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Comedy",
+            "Drama"
+          ],
+          "imdb_rating": 6.7,
+          "reddit_score": 7.1,
+          "entertainment_score": 7.1,
+          "mom_fit_score": 7.1,
+          "mood_buckets": [
+            "family_comedy",
+            "fun_action_horror"
+          ],
+          "tags": [
+            "Action & Adventure",
+            "Comedy",
+            "Drama"
+          ],
+          "reddit_verdict": "Discussed on r/MalayalamMovies (1 threads): positive audience buzz.",
+          "scored_with": "heuristic",
+          "confidence": "low",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "MalayalamMovies",
+              "title": "Am i the only who liked these two together in athiradi",
+              "permalink": "https://www.reddit.com/r/MalayalamMovies/comments/1vkueru/am_i_the_only_who_liked_these_two_together_in/",
+              "score": 513,
+              "num_comments": 79
+            }
+          ]
+        },
+        {
+          "imdb_id": "tt32284154",
+          "title": "Rekhachithram",
+          "year": 2025,
+          "original_language": "hi",
+          "original_language_name": "Hindi",
+          "audio_badge": "Hindi • Kannada Audio Available",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "Sony Liv",
+            "SonyLIV",
+            "Sonyliv",
+            "VI movies and tv",
+            "aha"
+          ],
+          "poster": "https://images.justwatch.com/poster/323570118/s718/rekhachithram.jpg",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery & Thriller"
+          ],
+          "imdb_rating": 7.8,
+          "reddit_score": 7.8,
+          "entertainment_score": 7.8,
+          "mom_fit_score": 7.8,
+          "mood_buckets": [
+            "family_comedy",
+            "thrillers_mysteries"
+          ],
+          "tags": [
+            "Crime",
+            "Drama",
+            "Mystery & Thriller"
+          ],
+          "reddit_verdict": "Curated Indian OTT pick (add GEMINI_API_KEY for full AI Reddit review summaries).",
+          "scored_with": "heuristic",
+          "confidence": "medium",
+          "is_recent_ott": true,
+          "reddit_threads": []
+        }
+      ]
+    },
+    {
+      "id": "all_time_entertainers",
+      "name": "All-Time Entertainers",
+      "subtitle": "Beloved classics & hidden gems (rotated weekly)",
+      "items": [
+        {
+          "imdb_id": "tt43089752",
+          "title": "Summer Holidays",
+          "year": 2026,
+          "original_language": "te",
+          "original_language_name": "Telugu",
+          "audio_badge": "Telugu • Kannada Audio Available",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "SonyLIV",
+            "Sonyliv"
+          ],
+          "poster": "https://images.justwatch.com/poster/356465901/s718/summer-holidays.jpg",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Kids & Family"
+          ],
+          "imdb_rating": 9.7,
+          "reddit_score": 8.6,
+          "entertainment_score": 8.6,
+          "mom_fit_score": 8.6,
+          "mood_buckets": [
+            "family_comedy"
+          ],
+          "tags": [
+            "Comedy",
+            "Drama",
+            "Kids & Family"
+          ],
+          "reddit_verdict": "Discussed on r/tollywood (1 threads): positive audience buzz.",
+          "scored_with": "heuristic",
+          "confidence": "low",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "tollywood",
+              "title": "Peddi long weekend + summer holidays",
+              "permalink": "https://www.reddit.com/r/tollywood/comments/1qvuim2/peddi_long_weekend_summer_holidays/",
+              "score": 46,
+              "num_comments": 15
+            }
+          ]
+        },
+        {
+          "imdb_id": "tt1187043",
+          "title": "3 Idiots",
+          "year": 2009,
+          "original_language": "hi",
+          "original_language_name": "Hindi",
+          "audio_badge": "Hindi Audio",
+          "kannada_audio_confirmed": false,
+          "ott_providers": [
+            "JioHotstar"
+          ],
+          "poster": "https://images.justwatch.com/poster/115370120/s718/3-idiots.jpg",
+          "genres": [
+            "Comedy",
+            "Drama"
+          ],
+          "imdb_rating": 8.4,
+          "reddit_score": 8.2,
+          "entertainment_score": 8.2,
+          "mom_fit_score": 8.2,
+          "mood_buckets": [
+            "family_comedy"
+          ],
+          "tags": [
+            "Comedy",
+            "Drama"
+          ],
+          "reddit_verdict": "Curated Indian OTT pick (add GEMINI_API_KEY for full AI Reddit review summaries).",
+          "scored_with": "heuristic",
+          "confidence": "medium",
+          "is_recent_ott": false,
+          "reddit_threads": []
+        },
+        {
+          "imdb_id": "tt23849204",
+          "title": "12th Fail",
+          "year": 2023,
+          "original_language": "hi",
+          "original_language_name": "Hindi",
+          "audio_badge": "Hindi • Kannada Audio Available",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "JioHotstar"
+          ],
+          "poster": "https://images.justwatch.com/poster/309089240/s718/12th-fail.jpg",
+          "genres": [
+            "Drama"
+          ],
+          "imdb_rating": 8.6,
+          "reddit_score": 8.2,
+          "entertainment_score": 8.2,
+          "mom_fit_score": 8.2,
+          "mood_buckets": [
+            "family_comedy"
+          ],
+          "tags": [
+            "Drama"
+          ],
+          "reddit_verdict": "Curated Indian OTT pick (add GEMINI_API_KEY for full AI Reddit review summaries).",
+          "scored_with": "heuristic",
+          "confidence": "medium",
+          "is_recent_ott": false,
+          "reddit_threads": []
+        },
+        {
+          "imdb_id": "tt7466810",
+          "title": "777 Charlie",
+          "year": 2022,
+          "original_language": "kn",
+          "original_language_name": "Kannada",
+          "audio_badge": "Kannada Original",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "Amazon Prime Video",
+            "JioHotstar",
+            "VI movies and tv"
+          ],
+          "poster": "https://images.justwatch.com/poster/191702659/s718/777-charlie.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Comedy",
+            "Drama"
+          ],
+          "imdb_rating": 8.6,
+          "reddit_score": 8.2,
+          "entertainment_score": 8.2,
+          "mom_fit_score": 8.2,
+          "mood_buckets": [
+            "family_comedy",
+            "fun_action_horror"
+          ],
+          "tags": [
+            "Action & Adventure",
+            "Comedy",
+            "Drama"
+          ],
+          "reddit_verdict": "Curated Indian OTT pick (add GEMINI_API_KEY for full AI Reddit review summaries).",
+          "scored_with": "heuristic",
+          "confidence": "medium",
+          "is_recent_ott": false,
+          "reddit_threads": []
+        },
+        {
+          "imdb_id": "tt26458038",
+          "title": "Manjummel Boys",
+          "year": 2024,
+          "original_language": "ml",
+          "original_language_name": "Malayalam",
+          "audio_badge": "Malayalam • Kannada Audio Confirmed",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "JioHotstar"
+          ],
+          "poster": "https://images.justwatch.com/poster/316584087/s718/manjummel-boys.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Drama",
+            "Mystery & Thriller"
+          ],
+          "imdb_rating": 8.2,
+          "reddit_score": 8.2,
+          "entertainment_score": 8.2,
+          "mom_fit_score": 8.2,
+          "mood_buckets": [
+            "family_comedy",
+            "thrillers_mysteries"
+          ],
+          "tags": [
+            "Action & Adventure",
+            "Drama",
+            "Mystery & Thriller"
+          ],
+          "reddit_verdict": "Curated Indian OTT pick (add GEMINI_API_KEY for full AI Reddit review summaries).",
+          "scored_with": "heuristic",
+          "confidence": "medium",
+          "is_recent_ott": false,
+          "reddit_threads": []
+        },
+        {
+          "imdb_id": "tt8948790",
+          "title": "Jersey",
+          "year": 2019,
+          "original_language": "te",
+          "original_language_name": "Telugu",
+          "audio_badge": "Telugu • Kannada Audio Available",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "JioHotstar",
+            "Sun Nxt",
+            "VI movies and tv",
+            "Zee5"
+          ],
+          "poster": "https://images.justwatch.com/poster/125540483/s718/jersey.jpg",
+          "genres": [
+            "Drama",
+            "Sport"
+          ],
+          "imdb_rating": 8.5,
+          "reddit_score": 8.2,
+          "entertainment_score": 8.2,
+          "mom_fit_score": 8.2,
+          "mood_buckets": [
+            "family_comedy"
+          ],
+          "tags": [
+            "Drama",
+            "Sport"
+          ],
+          "reddit_verdict": "Curated Indian OTT pick (add GEMINI_API_KEY for full AI Reddit review summaries).",
+          "scored_with": "heuristic",
+          "confidence": "medium",
+          "is_recent_ott": false,
+          "reddit_threads": []
+        },
+        {
+          "imdb_id": "tt9179430",
+          "title": "Vikram",
+          "year": 2022,
+          "original_language": "ta",
+          "original_language_name": "Tamil",
+          "audio_badge": "Tamil • Kannada Audio Confirmed",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "JioHotstar",
+            "VI movies and tv"
+          ],
+          "poster": "https://images.justwatch.com/poster/281711514/s718/vikram-2021.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Crime",
+            "Drama",
+            "Mystery & Thriller"
+          ],
+          "imdb_rating": 8.3,
+          "reddit_score": 7.7,
+          "entertainment_score": 7.7,
+          "mom_fit_score": 7.7,
+          "mood_buckets": [
+            "family_comedy",
+            "thrillers_mysteries"
+          ],
+          "tags": [
+            "Action & Adventure",
+            "Crime",
+            "Drama"
+          ],
+          "reddit_verdict": "Discussed on r/IndianCinema (1 threads): positive audience buzz.",
+          "scored_with": "heuristic",
+          "confidence": "low",
+          "is_recent_ott": false,
+          "reddit_threads": [
+            {
+              "subreddit": "IndianCinema",
+              "title": "Vikram was a character-driven film, while Leo felt like a star-driven film.",
+              "permalink": "https://www.reddit.com/r/IndianCinema/comments/1ydjz7u/vikram_was_a_characterdriven_film_while_leo_felt/",
+              "score": 69,
+              "num_comments": 15
+            }
+          ]
+        },
+        {
+          "imdb_id": "tt37161651",
+          "title": "Chennai Love Story",
+          "year": 2026,
+          "original_language": "te",
+          "original_language_name": "Telugu",
+          "audio_badge": "Telugu • Kannada Audio Available",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "Sony Liv",
+            "SonyLIV",
+            "Sonyliv"
+          ],
+          "poster": "https://images.justwatch.com/poster/346721239/s718/chennai-love-story.jpg",
+          "genres": [
+            "Drama",
+            "Romance"
+          ],
+          "imdb_rating": 6.8,
+          "reddit_score": 7.1,
+          "entertainment_score": 7.1,
+          "mom_fit_score": 7.1,
+          "mood_buckets": [
+            "family_comedy"
+          ],
+          "tags": [
+            "Drama",
+            "Romance"
+          ],
+          "reddit_verdict": "Discussed on r/tollywood (3 threads): positive audience buzz.",
+          "scored_with": "heuristic",
+          "confidence": "medium",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "tollywood",
+              "title": "Just finished watching Chennai Love Story!",
+              "permalink": "https://www.reddit.com/r/tollywood/comments/1va136o/just_finished_watching_chennai_love_story/",
+              "score": 4,
+              "num_comments": 10
+            },
+            {
+              "subreddit": "tollywood",
+              "title": "Watched Chennai Love Story today",
+              "permalink": "https://www.reddit.com/r/tollywood/comments/1v9a6bd/watched_chennai_love_story_today/",
+              "score": 0,
+              "num_comments": 7
+            },
+            {
+              "subreddit": "tollywood",
+              "title": "Chennai Love Story or Cuckold Fantasy of Toxic Boyfriend’s Dead Ghost?",
+              "permalink": "https://www.reddit.com/r/tollywood/comments/1vo642v/chennai_love_story_or_cuckold_fantasy_of_toxic/",
+              "score": 62,
+              "num_comments": 19
+            }
+          ]
+        },
+        {
+          "imdb_id": "tt38721131",
+          "title": "Athiradi",
+          "year": 2026,
+          "original_language": "ml",
+          "original_language_name": "Malayalam",
+          "audio_badge": "Malayalam • Kannada Audio Confirmed",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "Sony Liv",
+            "SonyLIV",
+            "Sonyliv"
+          ],
+          "poster": "https://images.justwatch.com/poster/346550703/s718/athiradi.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Comedy",
+            "Drama"
+          ],
+          "imdb_rating": 6.7,
+          "reddit_score": 7.1,
+          "entertainment_score": 7.1,
+          "mom_fit_score": 7.1,
+          "mood_buckets": [
+            "family_comedy",
+            "fun_action_horror"
+          ],
+          "tags": [
+            "Action & Adventure",
+            "Comedy",
+            "Drama"
+          ],
+          "reddit_verdict": "Discussed on r/MalayalamMovies (1 threads): positive audience buzz.",
+          "scored_with": "heuristic",
+          "confidence": "low",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "MalayalamMovies",
+              "title": "Am i the only who liked these two together in athiradi",
+              "permalink": "https://www.reddit.com/r/MalayalamMovies/comments/1vkueru/am_i_the_only_who_liked_these_two_together_in/",
+              "score": 513,
+              "num_comments": 79
+            }
+          ]
+        },
+        {
+          "imdb_id": "tt41101621",
+          "title": "Habeebi",
+          "year": 2026,
+          "original_language": "ta",
+          "original_language_name": "Tamil",
+          "audio_badge": "Tamil • Kannada Audio Confirmed",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "Sony Liv",
+            "SonyLIV",
+            "Sonyliv"
+          ],
+          "poster": "https://images.justwatch.com/poster/347823052/s718/habeebi.jpg",
+          "genres": [
+            "Drama",
+            "Romance"
+          ],
+          "imdb_rating": 7.5,
+          "reddit_score": 7.5,
+          "entertainment_score": 7.5,
+          "mom_fit_score": 7.5,
+          "mood_buckets": [
+            "family_comedy"
+          ],
+          "tags": [
+            "Drama",
+            "Romance"
+          ],
+          "reddit_verdict": "Discussed on r/kollywood (2 threads): positive audience buzz.",
+          "scored_with": "heuristic",
+          "confidence": "medium",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "kollywood",
+              "title": "Habeebi movie- Review Mwga thread",
+              "permalink": "https://www.reddit.com/r/kollywood/comments/1u4r0ea/habeebi_movie_review_mwga_thread/",
+              "score": 14,
+              "num_comments": 5
+            },
+            {
+              "subreddit": "kollywood",
+              "title": "IMDB image for “Habeebi” movie",
+              "permalink": "https://www.reddit.com/r/kollywood/comments/1uxesjw/imdb_image_for_habeebi_movie/",
+              "score": 46,
+              "num_comments": 9
+            }
+          ]
+        },
+        {
+          "imdb_id": "tt4909506",
+          "title": "Godhi Banna Sadharana Mykattu",
+          "year": 2016,
+          "original_language": "kn",
+          "original_language_name": "Kannada",
+          "audio_badge": "Kannada Original",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "JioHotstar",
+            "VI movies and tv"
+          ],
+          "poster": "https://images.justwatch.com/poster/321263443/s718/godhi-banna-sadharana-mykattu.jpg",
+          "genres": [
+            "Drama",
+            "Kids & Family",
+            "Mystery & Thriller"
+          ],
+          "imdb_rating": 8.6,
+          "reddit_score": 8.2,
+          "entertainment_score": 8.2,
+          "mom_fit_score": 8.2,
+          "mood_buckets": [
+            "family_comedy",
+            "thrillers_mysteries"
+          ],
+          "tags": [
+            "Drama",
+            "Kids & Family",
+            "Mystery & Thriller"
+          ],
+          "reddit_verdict": "Curated Indian OTT pick (add GEMINI_API_KEY for full AI Reddit review summaries).",
+          "scored_with": "heuristic",
+          "confidence": "medium",
+          "is_recent_ott": false,
+          "reddit_threads": []
+        },
+        {
+          "imdb_id": "tt32284154",
+          "title": "Rekhachithram",
+          "year": 2025,
+          "original_language": "hi",
+          "original_language_name": "Hindi",
+          "audio_badge": "Hindi • Kannada Audio Available",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "Sony Liv",
+            "SonyLIV",
+            "Sonyliv",
+            "VI movies and tv",
+            "aha"
+          ],
+          "poster": "https://images.justwatch.com/poster/323570118/s718/rekhachithram.jpg",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery & Thriller"
+          ],
+          "imdb_rating": 7.8,
+          "reddit_score": 7.8,
+          "entertainment_score": 7.8,
+          "mom_fit_score": 7.8,
+          "mood_buckets": [
+            "family_comedy",
+            "thrillers_mysteries"
+          ],
+          "tags": [
+            "Crime",
+            "Drama",
+            "Mystery & Thriller"
+          ],
+          "reddit_verdict": "Curated Indian OTT pick (add GEMINI_API_KEY for full AI Reddit review summaries).",
+          "scored_with": "heuristic",
+          "confidence": "medium",
+          "is_recent_ott": true,
+          "reddit_threads": []
+        },
+        {
+          "imdb_id": "tt9006564",
+          "title": "2018 - Everyone Is a Hero",
+          "year": 2023,
+          "original_language": "ml",
+          "original_language_name": "Malayalam",
+          "audio_badge": "Malayalam • Kannada Audio Confirmed",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "Sony Liv",
+            "Sonyliv",
+            "VI movies and tv"
+          ],
+          "poster": "https://images.justwatch.com/poster/305267760/s718/2018-2023.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Drama",
+            "Mystery & Thriller"
+          ],
+          "imdb_rating": 8.3,
+          "reddit_score": 8.2,
+          "entertainment_score": 8.2,
+          "mom_fit_score": 8.2,
+          "mood_buckets": [
+            "family_comedy",
+            "thrillers_mysteries"
+          ],
+          "tags": [
+            "Action & Adventure",
+            "Drama",
+            "Mystery & Thriller"
+          ],
+          "reddit_verdict": "Curated Indian OTT pick (add GEMINI_API_KEY for full AI Reddit review summaries).",
+          "scored_with": "heuristic",
+          "confidence": "medium",
+          "is_recent_ott": false,
+          "reddit_threads": []
+        },
+        {
+          "imdb_id": "tt20850406",
+          "title": "Sita Ramam",
+          "year": 2022,
+          "original_language": "te",
+          "original_language_name": "Telugu",
+          "audio_badge": "Telugu • Kannada Audio Available",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "Amazon MX Player",
+            "Amazon Prime Video",
+            "Amazon Prime Video Free",
+            "JioHotstar",
+            "MX Player"
+          ],
+          "poster": "https://images.justwatch.com/poster/342113326/s718/sita-ramam.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Drama",
+            "History",
+            "Romance"
+          ],
+          "imdb_rating": 8.5,
+          "reddit_score": 7.9,
+          "entertainment_score": 7.9,
+          "mom_fit_score": 7.9,
+          "mood_buckets": [
+            "family_comedy",
+            "fun_action_horror"
+          ],
+          "tags": [
+            "Action & Adventure",
+            "Drama",
+            "History"
+          ],
+          "reddit_verdict": "Discussed on r/tollywood (1 threads): positive audience buzz.",
+          "scored_with": "heuristic",
+          "confidence": "low",
+          "is_recent_ott": false,
+          "reddit_threads": [
+            {
+              "subreddit": "tollywood",
+              "title": "Theory on Sita Ramam question",
+              "permalink": "https://www.reddit.com/r/tollywood/comments/1ydi5ah/theory_on_sita_ramam_question/",
+              "score": 6,
+              "num_comments": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "family_comedy",
+      "name": "Feel-Good, Comedy & Family",
+      "subtitle": "Heartwarming dramas & laugh-out-loud family watches",
+      "items": [
+        {
+          "imdb_id": "tt43089752",
+          "title": "Summer Holidays",
+          "year": 2026,
+          "original_language": "te",
+          "original_language_name": "Telugu",
+          "audio_badge": "Telugu • Kannada Audio Available",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "SonyLIV",
+            "Sonyliv"
+          ],
+          "poster": "https://images.justwatch.com/poster/356465901/s718/summer-holidays.jpg",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Kids & Family"
+          ],
+          "imdb_rating": 9.7,
+          "reddit_score": 8.6,
+          "entertainment_score": 8.6,
+          "mom_fit_score": 8.6,
+          "mood_buckets": [
+            "family_comedy"
+          ],
+          "tags": [
+            "Comedy",
+            "Drama",
+            "Kids & Family"
+          ],
+          "reddit_verdict": "Discussed on r/tollywood (1 threads): positive audience buzz.",
+          "scored_with": "heuristic",
+          "confidence": "low",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "tollywood",
+              "title": "Peddi long weekend + summer holidays",
+              "permalink": "https://www.reddit.com/r/tollywood/comments/1qvuim2/peddi_long_weekend_summer_holidays/",
+              "score": 46,
+              "num_comments": 15
+            }
+          ]
+        },
+        {
+          "imdb_id": "tt26458038",
+          "title": "Manjummel Boys",
+          "year": 2024,
+          "original_language": "ml",
+          "original_language_name": "Malayalam",
+          "audio_badge": "Malayalam • Kannada Audio Confirmed",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "JioHotstar"
+          ],
+          "poster": "https://images.justwatch.com/poster/316584087/s718/manjummel-boys.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Drama",
+            "Mystery & Thriller"
+          ],
+          "imdb_rating": 8.2,
+          "reddit_score": 8.2,
+          "entertainment_score": 8.2,
+          "mom_fit_score": 8.2,
+          "mood_buckets": [
+            "family_comedy",
+            "thrillers_mysteries"
+          ],
+          "tags": [
+            "Action & Adventure",
+            "Drama",
+            "Mystery & Thriller"
+          ],
+          "reddit_verdict": "Curated Indian OTT pick (add GEMINI_API_KEY for full AI Reddit review summaries).",
+          "scored_with": "heuristic",
+          "confidence": "medium",
+          "is_recent_ott": false,
+          "reddit_threads": []
+        },
+        {
+          "imdb_id": "tt23849204",
+          "title": "12th Fail",
+          "year": 2023,
+          "original_language": "hi",
+          "original_language_name": "Hindi",
+          "audio_badge": "Hindi • Kannada Audio Available",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "JioHotstar"
+          ],
+          "poster": "https://images.justwatch.com/poster/309089240/s718/12th-fail.jpg",
+          "genres": [
+            "Drama"
+          ],
+          "imdb_rating": 8.6,
+          "reddit_score": 8.2,
+          "entertainment_score": 8.2,
+          "mom_fit_score": 8.2,
+          "mood_buckets": [
+            "family_comedy"
+          ],
+          "tags": [
+            "Drama"
+          ],
+          "reddit_verdict": "Curated Indian OTT pick (add GEMINI_API_KEY for full AI Reddit review summaries).",
+          "scored_with": "heuristic",
+          "confidence": "medium",
+          "is_recent_ott": false,
+          "reddit_threads": []
+        },
+        {
+          "imdb_id": "tt9006564",
+          "title": "2018 - Everyone Is a Hero",
+          "year": 2023,
+          "original_language": "ml",
+          "original_language_name": "Malayalam",
+          "audio_badge": "Malayalam • Kannada Audio Confirmed",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "Sony Liv",
+            "Sonyliv",
+            "VI movies and tv"
+          ],
+          "poster": "https://images.justwatch.com/poster/305267760/s718/2018-2023.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Drama",
+            "Mystery & Thriller"
+          ],
+          "imdb_rating": 8.3,
+          "reddit_score": 8.2,
+          "entertainment_score": 8.2,
+          "mom_fit_score": 8.2,
+          "mood_buckets": [
+            "family_comedy",
+            "thrillers_mysteries"
+          ],
+          "tags": [
+            "Action & Adventure",
+            "Drama",
+            "Mystery & Thriller"
+          ],
+          "reddit_verdict": "Curated Indian OTT pick (add GEMINI_API_KEY for full AI Reddit review summaries).",
+          "scored_with": "heuristic",
+          "confidence": "medium",
+          "is_recent_ott": false,
+          "reddit_threads": []
+        },
+        {
+          "imdb_id": "tt7466810",
+          "title": "777 Charlie",
+          "year": 2022,
+          "original_language": "kn",
+          "original_language_name": "Kannada",
+          "audio_badge": "Kannada Original",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "Amazon Prime Video",
+            "JioHotstar",
+            "VI movies and tv"
+          ],
+          "poster": "https://images.justwatch.com/poster/191702659/s718/777-charlie.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Comedy",
+            "Drama"
+          ],
+          "imdb_rating": 8.6,
+          "reddit_score": 8.2,
+          "entertainment_score": 8.2,
+          "mom_fit_score": 8.2,
+          "mood_buckets": [
+            "family_comedy",
+            "fun_action_horror"
+          ],
+          "tags": [
+            "Action & Adventure",
+            "Comedy",
+            "Drama"
+          ],
+          "reddit_verdict": "Curated Indian OTT pick (add GEMINI_API_KEY for full AI Reddit review summaries).",
+          "scored_with": "heuristic",
+          "confidence": "medium",
+          "is_recent_ott": false,
+          "reddit_threads": []
+        },
+        {
+          "imdb_id": "tt8948790",
+          "title": "Jersey",
+          "year": 2019,
+          "original_language": "te",
+          "original_language_name": "Telugu",
+          "audio_badge": "Telugu • Kannada Audio Available",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "JioHotstar",
+            "Sun Nxt",
+            "VI movies and tv",
+            "Zee5"
+          ],
+          "poster": "https://images.justwatch.com/poster/125540483/s718/jersey.jpg",
+          "genres": [
+            "Drama",
+            "Sport"
+          ],
+          "imdb_rating": 8.5,
+          "reddit_score": 8.2,
+          "entertainment_score": 8.2,
+          "mom_fit_score": 8.2,
+          "mood_buckets": [
+            "family_comedy"
+          ],
+          "tags": [
+            "Drama",
+            "Sport"
+          ],
+          "reddit_verdict": "Curated Indian OTT pick (add GEMINI_API_KEY for full AI Reddit review summaries).",
+          "scored_with": "heuristic",
+          "confidence": "medium",
+          "is_recent_ott": false,
+          "reddit_threads": []
+        },
+        {
+          "imdb_id": "tt4909506",
+          "title": "Godhi Banna Sadharana Mykattu",
+          "year": 2016,
+          "original_language": "kn",
+          "original_language_name": "Kannada",
+          "audio_badge": "Kannada Original",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "JioHotstar",
+            "VI movies and tv"
+          ],
+          "poster": "https://images.justwatch.com/poster/321263443/s718/godhi-banna-sadharana-mykattu.jpg",
+          "genres": [
+            "Drama",
+            "Kids & Family",
+            "Mystery & Thriller"
+          ],
+          "imdb_rating": 8.6,
+          "reddit_score": 8.2,
+          "entertainment_score": 8.2,
+          "mom_fit_score": 8.2,
+          "mood_buckets": [
+            "family_comedy",
+            "thrillers_mysteries"
+          ],
+          "tags": [
+            "Drama",
+            "Kids & Family",
+            "Mystery & Thriller"
+          ],
+          "reddit_verdict": "Curated Indian OTT pick (add GEMINI_API_KEY for full AI Reddit review summaries).",
+          "scored_with": "heuristic",
+          "confidence": "medium",
+          "is_recent_ott": false,
+          "reddit_threads": []
+        },
+        {
+          "imdb_id": "tt1187043",
+          "title": "3 Idiots",
+          "year": 2009,
+          "original_language": "hi",
+          "original_language_name": "Hindi",
+          "audio_badge": "Hindi Audio",
+          "kannada_audio_confirmed": false,
+          "ott_providers": [
+            "JioHotstar"
+          ],
+          "poster": "https://images.justwatch.com/poster/115370120/s718/3-idiots.jpg",
+          "genres": [
+            "Comedy",
+            "Drama"
+          ],
+          "imdb_rating": 8.4,
+          "reddit_score": 8.2,
+          "entertainment_score": 8.2,
+          "mom_fit_score": 8.2,
+          "mood_buckets": [
+            "family_comedy"
+          ],
+          "tags": [
+            "Comedy",
+            "Drama"
+          ],
+          "reddit_verdict": "Curated Indian OTT pick (add GEMINI_API_KEY for full AI Reddit review summaries).",
+          "scored_with": "heuristic",
+          "confidence": "medium",
+          "is_recent_ott": false,
+          "reddit_threads": []
+        },
+        {
+          "imdb_id": "tt20850406",
+          "title": "Sita Ramam",
+          "year": 2022,
+          "original_language": "te",
+          "original_language_name": "Telugu",
+          "audio_badge": "Telugu • Kannada Audio Available",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "Amazon MX Player",
+            "Amazon Prime Video",
+            "Amazon Prime Video Free",
+            "JioHotstar",
+            "MX Player"
+          ],
+          "poster": "https://images.justwatch.com/poster/342113326/s718/sita-ramam.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Drama",
+            "History",
+            "Romance"
+          ],
+          "imdb_rating": 8.5,
+          "reddit_score": 7.9,
+          "entertainment_score": 7.9,
+          "mom_fit_score": 7.9,
+          "mood_buckets": [
+            "family_comedy",
+            "fun_action_horror"
+          ],
+          "tags": [
+            "Action & Adventure",
+            "Drama",
+            "History"
+          ],
+          "reddit_verdict": "Discussed on r/tollywood (1 threads): positive audience buzz.",
+          "scored_with": "heuristic",
+          "confidence": "low",
+          "is_recent_ott": false,
+          "reddit_threads": [
+            {
+              "subreddit": "tollywood",
+              "title": "Theory on Sita Ramam question",
+              "permalink": "https://www.reddit.com/r/tollywood/comments/1ydi5ah/theory_on_sita_ramam_question/",
+              "score": 6,
+              "num_comments": 2
+            }
+          ]
+        },
+        {
+          "imdb_id": "tt32284154",
+          "title": "Rekhachithram",
+          "year": 2025,
+          "original_language": "hi",
+          "original_language_name": "Hindi",
+          "audio_badge": "Hindi • Kannada Audio Available",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "Sony Liv",
+            "SonyLIV",
+            "Sonyliv",
+            "VI movies and tv",
+            "aha"
+          ],
+          "poster": "https://images.justwatch.com/poster/323570118/s718/rekhachithram.jpg",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery & Thriller"
+          ],
+          "imdb_rating": 7.8,
+          "reddit_score": 7.8,
+          "entertainment_score": 7.8,
+          "mom_fit_score": 7.8,
+          "mood_buckets": [
+            "family_comedy",
+            "thrillers_mysteries"
+          ],
+          "tags": [
+            "Crime",
+            "Drama",
+            "Mystery & Thriller"
+          ],
+          "reddit_verdict": "Curated Indian OTT pick (add GEMINI_API_KEY for full AI Reddit review summaries).",
+          "scored_with": "heuristic",
+          "confidence": "medium",
+          "is_recent_ott": true,
+          "reddit_threads": []
+        },
+        {
+          "imdb_id": "tt9179430",
+          "title": "Vikram",
+          "year": 2022,
+          "original_language": "ta",
+          "original_language_name": "Tamil",
+          "audio_badge": "Tamil • Kannada Audio Confirmed",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "JioHotstar",
+            "VI movies and tv"
+          ],
+          "poster": "https://images.justwatch.com/poster/281711514/s718/vikram-2021.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Crime",
+            "Drama",
+            "Mystery & Thriller"
+          ],
+          "imdb_rating": 8.3,
+          "reddit_score": 7.7,
+          "entertainment_score": 7.7,
+          "mom_fit_score": 7.7,
+          "mood_buckets": [
+            "family_comedy",
+            "thrillers_mysteries"
+          ],
+          "tags": [
+            "Action & Adventure",
+            "Crime",
+            "Drama"
+          ],
+          "reddit_verdict": "Discussed on r/IndianCinema (1 threads): positive audience buzz.",
+          "scored_with": "heuristic",
+          "confidence": "low",
+          "is_recent_ott": false,
+          "reddit_threads": [
+            {
+              "subreddit": "IndianCinema",
+              "title": "Vikram was a character-driven film, while Leo felt like a star-driven film.",
+              "permalink": "https://www.reddit.com/r/IndianCinema/comments/1ydjz7u/vikram_was_a_characterdriven_film_while_leo_felt/",
+              "score": 69,
+              "num_comments": 15
+            }
+          ]
+        },
+        {
+          "imdb_id": "tt41101621",
+          "title": "Habeebi",
+          "year": 2026,
+          "original_language": "ta",
+          "original_language_name": "Tamil",
+          "audio_badge": "Tamil • Kannada Audio Confirmed",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "Sony Liv",
+            "SonyLIV",
+            "Sonyliv"
+          ],
+          "poster": "https://images.justwatch.com/poster/347823052/s718/habeebi.jpg",
+          "genres": [
+            "Drama",
+            "Romance"
+          ],
+          "imdb_rating": 7.5,
+          "reddit_score": 7.5,
+          "entertainment_score": 7.5,
+          "mom_fit_score": 7.5,
+          "mood_buckets": [
+            "family_comedy"
+          ],
+          "tags": [
+            "Drama",
+            "Romance"
+          ],
+          "reddit_verdict": "Discussed on r/kollywood (2 threads): positive audience buzz.",
+          "scored_with": "heuristic",
+          "confidence": "medium",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "kollywood",
+              "title": "Habeebi movie- Review Mwga thread",
+              "permalink": "https://www.reddit.com/r/kollywood/comments/1u4r0ea/habeebi_movie_review_mwga_thread/",
+              "score": 14,
+              "num_comments": 5
+            },
+            {
+              "subreddit": "kollywood",
+              "title": "IMDB image for “Habeebi” movie",
+              "permalink": "https://www.reddit.com/r/kollywood/comments/1uxesjw/imdb_image_for_habeebi_movie/",
+              "score": 46,
+              "num_comments": 9
+            }
+          ]
+        },
+        {
+          "imdb_id": "tt37161651",
+          "title": "Chennai Love Story",
+          "year": 2026,
+          "original_language": "te",
+          "original_language_name": "Telugu",
+          "audio_badge": "Telugu • Kannada Audio Available",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "Sony Liv",
+            "SonyLIV",
+            "Sonyliv"
+          ],
+          "poster": "https://images.justwatch.com/poster/346721239/s718/chennai-love-story.jpg",
+          "genres": [
+            "Drama",
+            "Romance"
+          ],
+          "imdb_rating": 6.8,
+          "reddit_score": 7.1,
+          "entertainment_score": 7.1,
+          "mom_fit_score": 7.1,
+          "mood_buckets": [
+            "family_comedy"
+          ],
+          "tags": [
+            "Drama",
+            "Romance"
+          ],
+          "reddit_verdict": "Discussed on r/tollywood (3 threads): positive audience buzz.",
+          "scored_with": "heuristic",
+          "confidence": "medium",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "tollywood",
+              "title": "Just finished watching Chennai Love Story!",
+              "permalink": "https://www.reddit.com/r/tollywood/comments/1va136o/just_finished_watching_chennai_love_story/",
+              "score": 4,
+              "num_comments": 10
+            },
+            {
+              "subreddit": "tollywood",
+              "title": "Watched Chennai Love Story today",
+              "permalink": "https://www.reddit.com/r/tollywood/comments/1v9a6bd/watched_chennai_love_story_today/",
+              "score": 0,
+              "num_comments": 7
+            },
+            {
+              "subreddit": "tollywood",
+              "title": "Chennai Love Story or Cuckold Fantasy of Toxic Boyfriend’s Dead Ghost?",
+              "permalink": "https://www.reddit.com/r/tollywood/comments/1vo642v/chennai_love_story_or_cuckold_fantasy_of_toxic/",
+              "score": 62,
+              "num_comments": 19
+            }
+          ]
+        },
+        {
+          "imdb_id": "tt38721131",
+          "title": "Athiradi",
+          "year": 2026,
+          "original_language": "ml",
+          "original_language_name": "Malayalam",
+          "audio_badge": "Malayalam • Kannada Audio Confirmed",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "Sony Liv",
+            "SonyLIV",
+            "Sonyliv"
+          ],
+          "poster": "https://images.justwatch.com/poster/346550703/s718/athiradi.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Comedy",
+            "Drama"
+          ],
+          "imdb_rating": 6.7,
+          "reddit_score": 7.1,
+          "entertainment_score": 7.1,
+          "mom_fit_score": 7.1,
+          "mood_buckets": [
+            "family_comedy",
+            "fun_action_horror"
+          ],
+          "tags": [
+            "Action & Adventure",
+            "Comedy",
+            "Drama"
+          ],
+          "reddit_verdict": "Discussed on r/MalayalamMovies (1 threads): positive audience buzz.",
+          "scored_with": "heuristic",
+          "confidence": "low",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "MalayalamMovies",
+              "title": "Am i the only who liked these two together in athiradi",
+              "permalink": "https://www.reddit.com/r/MalayalamMovies/comments/1vkueru/am_i_the_only_who_liked_these_two_together_in/",
+              "score": 513,
+              "num_comments": 79
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thrillers_mysteries",
+      "name": "Gripping Thrillers & Mysteries",
+      "subtitle": "Smart suspense & twists without extreme gore",
+      "items": [
+        {
+          "imdb_id": "tt26458038",
+          "title": "Manjummel Boys",
+          "year": 2024,
+          "original_language": "ml",
+          "original_language_name": "Malayalam",
+          "audio_badge": "Malayalam • Kannada Audio Confirmed",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "JioHotstar"
+          ],
+          "poster": "https://images.justwatch.com/poster/316584087/s718/manjummel-boys.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Drama",
+            "Mystery & Thriller"
+          ],
+          "imdb_rating": 8.2,
+          "reddit_score": 8.2,
+          "entertainment_score": 8.2,
+          "mom_fit_score": 8.2,
+          "mood_buckets": [
+            "family_comedy",
+            "thrillers_mysteries"
+          ],
+          "tags": [
+            "Action & Adventure",
+            "Drama",
+            "Mystery & Thriller"
+          ],
+          "reddit_verdict": "Curated Indian OTT pick (add GEMINI_API_KEY for full AI Reddit review summaries).",
+          "scored_with": "heuristic",
+          "confidence": "medium",
+          "is_recent_ott": false,
+          "reddit_threads": []
+        },
+        {
+          "imdb_id": "tt9006564",
+          "title": "2018 - Everyone Is a Hero",
+          "year": 2023,
+          "original_language": "ml",
+          "original_language_name": "Malayalam",
+          "audio_badge": "Malayalam • Kannada Audio Confirmed",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "Sony Liv",
+            "Sonyliv",
+            "VI movies and tv"
+          ],
+          "poster": "https://images.justwatch.com/poster/305267760/s718/2018-2023.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Drama",
+            "Mystery & Thriller"
+          ],
+          "imdb_rating": 8.3,
+          "reddit_score": 8.2,
+          "entertainment_score": 8.2,
+          "mom_fit_score": 8.2,
+          "mood_buckets": [
+            "family_comedy",
+            "thrillers_mysteries"
+          ],
+          "tags": [
+            "Action & Adventure",
+            "Drama",
+            "Mystery & Thriller"
+          ],
+          "reddit_verdict": "Curated Indian OTT pick (add GEMINI_API_KEY for full AI Reddit review summaries).",
+          "scored_with": "heuristic",
+          "confidence": "medium",
+          "is_recent_ott": false,
+          "reddit_threads": []
+        },
+        {
+          "imdb_id": "tt4909506",
+          "title": "Godhi Banna Sadharana Mykattu",
+          "year": 2016,
+          "original_language": "kn",
+          "original_language_name": "Kannada",
+          "audio_badge": "Kannada Original",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "JioHotstar",
+            "VI movies and tv"
+          ],
+          "poster": "https://images.justwatch.com/poster/321263443/s718/godhi-banna-sadharana-mykattu.jpg",
+          "genres": [
+            "Drama",
+            "Kids & Family",
+            "Mystery & Thriller"
+          ],
+          "imdb_rating": 8.6,
+          "reddit_score": 8.2,
+          "entertainment_score": 8.2,
+          "mom_fit_score": 8.2,
+          "mood_buckets": [
+            "family_comedy",
+            "thrillers_mysteries"
+          ],
+          "tags": [
+            "Drama",
+            "Kids & Family",
+            "Mystery & Thriller"
+          ],
+          "reddit_verdict": "Curated Indian OTT pick (add GEMINI_API_KEY for full AI Reddit review summaries).",
+          "scored_with": "heuristic",
+          "confidence": "medium",
+          "is_recent_ott": false,
+          "reddit_threads": []
+        },
+        {
+          "imdb_id": "tt32284154",
+          "title": "Rekhachithram",
+          "year": 2025,
+          "original_language": "hi",
+          "original_language_name": "Hindi",
+          "audio_badge": "Hindi • Kannada Audio Available",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "Sony Liv",
+            "SonyLIV",
+            "Sonyliv",
+            "VI movies and tv",
+            "aha"
+          ],
+          "poster": "https://images.justwatch.com/poster/323570118/s718/rekhachithram.jpg",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Mystery & Thriller"
+          ],
+          "imdb_rating": 7.8,
+          "reddit_score": 7.8,
+          "entertainment_score": 7.8,
+          "mom_fit_score": 7.8,
+          "mood_buckets": [
+            "family_comedy",
+            "thrillers_mysteries"
+          ],
+          "tags": [
+            "Crime",
+            "Drama",
+            "Mystery & Thriller"
+          ],
+          "reddit_verdict": "Curated Indian OTT pick (add GEMINI_API_KEY for full AI Reddit review summaries).",
+          "scored_with": "heuristic",
+          "confidence": "medium",
+          "is_recent_ott": true,
+          "reddit_threads": []
+        },
+        {
+          "imdb_id": "tt9179430",
+          "title": "Vikram",
+          "year": 2022,
+          "original_language": "ta",
+          "original_language_name": "Tamil",
+          "audio_badge": "Tamil • Kannada Audio Confirmed",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "JioHotstar",
+            "VI movies and tv"
+          ],
+          "poster": "https://images.justwatch.com/poster/281711514/s718/vikram-2021.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Crime",
+            "Drama",
+            "Mystery & Thriller"
+          ],
+          "imdb_rating": 8.3,
+          "reddit_score": 7.7,
+          "entertainment_score": 7.7,
+          "mom_fit_score": 7.7,
+          "mood_buckets": [
+            "family_comedy",
+            "thrillers_mysteries"
+          ],
+          "tags": [
+            "Action & Adventure",
+            "Crime",
+            "Drama"
+          ],
+          "reddit_verdict": "Discussed on r/IndianCinema (1 threads): positive audience buzz.",
+          "scored_with": "heuristic",
+          "confidence": "low",
+          "is_recent_ott": false,
+          "reddit_threads": [
+            {
+              "subreddit": "IndianCinema",
+              "title": "Vikram was a character-driven film, while Leo felt like a star-driven film.",
+              "permalink": "https://www.reddit.com/r/IndianCinema/comments/1ydjz7u/vikram_was_a_characterdriven_film_while_leo_felt/",
+              "score": 69,
+              "num_comments": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fun_action_horror",
+      "name": "Fun Action, Mass & Supernatural",
+      "subtitle": "Entertaining mass flicks with comedy & spooky fun",
+      "items": [
+        {
+          "imdb_id": "tt7466810",
+          "title": "777 Charlie",
+          "year": 2022,
+          "original_language": "kn",
+          "original_language_name": "Kannada",
+          "audio_badge": "Kannada Original",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "Amazon Prime Video",
+            "JioHotstar",
+            "VI movies and tv"
+          ],
+          "poster": "https://images.justwatch.com/poster/191702659/s718/777-charlie.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Comedy",
+            "Drama"
+          ],
+          "imdb_rating": 8.6,
+          "reddit_score": 8.2,
+          "entertainment_score": 8.2,
+          "mom_fit_score": 8.2,
+          "mood_buckets": [
+            "family_comedy",
+            "fun_action_horror"
+          ],
+          "tags": [
+            "Action & Adventure",
+            "Comedy",
+            "Drama"
+          ],
+          "reddit_verdict": "Curated Indian OTT pick (add GEMINI_API_KEY for full AI Reddit review summaries).",
+          "scored_with": "heuristic",
+          "confidence": "medium",
+          "is_recent_ott": false,
+          "reddit_threads": []
+        },
+        {
+          "imdb_id": "tt20850406",
+          "title": "Sita Ramam",
+          "year": 2022,
+          "original_language": "te",
+          "original_language_name": "Telugu",
+          "audio_badge": "Telugu • Kannada Audio Available",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "Amazon MX Player",
+            "Amazon Prime Video",
+            "Amazon Prime Video Free",
+            "JioHotstar",
+            "MX Player"
+          ],
+          "poster": "https://images.justwatch.com/poster/342113326/s718/sita-ramam.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Drama",
+            "History",
+            "Romance"
+          ],
+          "imdb_rating": 8.5,
+          "reddit_score": 7.9,
+          "entertainment_score": 7.9,
+          "mom_fit_score": 7.9,
+          "mood_buckets": [
+            "family_comedy",
+            "fun_action_horror"
+          ],
+          "tags": [
+            "Action & Adventure",
+            "Drama",
+            "History"
+          ],
+          "reddit_verdict": "Discussed on r/tollywood (1 threads): positive audience buzz.",
+          "scored_with": "heuristic",
+          "confidence": "low",
+          "is_recent_ott": false,
+          "reddit_threads": [
+            {
+              "subreddit": "tollywood",
+              "title": "Theory on Sita Ramam question",
+              "permalink": "https://www.reddit.com/r/tollywood/comments/1ydi5ah/theory_on_sita_ramam_question/",
+              "score": 6,
+              "num_comments": 2
+            }
+          ]
+        },
+        {
+          "imdb_id": "tt38721131",
+          "title": "Athiradi",
+          "year": 2026,
+          "original_language": "ml",
+          "original_language_name": "Malayalam",
+          "audio_badge": "Malayalam • Kannada Audio Confirmed",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "Sony Liv",
+            "SonyLIV",
+            "Sonyliv"
+          ],
+          "poster": "https://images.justwatch.com/poster/346550703/s718/athiradi.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Comedy",
+            "Drama"
+          ],
+          "imdb_rating": 6.7,
+          "reddit_score": 7.1,
+          "entertainment_score": 7.1,
+          "mom_fit_score": 7.1,
+          "mood_buckets": [
+            "family_comedy",
+            "fun_action_horror"
+          ],
+          "tags": [
+            "Action & Adventure",
+            "Comedy",
+            "Drama"
+          ],
+          "reddit_verdict": "Discussed on r/MalayalamMovies (1 threads): positive audience buzz.",
+          "scored_with": "heuristic",
+          "confidence": "low",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "MalayalamMovies",
+              "title": "Am i the only who liked these two together in athiradi",
+              "permalink": "https://www.reddit.com/r/MalayalamMovies/comments/1vkueru/am_i_the_only_who_liked_these_two_together_in/",
+              "score": 513,
+              "num_comments": 79
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
