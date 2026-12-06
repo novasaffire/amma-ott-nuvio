@@ -211,36 +211,47 @@ def run_pipeline(args: argparse.Namespace) -> int:
     )
 
     approved_this_run = 0
-    for idx, cand in enumerate(batch, 1):
-        discoverer.enrich_with_tmdb_and_cinemeta(cand)
-        threads = reddit.collect_for_movie(cand)
-        mom_score = scorer.score(cand, threads)
+    chunk_size = scorer.batch_size
+    done_count = 0
 
-        cache[cand.imdb_id] = {
-            "candidate": cand.to_dict(),
-            "reddit_threads": [t.to_dict() for t in threads],
-            "score": mom_score.to_dict(),
-        }
+    for start in range(0, len(batch), chunk_size):
+        chunk_cands = batch[start : start + chunk_size]
+        chunk_inputs = []
+        for cand in chunk_cands:
+            discoverer.enrich_with_tmdb_and_cinemeta(cand)
+            threads = reddit.collect_for_movie(cand)
+            chunk_inputs.append((cand, threads))
 
-        status = "APPROVED" if mom_score.approved else f"REJECTED ({mom_score.reject_reason})"
-        if mom_score.approved:
-            approved_this_run += 1
-        log.info(
-            "[%d/%d] %s (%s) [%s] -> Reddit %.1f | MomFit %.1f | threads=%d | %s",
-            idx,
-            len(batch),
-            cand.title,
-            cand.year,
-            (cand.original_language or "?").upper(),
-            mom_score.reddit_score,
-            mom_score.mom_fit_score,
-            len(threads),
-            status,
-        )
+        scores_by_id = scorer.score_batch(chunk_inputs)
 
-        # Checkpoint cache every 10 movies so interruptions never lose Gemini work
-        if idx % 10 == 0:
-            _save_json(CACHE_PATH, cache)
+        for cand, threads in chunk_inputs:
+            done_count += 1
+            mom_score = scores_by_id[cand.imdb_id]
+            cache[cand.imdb_id] = {
+                "candidate": cand.to_dict(),
+                "reddit_threads": [t.to_dict() for t in threads],
+                "score": mom_score.to_dict(),
+            }
+
+            status = "APPROVED" if mom_score.approved else f"REJECTED ({mom_score.reject_reason})"
+            if mom_score.approved:
+                approved_this_run += 1
+            log.info(
+                "[%d/%d] %s (%s) [%s] -> Reddit %.1f | MomFit %.1f | via=%s | threads=%d | %s",
+                done_count,
+                len(batch),
+                cand.title,
+                cand.year,
+                (cand.original_language or "?").upper(),
+                mom_score.reddit_score,
+                mom_score.mom_fit_score,
+                mom_score.scored_with,
+                len(threads),
+                status,
+            )
+
+        # Checkpoint cache after every batch so progress is always preserved
+        _save_json(CACHE_PATH, cache)
 
     _save_json(CACHE_PATH, cache)
     summary = build_static_addon(cache, settings, overrides, DOCS_DIR)

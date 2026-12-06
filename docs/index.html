@@ -449,7 +449,10 @@
                   <a href="https://www.imdb.com/title/${esc(m.imdb_id)}/" target="_blank" rel="noopener">IMDb</a>
                   ${threadsHtml}
                 </div>
-                <button class="copy-id" data-id="${esc(m.imdb_id)}" title="Copy IMDb ID for overrides.json">Copy ID</button>
+                <div style="display:flex; gap:6px;">
+                  <button class="copy-id" data-id="${esc(m.imdb_id)}" title="Copy IMDb ID">Copy ID</button>
+                  <button class="copy-id mark-watched" data-id="${esc(m.imdb_id)}" title="Copy IMDb ID & open overrides.json on GitHub to hide watched movie">Watched ✓</button>
+                </div>
               </div>
             </div>
           </article>
@@ -459,12 +462,16 @@
       grid.querySelectorAll(".copy-id").forEach((btn) => {
         btn.addEventListener("click", async () => {
           const id = btn.dataset.id;
+          const isWatched = btn.classList.contains("mark-watched");
           try {
-            await navigator.clipboard.writeText(id);
-            btn.textContent = "Copied!";
-            setTimeout(() => (btn.textContent = "Copy ID"), 1400);
+            await navigator.clipboard.writeText(isWatched ? `"${id}"` : id);
+            btn.textContent = isWatched ? "Copied! Opening..." : "Copied!";
+            setTimeout(() => (btn.textContent = isWatched ? "Watched ✓" : "Copy ID"), 1600);
           } catch {
-            prompt("IMDb ID:", id);
+            prompt("Add this IMDb ID to watched_imdb_ids in config/overrides.json:", id);
+          }
+          if (isWatched) {
+            window.open("https://github.com/novasaffire/amma-ott-nuvio/edit/main/config/overrides.json", "_blank", "noopener");
           }
         });
       });

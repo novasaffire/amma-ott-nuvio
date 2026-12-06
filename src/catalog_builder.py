@@ -10,11 +10,17 @@ import shutil
 from pathlib import Path
 from typing import Any
 
+from .discover import normalize_provider_name
 from .models import GENRE_FILTER_BY_LANG, LANGUAGE_NAMES
 
 log = logging.getLogger(__name__)
 
 CATALOG_DEFS = [
+    {
+        "id": "top_picks",
+        "name": "Start Here • Top Picks for Amma",
+        "subtitle": "Hand-picked highest-rated entertainers (recent + classics, refreshed weekly)",
+    },
     {
         "id": "recent_ott",
         "name": "New on OTT • Reddit Approved",
@@ -78,12 +84,23 @@ def _audio_badge(entry: dict[str, Any]) -> str:
     return "Kannada Audio" if kn_ok else "Indian OTT"
 
 
+def _clean_providers(raw_providers: list[str] | None) -> list[str]:
+    cleaned: list[str] = []
+    seen: set[str] = set()
+    for p in raw_providers or []:
+        norm = normalize_provider_name(p)
+        if norm and norm.lower() not in seen:
+            seen.add(norm.lower())
+            cleaned.append(norm)
+    return cleaned
+
+
 def _build_stremio_meta_preview(entry: dict[str, Any]) -> dict[str, Any]:
     cand = entry["candidate"]
     sc = entry["score"]
     imdb_id = cand["imdb_id"]
     lang = cand.get("original_language") or sc.get("original_language") or ""
-    providers = ", ".join((cand.get("ott_providers") or [])[:3]) or "OTT"
+    providers = ", ".join(_clean_providers(cand.get("ott_providers"))[:3]) or "OTT"
     badge = _audio_badge(entry)
     verdict = sc.get("reddit_verdict", "")
     synopsis = (cand.get("description") or "").strip()
@@ -236,7 +253,38 @@ def build_static_addon(
         )
         return matched[:max_per_cat]
 
+    # 0. Start Here • Top Picks for Amma (top 14 highest MomFit combining recent + classics, lightly rotated)
+    top_recent = sorted(
+        recent_pool,
+        key=lambda e: (float(e["score"].get("mom_fit_score") or 0), float(e["score"].get("reddit_score") or 0)),
+        reverse=True,
+    )[:5]
+    top_recent_ids = {e["candidate"]["imdb_id"] for e in top_recent}
+    top_classics_candidates = [
+        e for e in sorted(
+            approved_entries,
+            key=lambda e: (
+                float(e["score"].get("mom_fit_score") or 0) * 0.6
+                + float(e["score"].get("reddit_score") or 0) * 0.4
+            ),
+            reverse=True,
+        )
+        if e["candidate"]["imdb_id"] not in top_recent_ids
+    ][:24]
+    if len(top_classics_candidates) > 4:
+        top_classics_pick = top_classics_candidates[:4] + sorted(
+            top_classics_candidates[4:],
+            key=lambda e: _weekly_rotation_key(e["candidate"]["imdb_id"], f"top:{week_seed}"),
+        )[:6]
+    else:
+        top_classics_pick = top_classics_candidates
+    top_picks = _apply_pins(
+        top_recent + top_classics_pick,
+        (overrides.get("pinned_recent") or []) + (overrides.get("pinned_classics") or []),
+    )[:15]
+
     catalog_entries_map: dict[str, list[dict[str, Any]]] = {
+        "top_picks": top_picks,
         "recent_ott": recent_pool,
         "all_time_entertainers": classics_pool,
         "family_comedy": _mood_list("family_comedy"),
@@ -346,7 +394,7 @@ def build_static_addon(
             "original_language_name": LANGUAGE_NAMES.get(lang, lang.upper()),
             "audio_badge": _audio_badge(e),
             "kannada_audio_confirmed": bool(c.get("kannada_audio_confirmed")),
-            "ott_providers": c.get("ott_providers") or [],
+            "ott_providers": _clean_providers(c.get("ott_providers")),
             "poster": c.get("poster") or f"https://images.metahub.space/poster/medium/{c['imdb_id']}/img",
             "genres": c.get("genres") or [],
             "imdb_rating": c.get("imdb_rating"),

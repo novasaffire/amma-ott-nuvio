@@ -63,6 +63,16 @@ class GeminiReviewOutput(BaseModel):
     )
 
 
+class BatchMovieReviewItem(GeminiReviewOutput):
+    imdb_id: str = Field(description="Exact IMDb ID (e.g., tt15327088) matching the input movie.")
+
+
+class GeminiBatchOutput(BaseModel):
+    reviews: list[BatchMovieReviewItem] = Field(
+        description="One review object per input movie, in the same order, keyed by exact imdb_id."
+    )
+
+
 SYSTEM_PROMPT = """You are a movie curator helping a son pick genuinely great, entertaining Indian OTT movies for his Mom to watch on Android TV.
 
 MOM'S EXACT TASTE PROFILE:
@@ -173,8 +183,13 @@ def _apply_guardrails(
     if raw.is_mindless_action_only:
         reject_reasons.append("Mindless action-only without comedy/story")
 
-    # 3. Quality thresholds
-    if raw.reddit_score < min_reddit:
+    # 3. Quality thresholds (with gentle crowd-pleaser exception for heartwarming Mom-favorites)
+    is_crowd_pleaser = (
+        raw.mom_fit_score >= 8.0
+        and raw.entertainment_score >= 7.5
+        and raw.reddit_score >= 6.4
+    )
+    if raw.reddit_score < min_reddit and not is_crowd_pleaser:
         reject_reasons.append(f"Reddit score {raw.reddit_score:.1f} < {min_reddit:.1f}")
     if raw.entertainment_score < min_ent:
         reject_reasons.append(f"Entertainment score {raw.entertainment_score:.1f} < {min_ent:.1f}")
@@ -329,7 +344,7 @@ def heuristic_score(
 
 
 class MovieScorer:
-    """Scores movies using Gemini 4 Hydrogen structured output with automatic model fallbacks."""
+    """Scores movies in batches using Gemini 4 Hydrogen with low-latency thinking & smart fallbacks."""
 
     def __init__(
         self,
@@ -343,11 +358,17 @@ class MovieScorer:
         self.overrides = overrides
         self.api_key = api_key or os.getenv("GEMINI_API_KEY", "").strip() or None
         primary = os.getenv("GEMINI_MODEL") or settings["scoring"].get("gemini_model", "gemini-4-hydrogen")
-        fallbacks = list(settings["scoring"].get("gemini_fallback_models") or ["gemini-3.8-flash", "gemini-flash-latest"])
+        fallbacks = list(
+            settings["scoring"].get("gemini_fallback_models")
+            or ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-flash-latest"]
+        )
         self.models = list(dict.fromkeys([primary, *fallbacks]))
         self.model = self.models[0]
+        self.batch_size = max(1, int(settings["scoring"].get("gemini_batch_size", 5)))
+        self.thinking_level = str(settings["scoring"].get("gemini_thinking_level", "LOW")).upper()
         self._consecutive_unavailable: dict[str, int] = {}
-        self.use_search_fallback = bool(settings["scoring"].get("use_gemini_search_fallback", True))
+        self._no_thinking_models: set[str] = set()
+        self.use_search_fallback = bool(settings["scoring"].get("use_gemini_search_fallback", False))
         self._search_grounding_blocked = False
         self.client = None
 
@@ -355,28 +376,77 @@ class MovieScorer:
             try:
                 from google import genai
                 self.client = genai.Client(api_key=self.api_key)
-                log.info("Gemini scorer initialized (model=%s, fallbacks=%s)", self.model, self.models[1:])
+                log.info(
+                    "Gemini scorer initialized (model=%s, batch=%d, thinking=%s, fallbacks=%s)",
+                    self.model,
+                    self.batch_size,
+                    self.thinking_level,
+                    self.models[1:],
+                )
             except Exception as exc:
                 log.warning("Could not initialize google-genai client (%s); using heuristic fallback", exc)
         elif use_llm:
             log.warning("GEMINI_API_KEY not set — running with heuristic Reddit scorer")
 
-    def _call_gemini_structured(self, prompt: str, model: str) -> Optional[GeminiReviewOutput]:
+    def _build_config(self, schema: Any, model: str, *, include_thinking: bool = True) -> Any:
         from google.genai import types
 
-        resp = self.client.models.generate_content(
-            model=model,
-            contents=prompt,
-            config=types.GenerateContentConfig(
-                system_instruction=SYSTEM_PROMPT,
-                temperature=0.15,
-                response_mime_type="application/json",
-                response_schema=GeminiReviewOutput,
-            ),
-        )
+        kwargs: dict[str, Any] = {
+            "system_instruction": SYSTEM_PROMPT,
+            "temperature": 0.15,
+            "response_mime_type": "application/json",
+            "response_schema": schema,
+        }
+        if include_thinking and self.thinking_level and model not in self._no_thinking_models:
+            try:
+                kwargs["thinking_config"] = types.ThinkingConfig(thinking_level=self.thinking_level)
+            except Exception:
+                pass
+        return types.GenerateContentConfig(**kwargs)
+
+    def _generate_with_schema(self, prompt: str, model: str, schema: Any) -> Optional[Any]:
+        try:
+            resp = self.client.models.generate_content(
+                model=model,
+                contents=prompt,
+                config=self._build_config(schema, model, include_thinking=True),
+            )
+        except Exception as exc:
+            msg = str(exc).lower()
+            if "thinking" in msg and model not in self._no_thinking_models:
+                self._no_thinking_models.add(model)
+                resp = self.client.models.generate_content(
+                    model=model,
+                    contents=prompt,
+                    config=self._build_config(schema, model, include_thinking=False),
+                )
+            else:
+                raise
         if not resp or not resp.text:
             return None
-        return GeminiReviewOutput.model_validate_json(resp.text)
+        return schema.model_validate_json(resp.text)
+
+    def _handle_model_error(self, model: str, label: str, exc: Exception) -> None:
+        msg = str(exc)
+        msg_l = msg.lower()
+        log.warning("Gemini model '%s' failed for %s (%s); trying next fallback", model, label, msg[:150])
+
+        # Permanently drop model for the rest of THIS run if daily free-tier RPD quota is exhausted
+        if any(k in msg_l for k in ("per day limit", "requests per day", "not found", "404")):
+            if model in self.models and len(self.models) > 1:
+                self.models.remove(model)
+                log.info("Removing exhausted/unavailable model '%s' for rest of run; remaining=%s", model, self.models)
+            return
+
+        if any(code in msg for code in ("503", "429", "UNAVAILABLE", "RESOURCE_EXHAUSTED")):
+            count = self._consecutive_unavailable.get(model, 0) + 1
+            self._consecutive_unavailable[model] = count
+            if count >= 2 and len(self.models) > 1 and self.models[0] == model:
+                self.models.append(self.models.pop(0))
+                log.info("Demoting overloaded model '%s' for rest of run; using '%s' first", model, self.models[0])
+
+    def _call_gemini_structured(self, prompt: str, model: str) -> Optional[GeminiReviewOutput]:
+        return self._generate_with_schema(prompt, model, GeminiReviewOutput)
 
     def _call_gemini_with_search(
         self, candidate: MovieCandidate, prompt: str, model: str
@@ -410,14 +480,65 @@ class MovieScorer:
             return None
         return GeminiReviewOutput.model_validate_json(m.group(0))
 
+    def score_batch(
+        self, items: list[tuple[MovieCandidate, list[RedditThread]]]
+    ) -> dict[str, MomScore]:
+        """Score up to N movies in ONE Gemini call (5x fewer API calls, stays within free RPD)."""
+        if not items:
+            return {}
+        if not self.client or len(items) == 1:
+            return {c.imdb_id: self.score(c, t) for c, t in items}
+
+        sections = []
+        for idx, (cand, threads) in enumerate(items, 1):
+            sections.append(f"=== MOVIE #{idx} ===\n{_format_evidence(cand, threads)}")
+        batch_prompt = (
+            f"Evaluate ALL {len(items)} Indian movies below independently for Mom. "
+            f"Return exactly {len(items)} items in `reviews`, each carrying the exact `imdb_id`.\n\n"
+            + "\n\n".join(sections)
+        )
+
+        by_id = {c.imdb_id: (c, t) for c, t in items}
+        results: dict[str, MomScore] = {}
+        titles_label = f"batch[{len(items)}: {items[0][0].title}, ...]"
+
+        for model in list(self.models):
+            try:
+                batch_out: Optional[GeminiBatchOutput] = self._generate_with_schema(
+                    batch_prompt, model, GeminiBatchOutput
+                )
+                if batch_out and batch_out.reviews:
+                    self._consecutive_unavailable[model] = 0
+                    for rev in batch_out.reviews:
+                        if rev.imdb_id in by_id and rev.imdb_id not in results:
+                            cand, threads = by_id[rev.imdb_id]
+                            results[rev.imdb_id] = _apply_guardrails(
+                                cand,
+                                rev,
+                                self.settings,
+                                self.overrides,
+                                threads,
+                                scored_with=f"gemini:{model}",
+                            )
+                    break
+            except Exception as exc:
+                self._handle_model_error(model, titles_label, exc)
+
+        # Backfill any movie missed by the batch response individually (or heuristically)
+        for cand, threads in items:
+            if cand.imdb_id not in results:
+                results[cand.imdb_id] = self.score(cand, threads)
+
+        return results
+
     def score(self, candidate: MovieCandidate, threads: list[RedditThread]) -> MomScore:
         if not self.client:
             return heuristic_score(candidate, threads, self.settings, self.overrides)
 
         prompt = _format_evidence(candidate, threads)
 
-        # If brand-new OTT drop has no scraped Reddit threads, try Google Search grounding once
-        if not threads and self.use_search_fallback and not self._search_grounding_blocked:
+        # Optional Google Search grounding for brand-new releases with 0 scraped threads
+        if not threads and self.use_search_fallback and not self._search_grounding_blocked and self.models:
             try:
                 raw = self._call_gemini_with_search(candidate, prompt, self.models[0])
                 if raw:
@@ -431,7 +552,7 @@ class MovieScorer:
                     )
             except Exception as exc:
                 msg = str(exc).lower()
-                if any(k in msg for k in ("permission", "billing", "not enabled", "quota", "tool", "403")):
+                if any(k in msg for k in ("permission", "billing", "not enabled", "quota", "tool", "403", "429")):
                     log.info("Gemini Search Grounding unavailable on this API tier; disabling for rest of run")
                     self._search_grounding_blocked = True
                 else:
@@ -452,18 +573,6 @@ class MovieScorer:
                         scored_with=f"gemini:{model}",
                     )
             except Exception as exc:
-                msg = str(exc)
-                log.warning("Gemini model '%s' failed for %s (%s); trying next fallback", model, candidate.title, msg[:140])
-                if any(code in msg for code in ("503", "429", "UNAVAILABLE", "RESOURCE_EXHAUSTED")):
-                    count = self._consecutive_unavailable.get(model, 0) + 1
-                    self._consecutive_unavailable[model] = count
-                    if count >= 3 and len(self.models) > 1 and self.models[0] == model:
-                        # Temporarily demote overloaded primary model for rest of this run
-                        self.models.append(self.models.pop(0))
-                        log.info(
-                            "Demoting overloaded model '%s' for rest of run; using '%s' first",
-                            model,
-                            self.models[0],
-                        )
+                self._handle_model_error(model, candidate.title, exc)
 
         return heuristic_score(candidate, threads, self.settings, self.overrides)

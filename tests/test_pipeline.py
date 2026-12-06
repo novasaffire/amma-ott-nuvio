@@ -8,10 +8,10 @@ import unittest
 from pathlib import Path
 
 from src.catalog_builder import build_static_addon
-from src.discover import check_audio_eligibility, merge_candidate
+from src.discover import check_audio_eligibility, merge_candidate, normalize_provider_name
 from src.models import MovieCandidate
 from src.pipeline import _select_balanced_batch
-from src.scorer import GeminiReviewOutput, _apply_guardrails
+from src.scorer import GeminiReviewOutput, MovieScorer, _apply_guardrails
 
 ROOT = Path(__file__).resolve().parent.parent
 SETTINGS = json.loads((ROOT / "config" / "settings.json").read_text(encoding="utf-8"))
@@ -152,6 +152,37 @@ class GuardrailTests(unittest.TestCase):
         sc = _apply_guardrails(cand, raw, SETTINGS, {}, [], "gemini")
         self.assertFalse(sc.approved)
         self.assertIn("Kannada", sc.reject_reason)
+
+
+    def test_crowd_pleaser_exception_and_provider_normalization(self) -> None:
+        cand = MovieCandidate(
+            imdb_id="tt3333333",
+            title="Sweet Family Film",
+            year=2025,
+            original_language="kn",
+            kannada_audio_confirmed=True,
+            is_recent_ott=True,
+        )
+        raw = self._base_output(
+            original_language="kn",
+            reddit_score=6.5,
+            entertainment_score=7.8,
+            mom_fit_score=8.3,
+        )
+        sc = _apply_guardrails(cand, raw, SETTINGS, {}, [], "gemini:gemini-4-hydrogen")
+        self.assertTrue(sc.approved)
+        self.assertEqual(normalize_provider_name("Sony Liv"), "SonyLIV")
+        self.assertEqual(normalize_provider_name("Amazon Prime Video with Ads"), "Prime Video")
+
+    def test_daily_quota_error_removes_exhausted_model(self) -> None:
+        scorer = MovieScorer(SETTINGS, {}, use_llm=False)
+        scorer.models = ["gemini-4-hydrogen", "gemini-3.8-flash", "gemini-3.5-flash-lite"]
+        scorer._handle_model_error(
+            "gemini-4-hydrogen",
+            "batch",
+            RuntimeError("429 RESOURCE_EXHAUSTED: Generate content requests per day limit exceeded on Free Tier"),
+        )
+        self.assertEqual(scorer.models, ["gemini-3.8-flash", "gemini-3.5-flash-lite"])
 
 
 class StaticAddonProtocolTests(unittest.TestCase):

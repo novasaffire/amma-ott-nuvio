@@ -172,6 +172,33 @@ def jw_poster_url(raw_poster: Optional[str]) -> str:
     return f"https://images.justwatch.com{resolved}"
 
 
+PROVIDER_ALIASES = {
+    "sony liv": "SonyLIV",
+    "sonyliv": "SonyLIV",
+    "sun nxt": "Sun NXT",
+    "zee5": "ZEE5",
+    "jiohotstar": "JioHotstar",
+    "hotstar": "JioHotstar",
+    "disney plus hotstar": "JioHotstar",
+    "amazon prime video": "Prime Video",
+    "prime video": "Prime Video",
+    "netflix standard with ads": "Netflix",
+    "netflix kids": "Netflix",
+    "aha": "aha",
+    "manorama max": "ManoramaMAX",
+    "manoramamax": "ManoramaMAX",
+    "nammaflix": "NammaFlix",
+    "vi movies and tv": "Vi Movies & TV",
+}
+
+
+def normalize_provider_name(name: str) -> str:
+    clean = re.sub(r"\s+with Ads$", "", (name or "").strip(), flags=re.I)
+    clean = re.sub(r"\s+Amazon Channel$", "", clean, flags=re.I)
+    clean = re.sub(r"\s+Apple TV Channel$", "", clean, flags=re.I)
+    return PROVIDER_ALIASES.get(clean.lower(), clean)
+
+
 def _extract_ott_info(offers: list[dict[str, Any]]) -> tuple[list[str], list[str]]:
     """Return (ott_providers, audio_languages) for live India OTT offers (FLATRATE/FREE/ADS)."""
     providers: set[str] = set()
@@ -181,10 +208,9 @@ def _extract_ott_info(offers: list[dict[str, Any]]) -> tuple[list[str], list[str
             continue
         pkg = (offer.get("package") or {}).get("clearName")
         if pkg:
-            # Clean up duplicate channel variants like "Amazon Prime Video with Ads"
-            clean_pkg = re.sub(r"\s+with Ads$", "", pkg, flags=re.I)
-            clean_pkg = re.sub(r"\s+Amazon Channel$", "", clean_pkg, flags=re.I)
-            providers.add(clean_pkg)
+            clean_pkg = normalize_provider_name(pkg)
+            if clean_pkg:
+                providers.add(clean_pkg)
         for lang in offer.get("audioLanguages") or []:
             code = normalize_lang(lang)
             if code:
@@ -512,7 +538,7 @@ class MovieDiscoverer:
                 year = int(rel_str[:4]) if len(rel_str) >= 4 and rel_str[:4].isdigit() else None
                 wtw = item.get("where_to_watch") or []
                 ottplay_providers = [
-                    (w.get("provider") or {}).get("name")
+                    normalize_provider_name((w.get("provider") or {}).get("name"))
                     for w in wtw
                     if isinstance(w, dict) and (w.get("provider") or {}).get("name")
                 ]
@@ -579,42 +605,46 @@ class MovieDiscoverer:
                 break
             cursor = pi["endCursor"]
 
-        # 2. Trending recent Indian OTT movies
-        cursor = None
-        for _ in range(max_pages):
-            data = self._jw_post(
-                JUSTWATCH_POPULAR_QUERY,
-                {
-                    "country": "IN",
-                    "language": "en",
-                    "first": page_size,
-                    "after": cursor,
-                    "sortBy": "TRENDING",
-                    "minYear": self.recent_cutoff_year,
-                    "maxYear": self.current_year,
-                },
-            )
-            if not data:
-                break
-            pt = data.get("popularTitles") or {}
-            for edge in pt.get("edges") or []:
-                cand = _node_to_candidate(
-                    edge.get("node") or {},
-                    source_tag="justwatch_trending_recent",
-                    allowed_langs=self.allowed_langs,
-                    recent_cutoff_year=self.recent_cutoff_year,
+        # 2. Trending & Popular recent Indian OTT movies (catches top-rated recent hits, not just weekly drops)
+        for sort_mode, tag, pages in (
+            ("TRENDING", "justwatch_trending_recent", max_pages),
+            ("POPULAR", "justwatch_popular_recent", max(2, max_pages - 1)),
+        ):
+            cursor = None
+            for _ in range(pages):
+                data = self._jw_post(
+                    JUSTWATCH_POPULAR_QUERY,
+                    {
+                        "country": "IN",
+                        "language": "en",
+                        "first": page_size,
+                        "after": cursor,
+                        "sortBy": sort_mode,
+                        "minYear": self.recent_cutoff_year,
+                        "maxYear": self.current_year,
+                    },
                 )
-                if not cand:
-                    continue
-                cand.is_recent_ott = True
-                if cand.imdb_id in found:
-                    merge_candidate(found[cand.imdb_id], cand)
-                else:
-                    found[cand.imdb_id] = cand
-            pi = pt.get("pageInfo") or {}
-            if not pi.get("hasNextPage") or not pi.get("endCursor"):
-                break
-            cursor = pi["endCursor"]
+                if not data:
+                    break
+                pt = data.get("popularTitles") or {}
+                for edge in pt.get("edges") or []:
+                    cand = _node_to_candidate(
+                        edge.get("node") or {},
+                        source_tag=tag,
+                        allowed_langs=self.allowed_langs,
+                        recent_cutoff_year=self.recent_cutoff_year,
+                    )
+                    if not cand:
+                        continue
+                    cand.is_recent_ott = True
+                    if cand.imdb_id in found:
+                        merge_candidate(found[cand.imdb_id], cand)
+                    else:
+                        found[cand.imdb_id] = cand
+                pi = pt.get("pageInfo") or {}
+                if not pi.get("hasNextPage") or not pi.get("endCursor"):
+                    break
+                cursor = pi["endCursor"]
 
         log.info("JustWatch recent OTT fetched %d candidates", len(found))
         return list(found.values())
