@@ -75,16 +75,34 @@
       "poster": "https://images.justwatch.com/poster/347888402/s718/scene.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "8.6",
+      "imdbRating": "7.9",
       "genres": [
         "Tamil-Dub",
         "Action & Adventure",
         "Comedy",
         "Crime",
-        "Romance"
+        "Documentary"
       ],
       "description": "★ Reddit: 8.6/10 | Mom Fit: 8.7/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 Huge r/kollywood favorite praised for smart writing, great songs, zero brainless fluff, and Naslen-Suriya's electric dynamic. A witty, engaging crime-comedy ride that fits Mom's taste wonderfully.\n\nInbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
       "runtime": "149 min"
+    },
+    {
+      "id": "tt27007466",
+      "type": "movie",
+      "name": "Lubber Pandhu",
+      "poster": "https://images.justwatch.com/poster/323415204/s718/lubber-pandhu.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.1",
+      "genres": [
+        "Tamil-Dub",
+        "Comedy",
+        "Drama",
+        "Kids & Family",
+        "Sport"
+      ],
+      "description": "★ Reddit: 9.0/10 | Mom Fit: 9.5/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 JioHotstar\n💬 r/kollywood calls this rural gully-cricket rivalry and family comedy-drama truly exceptional—bursting with charm, laughs, and heart.\n\nSet against the rural backdrop, explores gully cricket stars Gethu and Anbu's intense rivalry. Anbu's romantic involvement with Gethu's daughter escalates the clash. Their skills and emotions are put to the ultimate test.",
+      "runtime": "146 min"
     }
   ]
 }

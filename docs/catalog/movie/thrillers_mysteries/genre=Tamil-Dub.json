@@ -7,13 +7,13 @@
       "poster": "https://images.justwatch.com/poster/347888402/s718/scene.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "8.6",
+      "imdbRating": "7.9",
       "genres": [
         "Tamil-Dub",
         "Action & Adventure",
         "Comedy",
         "Crime",
-        "Romance"
+        "Documentary"
       ],
       "description": "★ Reddit: 8.6/10 | Mom Fit: 8.7/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 Huge r/kollywood favorite praised for smart writing, great songs, zero brainless fluff, and Naslen-Suriya's electric dynamic. A witty, engaging crime-comedy ride that fits Mom's taste wonderfully.\n\nInbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
       "runtime": "149 min"
@@ -190,6 +190,24 @@
       ],
       "description": "★ Reddit: 8.5/10 | Mom Fit: 8.4/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 JioHotstar\n💬 Acclaimed on Tamil Reddit—Harish Kalyan & MS Bhaskar turn an everyday apartment parking-spot dispute into a nail-biting domestic thriller.\n\nAn elderly man and a youngster, fight over a much-coveted parking spot, let their egos get the better of them and the clash brings out their ugliest sides.",
       "runtime": "127 min"
+    },
+    {
+      "id": "tt18926098",
+      "type": "movie",
+      "name": "VidaaMuyarchi",
+      "poster": "https://images.justwatch.com/poster/325206607/s718/vidaamuyarchi.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.2",
+      "genres": [
+        "Tamil-Dub",
+        "Action & Adventure",
+        "Crime",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.4/10 | Mom Fit: 8.0/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 Reddit praised this as a slick, grounded missing-spouse thriller that ditches mindless mass elevations in favor of tight suspense and crisp action.\n\nA married couple's trip takes an unsettling turn when the wife goes missing, prompting the husband's frantic search while an unknown villain creates obstacles.",
+      "runtime": "154 min"
     },
     {
       "id": "tt29606499",

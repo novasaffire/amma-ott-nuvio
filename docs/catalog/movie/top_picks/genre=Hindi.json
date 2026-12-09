@@ -36,23 +36,6 @@
       "runtime": "141 min"
     },
     {
-      "id": "tt28007064",
-      "type": "movie",
-      "name": "Superboys of Malegaon",
-      "poster": "https://images.justwatch.com/poster/327182528/s718/superboys-of-malegaon.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.7",
-      "genres": [
-        "Hindi",
-        "Comedy",
-        "Drama"
-      ],
-      "description": "★ Reddit: 8.7/10 | Mom Fit: 9.2/10\n🔊 Hindi • Kannada Audio Available | 📺 Prime Video\n💬 Adarsh Gourav & Vineet Kumar Singh light up Reema Kagti's universally acclaimed, laugh-and-cry tribute to small-town filmmakers (with Kannada audio).\n\nThe residents of Malegaon look to Bollywood cinema for a much-needed escape from daily drudgery. Amateur filmmaker Nasir Shaikh gets inspired to make a film for the people of Malegaon, by the people of Malegaon. He bands together his ragtag group of friends to bring his vision to life, thereby bringing a fresh lease of life into the town.",
-      "background": "https://live.metahub.space/background/medium/tt28007064/img",
-      "runtime": "128 min"
-    },
-    {
       "id": "tt3863552",
       "type": "movie",
       "name": "Bajrangi Bhaijaan",
@@ -87,37 +70,19 @@
       "runtime": "156 min"
     },
     {
-      "id": "tt2181931",
+      "id": "tt3322420",
       "type": "movie",
-      "name": "English Vinglish",
-      "poster": "https://images.justwatch.com/poster/238405852/s718/english-vinglish.jpg",
+      "name": "Queen",
+      "poster": "https://images.justwatch.com/poster/312771458/s718/queen.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2012",
-      "imdbRating": "7.8",
+      "releaseInfo": "2014",
+      "imdbRating": "8.1",
       "genres": [
         "Hindi",
         "Comedy",
-        "Drama",
-        "Kids & Family"
+        "Drama"
       ],
-      "description": "★ Reddit: 8.9/10 | Mom Fit: 9.8/10\n🔊 Hindi Audio | 📺 Eros Now Select, Netflix, Ultraplaybox\n💬 Sridevi's radiant, unforgettable masterpiece about a loving homemaker reclaiming her confidence in New York—literally made for Mom!\n\nIn the United States for the first time, an Indian housewife with a limited command of English turns Manhattan into her personal language school.",
-      "runtime": "134 min"
-    },
-    {
-      "id": "tt9052870",
-      "type": "movie",
-      "name": "Chhichhore",
-      "poster": "https://images.justwatch.com/poster/249708931/s718/chhichhore.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "8.3",
-      "genres": [
-        "Hindi",
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "description": "★ Reddit: 8.9/10 | Mom Fit: 9.6/10\n🔊 Hindi Audio | 📺 JioHotstar, Vi Movies & TV\n💬 Nitesh Tiwari's joyful, tear-jerking college-reunion comedy-drama celebrating friendship, resilience, and never giving up.\n\nA young man who is hospitalized learns about his parents' college life.",
+      "description": "★ Reddit: 8.9/10 | Mom Fit: 9.5/10\n🔊 Hindi Audio | 📺 Prime Video, Vi Movies & TV\n💬 Kangana Ranaut's joyous solo honeymoon adventure in Paris & Amsterdam—funny, empowering, and endlessly uplifting.\n\nRani, a 24-year-old homely girl, decides to go on her honeymoon alone when her fiancé calls off the wedding. Traveling around Europe, she finds joy, makes friends, and gains new-found independence.",
       "runtime": "146 min"
     }
   ]
