@@ -32,7 +32,7 @@
         "Drama"
       ],
       "description": "★ Reddit: 9.0/10 | Mom Fit: 9.8/10\n🔊 Hindi Audio | 📺 Netflix\n💬 One of Indian cinema's most heartwarming masterpieces—a pure-hearted devotee risks everything to reunite a mute little girl with her family.\n\nA young mute girl from Pakistan loses herself in India with no way to head back. A devoted man with a magnanimous spirit undertakes the task to get her back to her motherland and unite her with her family.",
-      "runtime": "163 min"
+      "runtime": "154 min"
     },
     {
       "id": "tt0871510",
@@ -103,6 +103,7 @@
         "Romance"
       ],
       "description": "★ Reddit: 7.7/10 | Mom Fit: 8.6/10\n🔊 Hindi Audio | 📺 Amazon MX Player, Amazon Prime Video Free, MX Player\n💬 Ranveer Singh & Alia Bhatt bring vibrant music, big family laughs, and heartfelt progressive warmth in this lively Karan Johar entertainer.\n\nFlamboyant Punjabi Rocky and intellectual Bengali journalist Rani fall in love despite their differences. After facing family opposition, they decide to live with each other's families for three months before getting married.",
+      "background": "https://images.metahub.space/background/medium/tt14993250/img",
       "runtime": "168 min"
     },
     {
@@ -945,7 +946,7 @@
         "Comedy",
         "Horror"
       ],
-      "description": "★ Reddit: 7.3/10 | Mom Fit: 7.3/10\n🔊 Hindi Audio | 📺 Prime Video\n💬 Discussed on r/bollywood (1 thread): positive audience buzz.\n\nA village celebrating victory over one ghost faces a headless predator abducting women who defy its traditions, while Vicky must reunite his friends and find a way to fight back before Chanderi falls under a new supernatural reign.",
+      "description": "★ Reddit: 7.8/10 | Mom Fit: 8.9/10\n🔊 Hindi Audio | 📺 Prime Video\n💬 A certified laugh riot on Reddit with terrific comic timing from Rajkummar Rao and Pankaj Tripathi, delivering clean spooky entertainment.\n\nA village celebrating victory over one ghost faces a headless predator abducting women who defy its traditions, while Vicky must reunite his friends and find a way to fight back before Chanderi falls under a new supernatural reign.",
       "runtime": "147 min"
     },
     {
@@ -980,6 +981,22 @@
       ],
       "description": "★ Reddit: 8.0/10 | Mom Fit: 9.0/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Sanjay Dutt & Rajiv Kapoor star in a sweet, nostalgic Netflix snooker family drama about a young boy defending his father's honor.\n\nA young boy seeks to master the game of snooker to defend his father’s legacy after a humiliating loss. But first, he’ll need help from a hardened pro.",
       "runtime": "130 min"
+    },
+    {
+      "id": "tt2631186",
+      "type": "movie",
+      "name": "Bāhubali: The Beginning",
+      "poster": "https://images.justwatch.com/poster/37674527/s718/baahubali-the-beginning.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.0",
+      "genres": [
+        "Hindi",
+        "Action & Adventure",
+        "Drama"
+      ],
+      "description": "★ Reddit: 9.0/10 | Mom Fit: 9.4/10\n🔊 Hindi Audio | 📺 JioHotstar, Netflix, SonyLIV\n💬 S. S. Rajamouli's awe-inspiring mythological kingdom epic—unforgettable visuals, towering drama, and pure big-screen magic at home.\n\nThe young Shivudu is left as a foundling in a small village by his mother. By the time he’s grown up, it has become apparent that he possesses exceptional gifts. He meets the beautiful warrior princess Avanthika and learns that her queen has been held captive for the last 25 years. Shividu sets off to rescue her, discovering his own origins in the process.",
+      "runtime": "158 min"
     },
     {
       "id": "tt4430212",

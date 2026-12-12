@@ -1,6 +1,6 @@
 {
   "addon_name": "Amma's Cinema",
-  "updated_at": "2026-12-09T16:41:58+00:00",
+  "updated_at": "2026-12-12T17:56:55+00:00",
   "rotation_week": "2026-W50",
   "recent_cutoff_year": 2024,
   "recent_years": [
@@ -9,10 +9,10 @@
     2024
   ],
   "stats": {
-    "total_approved": 299,
-    "total_evaluated": 566,
-    "total_rejected": 267,
-    "recent_ott_count": 154,
+    "total_approved": 310,
+    "total_evaluated": 667,
+    "total_rejected": 357,
+    "recent_ott_count": 164,
     "classics_count": 200
   },
   "catalogs": [
@@ -538,7 +538,7 @@
             "Mystery & Thriller",
             "Romance"
           ],
-          "imdb_rating": 7.9,
+          "imdb_rating": 7.8,
           "reddit_score": 8.6,
           "entertainment_score": 8.8,
           "mom_fit_score": 8.7,
@@ -732,9 +732,9 @@
           "imdb_id": "tt2631186",
           "title": "Bāhubali: The Beginning",
           "year": 2015,
-          "original_language": "te",
-          "original_language_name": "Telugu",
-          "audio_badge": "Telugu Audio",
+          "original_language": "hi",
+          "original_language_name": "Hindi",
+          "audio_badge": "Hindi Audio",
           "kannada_audio_confirmed": false,
           "ott_providers": [
             "JioHotstar",
@@ -1195,7 +1195,7 @@
             "Mystery & Thriller",
             "Romance"
           ],
-          "imdb_rating": 7.9,
+          "imdb_rating": 7.8,
           "reddit_score": 8.6,
           "entertainment_score": 8.8,
           "mom_fit_score": 8.7,
@@ -1490,7 +1490,7 @@
             "Drama",
             "Kids & Family"
           ],
-          "imdb_rating": 9.1,
+          "imdb_rating": 8.9,
           "reddit_score": 7.5,
           "entertainment_score": 7.6,
           "mom_fit_score": 8.8,
@@ -1561,6 +1561,51 @@
               "num_comments": 114,
               "is_official_megathread": true,
               "fetched_comments": 20
+            }
+          ]
+        },
+        {
+          "imdb_id": "tt28773062",
+          "title": "Prahaar: The Untold Story of Ujjwal Nikam",
+          "year": 2026,
+          "original_language": "hi",
+          "original_language_name": "Hindi",
+          "audio_badge": "Hindi Audio",
+          "kannada_audio_confirmed": false,
+          "ott_providers": [
+            "Netflix"
+          ],
+          "poster": "https://images.justwatch.com/poster/359158404/s718/prahaar.jpg",
+          "genres": [
+            "Crime",
+            "Drama",
+            "History"
+          ],
+          "imdb_rating": 8.3,
+          "reddit_score": 8.0,
+          "entertainment_score": 8.1,
+          "mom_fit_score": 8.3,
+          "mood_buckets": [
+            "thrillers_mysteries"
+          ],
+          "tags": [
+            "Courtroom Drama",
+            "Gripping",
+            "Powerhouse Acting"
+          ],
+          "reddit_verdict": "Reddit thoroughly enjoyed this gripping courtroom drama, highlighting Rajkummar Rao's powerful acting and thrilling legal battles.",
+          "scored_with": "gemini:gemini-3.8-flash",
+          "confidence": "high",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "bollywood",
+              "title": "Prahaar: The Untold Story of Ujjwal Nikam - Reviews and Discussions",
+              "permalink": "https://www.reddit.com/r/bollywood/comments/1x727ms/prahaar_the_untold_story_of_ujjwal_nikam_reviews/",
+              "score": 56,
+              "num_comments": 49,
+              "is_official_megathread": true,
+              "fetched_comments": 19
             }
           ]
         },
@@ -1896,6 +1941,44 @@
           ]
         },
         {
+          "imdb_id": "tt34545743",
+          "title": "Godari Gattupaina",
+          "year": 2026,
+          "original_language": "te",
+          "original_language_name": "Telugu",
+          "audio_badge": "Telugu • Kannada Audio Available",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "JioHotstar",
+            "Prime Video",
+            "aha"
+          ],
+          "poster": "https://images.justwatch.com/poster/334837741/s718/godari-gattupaina.jpg",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Kids & Family",
+            "Romance"
+          ],
+          "imdb_rating": 7.1,
+          "reddit_score": 7.0,
+          "entertainment_score": 7.2,
+          "mom_fit_score": 8.5,
+          "mood_buckets": [
+            "family_comedy"
+          ],
+          "tags": [
+            "Family Watch",
+            "Heartwarming",
+            "Romance"
+          ],
+          "reddit_verdict": "A wholesome Godavari-set village romance and family entertainer that fits Mom's taste for feel-good stories and clean humor.",
+          "scored_with": "gemini:gemini-3.5-flash-lite",
+          "confidence": "medium",
+          "is_recent_ott": true,
+          "reddit_threads": []
+        },
+        {
           "imdb_id": "tt38693888",
           "title": "Youth",
           "year": 2026,
@@ -2128,6 +2211,40 @@
           ]
         },
         {
+          "imdb_id": "tt43685971",
+          "title": "Pallaburusu",
+          "year": 2026,
+          "original_language": "te",
+          "original_language_name": "Telugu",
+          "audio_badge": "Telugu • Kannada Audio Available",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "Prime Video"
+          ],
+          "poster": "https://images.justwatch.com/poster/348435123/s718/pallaburusu.jpg",
+          "genres": [
+            "Comedy",
+            "Drama"
+          ],
+          "imdb_rating": 7.6,
+          "reddit_score": 7.4,
+          "entertainment_score": 7.5,
+          "mom_fit_score": 8.0,
+          "mood_buckets": [
+            "family_comedy"
+          ],
+          "tags": [
+            "Rural Comedy",
+            "Family Drama",
+            "Heartwarming"
+          ],
+          "reddit_verdict": "A grounded and heartwarming rural comedy about a petty family dispute that spirals into court. Reddit audiences appreciate its rooted humor and relatable family dynamics.",
+          "scored_with": "gemini:gemini-3.8-flash",
+          "confidence": "medium",
+          "is_recent_ott": true,
+          "reddit_threads": []
+        },
+        {
           "imdb_id": "tt37971394",
           "title": "Blast",
           "year": 2026,
@@ -2259,6 +2376,96 @@
               "num_comments": 14,
               "is_official_megathread": true,
               "fetched_comments": 13
+            }
+          ]
+        },
+        {
+          "imdb_id": "tt49855692",
+          "title": "John Doe",
+          "year": 2026,
+          "original_language": "ta",
+          "original_language_name": "Tamil",
+          "audio_badge": "Tamil • Kannada Audio Confirmed",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "Netflix"
+          ],
+          "poster": "https://images.justwatch.com/poster/359136330/s718/john-doe.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Crime",
+            "Horror",
+            "Mystery & Thriller"
+          ],
+          "imdb_rating": 7.9,
+          "reddit_score": 7.7,
+          "entertainment_score": 7.9,
+          "mom_fit_score": 7.6,
+          "mood_buckets": [
+            "thrillers_mysteries"
+          ],
+          "tags": [
+            "Gripping Whodunit",
+            "Great Suspense",
+            "Solid Investigation"
+          ],
+          "reddit_verdict": "Reddit praises it as an edge-of-the-seat investigative thriller with Por Thozhil vibes, great atmosphere, and strong twists.",
+          "scored_with": "gemini:gemini-3.8-flash",
+          "confidence": "high",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "kollywood",
+              "title": "John Doe Review Megathread",
+              "permalink": "https://www.reddit.com/r/kollywood/comments/1xwqdha/john_doe_review_megathread/",
+              "score": 253,
+              "num_comments": 49,
+              "is_official_megathread": true,
+              "fetched_comments": 20
+            }
+          ]
+        },
+        {
+          "imdb_id": "tt36201830",
+          "title": "System",
+          "year": 2026,
+          "original_language": "hi",
+          "original_language_name": "Hindi",
+          "audio_badge": "Hindi Audio",
+          "kannada_audio_confirmed": false,
+          "ott_providers": [
+            "Prime Video"
+          ],
+          "poster": "https://images.justwatch.com/poster/345718885/s718/system.jpg",
+          "genres": [
+            "Drama",
+            "Mystery & Thriller"
+          ],
+          "imdb_rating": 6,
+          "reddit_score": 7.2,
+          "entertainment_score": 7.5,
+          "mom_fit_score": 8.0,
+          "mood_buckets": [
+            "thrillers_mysteries"
+          ],
+          "tags": [
+            "Great Twists",
+            "Courtroom Drama",
+            "Strong Leads"
+          ],
+          "reddit_verdict": "Reddit enjoyed the gripping courtroom mystery and standout performances by Jyothika and Sonakshi, despite minor pacing and lighting complaints.",
+          "scored_with": "gemini:gemini-3.5-flash-lite",
+          "confidence": "high",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "bollywood",
+              "title": "System - Reviews and Discussions",
+              "permalink": "https://www.reddit.com/r/bollywood/comments/1tjtgid/system_reviews_and_discussions/",
+              "score": 24,
+              "num_comments": 7,
+              "is_official_megathread": true,
+              "fetched_comments": 16
             }
           ]
         },
@@ -2458,6 +2665,7 @@
           "poster": "https://images.justwatch.com/poster/341437868/s718/rao-bahadur.jpg",
           "genres": [
             "Drama",
+            "Fantasy",
             "Horror",
             "Mystery & Thriller"
           ],
@@ -2484,6 +2692,100 @@
               "permalink": "https://www.reddit.com/r/tollywood/comments/1ulozts/rao_bahadur_2026_reviewdiscussion_thread_spoilers/",
               "score": 90,
               "num_comments": 142,
+              "is_official_megathread": true,
+              "fetched_comments": 20
+            }
+          ]
+        },
+        {
+          "imdb_id": "tt36118360",
+          "title": "Tu Yaa Main",
+          "year": 2026,
+          "original_language": "hi",
+          "original_language_name": "Hindi",
+          "audio_badge": "Hindi Audio",
+          "kannada_audio_confirmed": false,
+          "ott_providers": [
+            "Netflix"
+          ],
+          "poster": "https://images.justwatch.com/poster/340952724/s718/tu-yaa-main.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Drama",
+            "Horror",
+            "Mystery & Thriller",
+            "Romance"
+          ],
+          "imdb_rating": 6.1,
+          "reddit_score": 7.6,
+          "entertainment_score": 7.8,
+          "mom_fit_score": 7.4,
+          "mood_buckets": [
+            "thrillers_mysteries",
+            "fun_action_horror"
+          ],
+          "tags": [
+            "Survival Thriller",
+            "Creature Feature",
+            "Gripping"
+          ],
+          "reddit_verdict": "Reddit found this creature-survival flick surprisingly fun and nail-biting, praising its brisk blend of quirky humor, tense crocodile action, and Adarsh Gourav's acting.",
+          "scored_with": "gemini:gemini-3.8-flash",
+          "confidence": "high",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "bollywood",
+              "title": "Tu Yaa Main - Reviews and Discussions",
+              "permalink": "https://www.reddit.com/r/bollywood/comments/1r2u4v6/tu_yaa_main_reviews_and_discussions/",
+              "score": 27,
+              "num_comments": 30,
+              "is_official_megathread": true,
+              "fetched_comments": 20
+            }
+          ]
+        },
+        {
+          "imdb_id": "tt38907386",
+          "title": "Jetlee",
+          "year": 2026,
+          "original_language": "te",
+          "original_language_name": "Telugu",
+          "audio_badge": "Telugu • Kannada Audio Available",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "JioHotstar"
+          ],
+          "poster": "https://images.justwatch.com/poster/344692798/s718/jetlee.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Comedy",
+            "Mystery & Thriller"
+          ],
+          "imdb_rating": 5.4,
+          "reddit_score": 7.3,
+          "entertainment_score": 7.8,
+          "mom_fit_score": 7.6,
+          "mood_buckets": [
+            "family_comedy",
+            "fun_action_horror"
+          ],
+          "tags": [
+            "Hilarious",
+            "Wacky Comedy",
+            "Satya Show"
+          ],
+          "reddit_verdict": "Reddit loved this quirky, fast-paced flight comedy powered by Satya's brilliant comedic timing and wacky situations.",
+          "scored_with": "gemini:gemini-3.8-flash",
+          "confidence": "high",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "tollywood",
+              "title": "Jetlee (2026) - Review/Discussion Thread. SPOILERS MUST BE TAGGED",
+              "permalink": "https://www.reddit.com/r/tollywood/comments/1t0jeh1/jetlee_2026_reviewdiscussion_thread_spoilers_must/",
+              "score": 54,
+              "num_comments": 66,
               "is_official_megathread": true,
               "fetched_comments": 20
             }
@@ -2634,43 +2936,49 @@
           ]
         },
         {
-          "imdb_id": "tt33737583",
-          "title": "Euphoria",
+          "imdb_id": "tt39008326",
+          "title": "Border 2",
           "year": 2026,
-          "original_language": "te",
-          "original_language_name": "Telugu",
-          "audio_badge": "Telugu • Kannada Audio Available",
-          "kannada_audio_confirmed": true,
+          "original_language": "hi",
+          "original_language_name": "Hindi",
+          "audio_badge": "Hindi Audio",
+          "kannada_audio_confirmed": false,
           "ott_providers": [
-            "JioHotstar"
+            "Netflix"
           ],
-          "poster": "https://images.justwatch.com/poster/337806627/s718/euphoria-2025.jpg",
+          "poster": "https://images.justwatch.com/poster/343729793/s718/border-2.jpg",
           "genres": [
-            "Drama"
+            "Action & Adventure",
+            "Drama",
+            "History",
+            "War & Military"
           ],
-          "imdb_rating": 7.3,
-          "reddit_score": 7.4,
+          "imdb_rating": 5.8,
+          "reddit_score": 7.3,
           "entertainment_score": 7.4,
-          "mom_fit_score": 7.4,
+          "mom_fit_score": 7.5,
           "mood_buckets": [
+            "fun_action_horror",
             "family_comedy"
           ],
           "tags": [
-            "Drama"
+            "Patriotic Drama",
+            "Heartwarming",
+            "Sunny Deol"
           ],
-          "reddit_verdict": "Discussed on r/tollywood (1 thread): positive audience buzz.",
-          "scored_with": "heuristic",
-          "confidence": "medium",
+          "reddit_verdict": "Redditors found it far better than its trailers, appreciating the emotional family drama, Diljit's humor, and Sunny Deol's mass appeal.",
+          "scored_with": "gemini:gemini-3.8-flash",
+          "confidence": "high",
           "is_recent_ott": true,
           "reddit_threads": [
             {
-              "subreddit": "tollywood",
-              "title": "Euphoria mida Review thread ledha?",
-              "permalink": "https://www.reddit.com/r/tollywood/comments/1qy5wgi/euphoria_mida_review_thread_ledha/",
-              "score": 4,
-              "num_comments": 7,
+              "subreddit": "bollywood",
+              "title": "Border 2 - Reviews and Discussions",
+              "permalink": "https://www.reddit.com/r/bollywood/comments/1qkbu79/border_2_reviews_and_discussions/",
+              "score": 87,
+              "num_comments": 280,
               "is_official_megathread": true,
-              "fetched_comments": 7
+              "fetched_comments": 20
             }
           ]
         },
@@ -2745,7 +3053,7 @@
             "Drama",
             "Mystery & Thriller"
           ],
-          "imdb_rating": 6.8,
+          "imdb_rating": 6.7,
           "reddit_score": 7.1,
           "entertainment_score": 7.3,
           "mom_fit_score": 7.5,
@@ -2779,52 +3087,6 @@
               "num_comments": 14,
               "is_official_megathread": false,
               "fetched_comments": 7
-            }
-          ]
-        },
-        {
-          "imdb_id": "tt38907386",
-          "title": "Jetlee",
-          "year": 2026,
-          "original_language": "te",
-          "original_language_name": "Telugu",
-          "audio_badge": "Telugu • Kannada Audio Available",
-          "kannada_audio_confirmed": true,
-          "ott_providers": [
-            "JioHotstar"
-          ],
-          "poster": "https://images.justwatch.com/poster/344692798/s718/jetlee.jpg",
-          "genres": [
-            "Action & Adventure",
-            "Comedy",
-            "Mystery & Thriller"
-          ],
-          "imdb_rating": 5.4,
-          "reddit_score": 7.3,
-          "entertainment_score": 7.3,
-          "mom_fit_score": 7.3,
-          "mood_buckets": [
-            "family_comedy",
-            "thrillers_mysteries"
-          ],
-          "tags": [
-            "Action & Adventure",
-            "Comedy",
-            "Mystery & Thriller"
-          ],
-          "reddit_verdict": "Discussed on r/tollywood (1 thread): positive audience buzz.",
-          "scored_with": "heuristic",
-          "confidence": "medium",
-          "is_recent_ott": true,
-          "reddit_threads": [
-            {
-              "subreddit": "tollywood",
-              "title": "Jetlee (2026) - Review/Discussion Thread. SPOILERS MUST BE TAGGED",
-              "permalink": "https://www.reddit.com/r/tollywood/comments/1t0jeh1/jetlee_2026_reviewdiscussion_thread_spoilers_must/",
-              "score": 54,
-              "num_comments": 66,
-              "is_official_megathread": true,
-              "fetched_comments": 20
             }
           ]
         },
@@ -2870,6 +3132,51 @@
               "num_comments": 3,
               "is_official_megathread": true,
               "fetched_comments": 16
+            }
+          ]
+        },
+        {
+          "imdb_id": "tt39444607",
+          "title": "Second Case of Seetharam",
+          "year": 2026,
+          "original_language": "kn",
+          "original_language_name": "Kannada",
+          "audio_badge": "Kannada Original",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "Lionsgate Play",
+            "Prime Video"
+          ],
+          "poster": "https://images.justwatch.com/poster/342023493/s718/second-case-of-seetharam.jpg",
+          "genres": [
+            "Crime",
+            "Mystery & Thriller"
+          ],
+          "imdb_rating": 6.4,
+          "reddit_score": 6.8,
+          "entertainment_score": 7.0,
+          "mom_fit_score": 7.2,
+          "mood_buckets": [
+            "thrillers_mysteries"
+          ],
+          "tags": [
+            "Crime Thriller",
+            "Serial Killer",
+            "Plot Twists"
+          ],
+          "reddit_verdict": "ChitraLoka found it an engaging serial-killer whodunit with great twists and sound effects that keep you guessing.",
+          "scored_with": "gemini:gemini-3.8-flash",
+          "confidence": "high",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "ChitraLoka",
+              "title": "Review:The Second case of Seetharam",
+              "permalink": "https://www.reddit.com/r/ChitraLoka/comments/1rcm2nm/reviewthe_second_case_of_seetharam/",
+              "score": 45,
+              "num_comments": 13,
+              "is_official_megathread": false,
+              "fetched_comments": 4
             }
           ]
         },
@@ -4583,6 +4890,52 @@
           ]
         },
         {
+          "imdb_id": "tt36408254",
+          "title": "Gangers",
+          "year": 2025,
+          "original_language": "ta",
+          "original_language_name": "Tamil",
+          "audio_badge": "Tamil • Kannada Audio Confirmed",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "Prime Video"
+          ],
+          "poster": "https://images.justwatch.com/poster/331175723/s718/gangers.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Comedy",
+            "Crime"
+          ],
+          "imdb_rating": 5.7,
+          "reddit_score": 7.5,
+          "entertainment_score": 8.0,
+          "mom_fit_score": 8.2,
+          "mood_buckets": [
+            "family_comedy",
+            "fun_action_horror"
+          ],
+          "tags": [
+            "Family Watch",
+            "Hilarious",
+            "Fun Mass"
+          ],
+          "reddit_verdict": "Reddit warmly praises this Sundar C and Vadivelu caper as a fun, no-frills family entertainer with a riotous second half.",
+          "scored_with": "gemini:gemini-3.5-flash-lite",
+          "confidence": "high",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "kollywood",
+              "title": "Gangers | Review Megathread",
+              "permalink": "https://www.reddit.com/r/kollywood/comments/1k5yosi/gangers_review_megathread/",
+              "score": 15,
+              "num_comments": 11,
+              "is_official_megathread": true,
+              "fetched_comments": 12
+            }
+          ]
+        },
+        {
           "imdb_id": "tt30858568",
           "title": "Mirai",
           "year": 2025,
@@ -5145,7 +5498,7 @@
             "Horror",
             "Mystery & Thriller"
           ],
-          "imdb_rating": 7,
+          "imdb_rating": 6.9,
           "reddit_score": 7.6,
           "entertainment_score": 7.7,
           "mom_fit_score": 7.6,
@@ -5173,6 +5526,40 @@
               "fetched_comments": 20
             }
           ]
+        },
+        {
+          "imdb_id": "tt35714800",
+          "title": "Badmashulu",
+          "year": 2025,
+          "original_language": "te",
+          "original_language_name": "Telugu",
+          "audio_badge": "Telugu Audio",
+          "kannada_audio_confirmed": false,
+          "ott_providers": [
+            "Prime Video"
+          ],
+          "poster": "https://images.justwatch.com/poster/331563999/s718/badmashulu.jpg",
+          "genres": [
+            "Comedy",
+            "Drama"
+          ],
+          "imdb_rating": 8,
+          "reddit_score": 7.1,
+          "entertainment_score": 7.4,
+          "mom_fit_score": 8.0,
+          "mood_buckets": [
+            "family_comedy"
+          ],
+          "tags": [
+            "Village Comedy",
+            "Rural Drama",
+            "Clean Humor"
+          ],
+          "reddit_verdict": "Muralidhar Goud shines in this breezy rural Telangana comedy about mischievous elders causing village chaos. Clean, lighthearted, and a great fit for Mom.",
+          "scored_with": "gemini:gemini-3.8-flash",
+          "confidence": "medium",
+          "is_recent_ott": true,
+          "reddit_threads": []
         },
         {
           "imdb_id": "tt33334230",
@@ -5217,6 +5604,54 @@
               "num_comments": 18,
               "is_official_megathread": true,
               "fetched_comments": 20
+            }
+          ]
+        },
+        {
+          "imdb_id": "tt35076553",
+          "title": "Inspector Zende",
+          "year": 2025,
+          "original_language": "hi",
+          "original_language_name": "Hindi",
+          "audio_badge": "Hindi Audio",
+          "kannada_audio_confirmed": false,
+          "ott_providers": [
+            "Netflix"
+          ],
+          "poster": "https://images.justwatch.com/poster/335062957/s718/inspector-zende.jpg",
+          "genres": [
+            "Comedy",
+            "Crime",
+            "Drama",
+            "Mystery & Thriller"
+          ],
+          "imdb_rating": 5.8,
+          "reddit_score": 7.1,
+          "entertainment_score": 7.3,
+          "mom_fit_score": 7.5,
+          "mood_buckets": [
+            "family_comedy",
+            "thrillers_mysteries"
+          ],
+          "tags": [
+            "Crime Comedy",
+            "Family Watch",
+            "Lighthearted",
+            "Fun Quirky"
+          ],
+          "reddit_verdict": "Reddit found it an enjoyable, lighthearted crime-comedy spoof elevated by Manoj Bajpayee and Bhau Kadam's comic timing, making for a breezy weekend watch.",
+          "scored_with": "gemini:gemini-3.8-flash",
+          "confidence": "high",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "bollywood",
+              "title": "Inspector Zende - Reviews and Discussions",
+              "permalink": "https://www.reddit.com/r/bollywood/comments/1n8xuv5/inspector_zende_reviews_and_discussions/",
+              "score": 17,
+              "num_comments": 13,
+              "is_official_megathread": true,
+              "fetched_comments": 11
             }
           ]
         },
@@ -6378,6 +6813,51 @@
           "confidence": "high",
           "is_recent_ott": true,
           "reddit_threads": []
+        },
+        {
+          "imdb_id": "tt33242118",
+          "title": "Stree 2: Sarkate Ka Aatank",
+          "year": 2024,
+          "original_language": "hi",
+          "original_language_name": "Hindi",
+          "audio_badge": "Hindi Audio",
+          "kannada_audio_confirmed": false,
+          "ott_providers": [
+            "Prime Video"
+          ],
+          "poster": "https://images.justwatch.com/poster/321157289/s718/stree-2.jpg",
+          "genres": [
+            "Comedy",
+            "Horror"
+          ],
+          "imdb_rating": 6.9,
+          "reddit_score": 7.8,
+          "entertainment_score": 8.6,
+          "mom_fit_score": 8.9,
+          "mood_buckets": [
+            "fun_action_horror",
+            "family_comedy"
+          ],
+          "tags": [
+            "Spooky Fun",
+            "Laugh Riot",
+            "Family Watch"
+          ],
+          "reddit_verdict": "A certified laugh riot on Reddit with terrific comic timing from Rajkummar Rao and Pankaj Tripathi, delivering clean spooky entertainment.",
+          "scored_with": "gemini:gemini-3.8-flash",
+          "confidence": "high",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "bollywood",
+              "title": "Stree 2 - Reviews and Discussions",
+              "permalink": "https://www.reddit.com/r/bollywood/comments/1es4gf3/stree_2_reviews_and_discussions/",
+              "score": 38,
+              "num_comments": 49,
+              "is_official_megathread": true,
+              "fetched_comments": 20
+            }
+          ]
         },
         {
           "imdb_id": "tt32843331",
@@ -7568,50 +8048,6 @@
           ]
         },
         {
-          "imdb_id": "tt33242118",
-          "title": "Stree 2: Sarkate Ka Aatank",
-          "year": 2024,
-          "original_language": "hi",
-          "original_language_name": "Hindi",
-          "audio_badge": "Hindi Audio",
-          "kannada_audio_confirmed": false,
-          "ott_providers": [
-            "Prime Video"
-          ],
-          "poster": "https://images.justwatch.com/poster/321157289/s718/stree-2.jpg",
-          "genres": [
-            "Comedy",
-            "Horror"
-          ],
-          "imdb_rating": 6.9,
-          "reddit_score": 7.3,
-          "entertainment_score": 7.3,
-          "mom_fit_score": 7.3,
-          "mood_buckets": [
-            "family_comedy",
-            "fun_action_horror"
-          ],
-          "tags": [
-            "Comedy",
-            "Horror"
-          ],
-          "reddit_verdict": "Discussed on r/bollywood (1 thread): positive audience buzz.",
-          "scored_with": "heuristic",
-          "confidence": "medium",
-          "is_recent_ott": true,
-          "reddit_threads": [
-            {
-              "subreddit": "bollywood",
-              "title": "Stree 2 - Reviews and Discussions",
-              "permalink": "https://www.reddit.com/r/bollywood/comments/1es4gf3/stree_2_reviews_and_discussions/",
-              "score": 38,
-              "num_comments": 49,
-              "is_official_megathread": true,
-              "fetched_comments": 20
-            }
-          ]
-        },
-        {
           "imdb_id": "tt16539454",
           "title": "Pushpa: The Rule - Part 2",
           "year": 2024,
@@ -7630,21 +8066,20 @@
             "Mystery & Thriller"
           ],
           "imdb_rating": 6,
-          "reddit_score": 7.0,
-          "entertainment_score": 7.0,
+          "reddit_score": 7.6,
+          "entertainment_score": 7.9,
           "mom_fit_score": 7.0,
           "mood_buckets": [
-            "family_comedy",
-            "thrillers_mysteries"
+            "fun_action_horror"
           ],
           "tags": [
-            "Action & Adventure",
-            "Crime",
-            "Drama"
+            "Mass Swagger",
+            "High Energy",
+            "Blockbuster"
           ],
-          "reddit_verdict": "Discussed on r/tollywood (1 thread): positive audience buzz.",
-          "scored_with": "heuristic",
-          "confidence": "medium",
+          "reddit_verdict": "Reddit found it a roaring commercial entertainer powered by Allu Arjun's commanding swagger and the standout Jaathara sequence.",
+          "scored_with": "gemini:gemini-3.8-flash",
+          "confidence": "high",
           "is_recent_ott": true,
           "reddit_threads": [
             {
@@ -9359,7 +9794,7 @@
             "Drama",
             "Mystery & Thriller"
           ],
-          "imdb_rating": 6.8,
+          "imdb_rating": 6.7,
           "reddit_score": 7.1,
           "entertainment_score": 7.3,
           "mom_fit_score": 7.5,
@@ -10654,6 +11089,41 @@
           "reddit_threads": []
         },
         {
+          "imdb_id": "tt8688912",
+          "title": "Chi La Sow",
+          "year": 2018,
+          "original_language": "te",
+          "original_language_name": "Telugu",
+          "audio_badge": "Telugu Audio",
+          "kannada_audio_confirmed": false,
+          "ott_providers": [
+            "Sun NXT"
+          ],
+          "poster": "https://images.justwatch.com/poster/321003399/s718/chi-la-sow.jpg",
+          "genres": [
+            "Comedy",
+            "Romance"
+          ],
+          "imdb_rating": 7.7,
+          "reddit_score": 8.2,
+          "entertainment_score": 8.4,
+          "mom_fit_score": 9.2,
+          "mood_buckets": [
+            "family_comedy"
+          ],
+          "tags": [
+            "Feel-Good Romance",
+            "Heartwarming",
+            "Clean Comedy",
+            "Family Watch"
+          ],
+          "reddit_verdict": "Widely loved on Reddit as a refreshing, mature, and wholesome romantic comedy with charming performances, gentle humor, and heartwarming family dynamics.",
+          "scored_with": "gemini:gemini-3.8-flash",
+          "confidence": "high",
+          "is_recent_ott": false,
+          "reddit_threads": []
+        },
+        {
           "imdb_id": "tt2181931",
           "title": "English Vinglish",
           "year": 2012,
@@ -10712,7 +11182,7 @@
             "Mystery & Thriller",
             "Romance"
           ],
-          "imdb_rating": 7.9,
+          "imdb_rating": 7.8,
           "reddit_score": 8.6,
           "entertainment_score": 8.8,
           "mom_fit_score": 8.7,
@@ -10889,6 +11359,7 @@
           "poster": "https://images.justwatch.com/poster/341437868/s718/rao-bahadur.jpg",
           "genres": [
             "Drama",
+            "Fantasy",
             "Horror",
             "Mystery & Thriller"
           ],
@@ -11042,51 +11513,6 @@
               "num_comments": 185,
               "is_official_megathread": true,
               "fetched_comments": 20
-            }
-          ]
-        },
-        {
-          "imdb_id": "tt23726308",
-          "title": "Masooda",
-          "year": 2022,
-          "original_language": "te",
-          "original_language_name": "Telugu",
-          "audio_badge": "Telugu Audio",
-          "kannada_audio_confirmed": false,
-          "ott_providers": [
-            "Prime Video",
-            "aha"
-          ],
-          "poster": "https://images.justwatch.com/poster/320569369/s718/masooda-2022.jpg",
-          "genres": [
-            "Horror",
-            "Mystery & Thriller"
-          ],
-          "imdb_rating": 7.2,
-          "reddit_score": 7.6,
-          "entertainment_score": 7.6,
-          "mom_fit_score": 7.6,
-          "mood_buckets": [
-            "thrillers_mysteries",
-            "fun_action_horror"
-          ],
-          "tags": [
-            "Horror",
-            "Mystery & Thriller"
-          ],
-          "reddit_verdict": "Discussed on r/tollywood (1 thread): positive audience buzz.",
-          "scored_with": "heuristic",
-          "confidence": "low",
-          "is_recent_ott": false,
-          "reddit_threads": [
-            {
-              "subreddit": "tollywood",
-              "title": "4 years later, and Masooda is still one of the most terrifying Telugu horror films I've watched.",
-              "permalink": "https://www.reddit.com/r/tollywood/comments/1yg9950/4_years_later_and_masooda_is_still_one_of_the/",
-              "score": 10,
-              "num_comments": 14,
-              "is_official_megathread": false,
-              "fetched_comments": 10
             }
           ]
         },
@@ -14983,20 +15409,21 @@
             "Horror"
           ],
           "imdb_rating": 6.9,
-          "reddit_score": 7.3,
-          "entertainment_score": 7.3,
-          "mom_fit_score": 7.3,
+          "reddit_score": 7.8,
+          "entertainment_score": 8.6,
+          "mom_fit_score": 8.9,
           "mood_buckets": [
-            "family_comedy",
-            "fun_action_horror"
+            "fun_action_horror",
+            "family_comedy"
           ],
           "tags": [
-            "Comedy",
-            "Horror"
+            "Spooky Fun",
+            "Laugh Riot",
+            "Family Watch"
           ],
-          "reddit_verdict": "Discussed on r/bollywood (1 thread): positive audience buzz.",
-          "scored_with": "heuristic",
-          "confidence": "medium",
+          "reddit_verdict": "A certified laugh riot on Reddit with terrific comic timing from Rajkummar Rao and Pankaj Tripathi, delivering clean spooky entertainment.",
+          "scored_with": "gemini:gemini-3.8-flash",
+          "confidence": "high",
           "is_recent_ott": true,
           "reddit_threads": [
             {
@@ -15553,9 +15980,9 @@
           "imdb_id": "tt2631186",
           "title": "Bāhubali: The Beginning",
           "year": 2015,
-          "original_language": "te",
-          "original_language_name": "Telugu",
-          "audio_badge": "Telugu Audio",
+          "original_language": "hi",
+          "original_language_name": "Hindi",
+          "audio_badge": "Hindi Audio",
           "kannada_audio_confirmed": false,
           "ott_providers": [
             "JioHotstar",
@@ -16136,7 +16563,7 @@
             "Mystery & Thriller",
             "Romance"
           ],
-          "imdb_rating": 7.9,
+          "imdb_rating": 7.8,
           "reddit_score": 8.6,
           "entertainment_score": 8.8,
           "mom_fit_score": 8.7,
@@ -16850,7 +17277,7 @@
             "Drama",
             "Kids & Family"
           ],
-          "imdb_rating": 9.1,
+          "imdb_rating": 8.9,
           "reddit_score": 7.5,
           "entertainment_score": 7.6,
           "mom_fit_score": 8.8,
@@ -18568,6 +18995,44 @@
           "reddit_threads": []
         },
         {
+          "imdb_id": "tt34545743",
+          "title": "Godari Gattupaina",
+          "year": 2026,
+          "original_language": "te",
+          "original_language_name": "Telugu",
+          "audio_badge": "Telugu • Kannada Audio Available",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "JioHotstar",
+            "Prime Video",
+            "aha"
+          ],
+          "poster": "https://images.justwatch.com/poster/334837741/s718/godari-gattupaina.jpg",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Kids & Family",
+            "Romance"
+          ],
+          "imdb_rating": 7.1,
+          "reddit_score": 7.0,
+          "entertainment_score": 7.2,
+          "mom_fit_score": 8.5,
+          "mood_buckets": [
+            "family_comedy"
+          ],
+          "tags": [
+            "Family Watch",
+            "Heartwarming",
+            "Romance"
+          ],
+          "reddit_verdict": "A wholesome Godavari-set village romance and family entertainer that fits Mom's taste for feel-good stories and clean humor.",
+          "scored_with": "gemini:gemini-3.5-flash-lite",
+          "confidence": "medium",
+          "is_recent_ott": true,
+          "reddit_threads": []
+        },
+        {
           "imdb_id": "tt35045403",
           "title": "Elumale",
           "year": 2025,
@@ -19551,6 +20016,40 @@
           "scored_with": "gemini:gemini-4-neon",
           "confidence": "high",
           "is_recent_ott": false,
+          "reddit_threads": []
+        },
+        {
+          "imdb_id": "tt43685971",
+          "title": "Pallaburusu",
+          "year": 2026,
+          "original_language": "te",
+          "original_language_name": "Telugu",
+          "audio_badge": "Telugu • Kannada Audio Available",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "Prime Video"
+          ],
+          "poster": "https://images.justwatch.com/poster/348435123/s718/pallaburusu.jpg",
+          "genres": [
+            "Comedy",
+            "Drama"
+          ],
+          "imdb_rating": 7.6,
+          "reddit_score": 7.4,
+          "entertainment_score": 7.5,
+          "mom_fit_score": 8.0,
+          "mood_buckets": [
+            "family_comedy"
+          ],
+          "tags": [
+            "Rural Comedy",
+            "Family Drama",
+            "Heartwarming"
+          ],
+          "reddit_verdict": "A grounded and heartwarming rural comedy about a petty family dispute that spirals into court. Reddit audiences appreciate its rooted humor and relatable family dynamics.",
+          "scored_with": "gemini:gemini-3.8-flash",
+          "confidence": "medium",
+          "is_recent_ott": true,
           "reddit_threads": []
         },
         {
@@ -20821,6 +21320,51 @@
           "reddit_threads": []
         },
         {
+          "imdb_id": "tt33242118",
+          "title": "Stree 2: Sarkate Ka Aatank",
+          "year": 2024,
+          "original_language": "hi",
+          "original_language_name": "Hindi",
+          "audio_badge": "Hindi Audio",
+          "kannada_audio_confirmed": false,
+          "ott_providers": [
+            "Prime Video"
+          ],
+          "poster": "https://images.justwatch.com/poster/321157289/s718/stree-2.jpg",
+          "genres": [
+            "Comedy",
+            "Horror"
+          ],
+          "imdb_rating": 6.9,
+          "reddit_score": 7.8,
+          "entertainment_score": 8.6,
+          "mom_fit_score": 8.9,
+          "mood_buckets": [
+            "fun_action_horror",
+            "family_comedy"
+          ],
+          "tags": [
+            "Spooky Fun",
+            "Laugh Riot",
+            "Family Watch"
+          ],
+          "reddit_verdict": "A certified laugh riot on Reddit with terrific comic timing from Rajkummar Rao and Pankaj Tripathi, delivering clean spooky entertainment.",
+          "scored_with": "gemini:gemini-3.8-flash",
+          "confidence": "high",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "bollywood",
+              "title": "Stree 2 - Reviews and Discussions",
+              "permalink": "https://www.reddit.com/r/bollywood/comments/1es4gf3/stree_2_reviews_and_discussions/",
+              "score": 38,
+              "num_comments": 49,
+              "is_official_megathread": true,
+              "fetched_comments": 20
+            }
+          ]
+        },
+        {
           "imdb_id": "tt30387012",
           "title": "Border 2",
           "year": 2026,
@@ -21522,6 +22066,52 @@
           "reddit_threads": []
         },
         {
+          "imdb_id": "tt38907386",
+          "title": "Jetlee",
+          "year": 2026,
+          "original_language": "te",
+          "original_language_name": "Telugu",
+          "audio_badge": "Telugu • Kannada Audio Available",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "JioHotstar"
+          ],
+          "poster": "https://images.justwatch.com/poster/344692798/s718/jetlee.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Comedy",
+            "Mystery & Thriller"
+          ],
+          "imdb_rating": 5.4,
+          "reddit_score": 7.3,
+          "entertainment_score": 7.8,
+          "mom_fit_score": 7.6,
+          "mood_buckets": [
+            "family_comedy",
+            "fun_action_horror"
+          ],
+          "tags": [
+            "Hilarious",
+            "Wacky Comedy",
+            "Satya Show"
+          ],
+          "reddit_verdict": "Reddit loved this quirky, fast-paced flight comedy powered by Satya's brilliant comedic timing and wacky situations.",
+          "scored_with": "gemini:gemini-3.8-flash",
+          "confidence": "high",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "tollywood",
+              "title": "Jetlee (2026) - Review/Discussion Thread. SPOILERS MUST BE TAGGED",
+              "permalink": "https://www.reddit.com/r/tollywood/comments/1t0jeh1/jetlee_2026_reviewdiscussion_thread_spoilers_must/",
+              "score": 54,
+              "num_comments": 66,
+              "is_official_megathread": true,
+              "fetched_comments": 20
+            }
+          ]
+        },
+        {
           "imdb_id": "tt28359277",
           "title": "#AAY",
           "year": 2024,
@@ -21610,6 +22200,52 @@
           ]
         },
         {
+          "imdb_id": "tt36408254",
+          "title": "Gangers",
+          "year": 2025,
+          "original_language": "ta",
+          "original_language_name": "Tamil",
+          "audio_badge": "Tamil • Kannada Audio Confirmed",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "Prime Video"
+          ],
+          "poster": "https://images.justwatch.com/poster/331175723/s718/gangers.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Comedy",
+            "Crime"
+          ],
+          "imdb_rating": 5.7,
+          "reddit_score": 7.5,
+          "entertainment_score": 8.0,
+          "mom_fit_score": 8.2,
+          "mood_buckets": [
+            "family_comedy",
+            "fun_action_horror"
+          ],
+          "tags": [
+            "Family Watch",
+            "Hilarious",
+            "Fun Mass"
+          ],
+          "reddit_verdict": "Reddit warmly praises this Sundar C and Vadivelu caper as a fun, no-frills family entertainer with a riotous second half.",
+          "scored_with": "gemini:gemini-3.5-flash-lite",
+          "confidence": "high",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "kollywood",
+              "title": "Gangers | Review Megathread",
+              "permalink": "https://www.reddit.com/r/kollywood/comments/1k5yosi/gangers_review_megathread/",
+              "score": 15,
+              "num_comments": 11,
+              "is_official_megathread": true,
+              "fetched_comments": 12
+            }
+          ]
+        },
+        {
           "imdb_id": "tt32402578",
           "title": "Pogumidam Vegu Thooramillai",
           "year": 2024,
@@ -21680,45 +22316,86 @@
           "reddit_threads": []
         },
         {
-          "imdb_id": "tt33737583",
-          "title": "Euphoria",
+          "imdb_id": "tt39008326",
+          "title": "Border 2",
           "year": 2026,
+          "original_language": "hi",
+          "original_language_name": "Hindi",
+          "audio_badge": "Hindi Audio",
+          "kannada_audio_confirmed": false,
+          "ott_providers": [
+            "Netflix"
+          ],
+          "poster": "https://images.justwatch.com/poster/343729793/s718/border-2.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Drama",
+            "History",
+            "War & Military"
+          ],
+          "imdb_rating": 5.8,
+          "reddit_score": 7.3,
+          "entertainment_score": 7.4,
+          "mom_fit_score": 7.5,
+          "mood_buckets": [
+            "fun_action_horror",
+            "family_comedy"
+          ],
+          "tags": [
+            "Patriotic Drama",
+            "Heartwarming",
+            "Sunny Deol"
+          ],
+          "reddit_verdict": "Redditors found it far better than its trailers, appreciating the emotional family drama, Diljit's humor, and Sunny Deol's mass appeal.",
+          "scored_with": "gemini:gemini-3.8-flash",
+          "confidence": "high",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "bollywood",
+              "title": "Border 2 - Reviews and Discussions",
+              "permalink": "https://www.reddit.com/r/bollywood/comments/1qkbu79/border_2_reviews_and_discussions/",
+              "score": 87,
+              "num_comments": 280,
+              "is_official_megathread": true,
+              "fetched_comments": 20
+            }
+          ]
+        },
+        {
+          "imdb_id": "tt8688912",
+          "title": "Chi La Sow",
+          "year": 2018,
           "original_language": "te",
           "original_language_name": "Telugu",
-          "audio_badge": "Telugu • Kannada Audio Available",
-          "kannada_audio_confirmed": true,
+          "audio_badge": "Telugu Audio",
+          "kannada_audio_confirmed": false,
           "ott_providers": [
-            "JioHotstar"
+            "Sun NXT"
           ],
-          "poster": "https://images.justwatch.com/poster/337806627/s718/euphoria-2025.jpg",
+          "poster": "https://images.justwatch.com/poster/321003399/s718/chi-la-sow.jpg",
           "genres": [
-            "Drama"
+            "Comedy",
+            "Romance"
           ],
-          "imdb_rating": 7.3,
-          "reddit_score": 7.4,
-          "entertainment_score": 7.4,
-          "mom_fit_score": 7.4,
+          "imdb_rating": 7.7,
+          "reddit_score": 8.2,
+          "entertainment_score": 8.4,
+          "mom_fit_score": 9.2,
           "mood_buckets": [
             "family_comedy"
           ],
           "tags": [
-            "Drama"
+            "Feel-Good Romance",
+            "Heartwarming",
+            "Clean Comedy",
+            "Family Watch"
           ],
-          "reddit_verdict": "Discussed on r/tollywood (1 thread): positive audience buzz.",
-          "scored_with": "heuristic",
-          "confidence": "medium",
-          "is_recent_ott": true,
-          "reddit_threads": [
-            {
-              "subreddit": "tollywood",
-              "title": "Euphoria mida Review thread ledha?",
-              "permalink": "https://www.reddit.com/r/tollywood/comments/1qy5wgi/euphoria_mida_review_thread_ledha/",
-              "score": 4,
-              "num_comments": 7,
-              "is_official_megathread": true,
-              "fetched_comments": 7
-            }
-          ]
+          "reddit_verdict": "Widely loved on Reddit as a refreshing, mature, and wholesome romantic comedy with charming performances, gentle humor, and heartwarming family dynamics.",
+          "scored_with": "gemini:gemini-3.8-flash",
+          "confidence": "high",
+          "is_recent_ott": false,
+          "reddit_threads": []
         },
         {
           "imdb_id": "tt18951176",
@@ -22386,52 +23063,6 @@
           "reddit_threads": []
         },
         {
-          "imdb_id": "tt38907386",
-          "title": "Jetlee",
-          "year": 2026,
-          "original_language": "te",
-          "original_language_name": "Telugu",
-          "audio_badge": "Telugu • Kannada Audio Available",
-          "kannada_audio_confirmed": true,
-          "ott_providers": [
-            "JioHotstar"
-          ],
-          "poster": "https://images.justwatch.com/poster/344692798/s718/jetlee.jpg",
-          "genres": [
-            "Action & Adventure",
-            "Comedy",
-            "Mystery & Thriller"
-          ],
-          "imdb_rating": 5.4,
-          "reddit_score": 7.3,
-          "entertainment_score": 7.3,
-          "mom_fit_score": 7.3,
-          "mood_buckets": [
-            "family_comedy",
-            "thrillers_mysteries"
-          ],
-          "tags": [
-            "Action & Adventure",
-            "Comedy",
-            "Mystery & Thriller"
-          ],
-          "reddit_verdict": "Discussed on r/tollywood (1 thread): positive audience buzz.",
-          "scored_with": "heuristic",
-          "confidence": "medium",
-          "is_recent_ott": true,
-          "reddit_threads": [
-            {
-              "subreddit": "tollywood",
-              "title": "Jetlee (2026) - Review/Discussion Thread. SPOILERS MUST BE TAGGED",
-              "permalink": "https://www.reddit.com/r/tollywood/comments/1t0jeh1/jetlee_2026_reviewdiscussion_thread_spoilers_must/",
-              "score": 54,
-              "num_comments": 66,
-              "is_official_megathread": true,
-              "fetched_comments": 20
-            }
-          ]
-        },
-        {
           "imdb_id": "tt26914670",
           "title": "Ondu Sarala Prema Kathe",
           "year": 2024,
@@ -23032,6 +23663,40 @@
           "reddit_threads": []
         },
         {
+          "imdb_id": "tt35714800",
+          "title": "Badmashulu",
+          "year": 2025,
+          "original_language": "te",
+          "original_language_name": "Telugu",
+          "audio_badge": "Telugu Audio",
+          "kannada_audio_confirmed": false,
+          "ott_providers": [
+            "Prime Video"
+          ],
+          "poster": "https://images.justwatch.com/poster/331563999/s718/badmashulu.jpg",
+          "genres": [
+            "Comedy",
+            "Drama"
+          ],
+          "imdb_rating": 8,
+          "reddit_score": 7.1,
+          "entertainment_score": 7.4,
+          "mom_fit_score": 8.0,
+          "mood_buckets": [
+            "family_comedy"
+          ],
+          "tags": [
+            "Village Comedy",
+            "Rural Drama",
+            "Clean Humor"
+          ],
+          "reddit_verdict": "Muralidhar Goud shines in this breezy rural Telangana comedy about mischievous elders causing village chaos. Clean, lighthearted, and a great fit for Mom.",
+          "scored_with": "gemini:gemini-3.8-flash",
+          "confidence": "medium",
+          "is_recent_ott": true,
+          "reddit_threads": []
+        },
+        {
           "imdb_id": "tt15373594",
           "title": "Ashoka Vanamlo Arjuna Kalyanam",
           "year": 2022,
@@ -23476,247 +24141,6 @@
           "confidence": "high",
           "is_recent_ott": false,
           "reddit_threads": []
-        },
-        {
-          "imdb_id": "tt28820189",
-          "title": "Mad",
-          "year": 2023,
-          "original_language": "te",
-          "original_language_name": "Telugu",
-          "audio_badge": "Telugu • Kannada Audio Available",
-          "kannada_audio_confirmed": true,
-          "ott_providers": [
-            "Netflix"
-          ],
-          "poster": "https://images.justwatch.com/poster/355198766/s718/mad-2023.jpg",
-          "genres": [
-            "Comedy",
-            "Drama",
-            "Romance"
-          ],
-          "imdb_rating": 7.3,
-          "reddit_score": 8.0,
-          "entertainment_score": 8.5,
-          "mom_fit_score": 8.2,
-          "mood_buckets": [
-            "family_comedy"
-          ],
-          "tags": [
-            "College Laugh Riot",
-            "Breezy Fun",
-            "Netflix"
-          ],
-          "reddit_verdict": "Widely praised on Telugu Reddit as a brisk, hilarious engineering-college comedy entertainer on Netflix with great comic timing.",
-          "scored_with": "gemini:gemini-4-neon",
-          "confidence": "high",
-          "is_recent_ott": false,
-          "reddit_threads": []
-        },
-        {
-          "imdb_id": "tt27032419",
-          "title": "Mrs.",
-          "year": 2023,
-          "original_language": "hi",
-          "original_language_name": "Hindi",
-          "audio_badge": "Hindi Audio",
-          "kannada_audio_confirmed": false,
-          "ott_providers": [
-            "ZEE5"
-          ],
-          "poster": "https://images.justwatch.com/poster/324528076/s718/mrs.jpg",
-          "genres": [
-            "Drama"
-          ],
-          "imdb_rating": 6.7,
-          "reddit_score": 7.7,
-          "entertainment_score": 7.6,
-          "mom_fit_score": 8.4,
-          "mood_buckets": [
-            "family_comedy"
-          ],
-          "tags": [
-            "Relatable Drama",
-            "Strong Acting",
-            "Mom Special"
-          ],
-          "reddit_verdict": "Sanya Malhotra shines in this Hindi remake of The Great Indian Kitchen; viewers praised how strongly its everyday household drama resonates with Indian moms.",
-          "scored_with": "gemini:gemini-4-hydrogen",
-          "confidence": "medium",
-          "is_recent_ott": false,
-          "reddit_threads": [
-            {
-              "subreddit": "IndianOTTbestof",
-              "title": "REVIEW OF MRS DESHPANDE SERIES ON JIO HOTSTAR",
-              "permalink": "https://www.reddit.com/r/IndianOTTbestof/comments/1t5e5qw/review_of_mrs_deshpande_series_on_jio_hotstar/",
-              "score": 1,
-              "num_comments": 9,
-              "is_official_megathread": false,
-              "fetched_comments": 4
-            },
-            {
-              "subreddit": "IndianOTTbestof",
-              "title": "'Mrs' - the hindi adaptation of The Great Indian Kitchen gets a direct to digital release soon on Zee5.",
-              "permalink": "https://www.reddit.com/r/IndianOTTbestof/comments/1hxa7rb/mrs_the_hindi_adaptation_of_the_great_indian/",
-              "score": 71,
-              "num_comments": 25,
-              "is_official_megathread": false,
-              "fetched_comments": 8
-            }
-          ]
-        },
-        {
-          "imdb_id": "tt23770924",
-          "title": "Hostel Hudugaru Bekagiddare",
-          "year": 2023,
-          "original_language": "kn",
-          "original_language_name": "Kannada",
-          "audio_badge": "Kannada Original",
-          "kannada_audio_confirmed": true,
-          "ott_providers": [
-            "Vi Movies & TV",
-            "ZEE5"
-          ],
-          "poster": "https://images.justwatch.com/poster/306631531/s718/hostel-hudugaru-bekagiddare.jpg",
-          "genres": [
-            "Comedy"
-          ],
-          "imdb_rating": 7.2,
-          "reddit_score": 8.0,
-          "entertainment_score": 8.4,
-          "mom_fit_score": 8.1,
-          "mood_buckets": [
-            "family_comedy"
-          ],
-          "tags": [
-            "Kannada Original",
-            "Chaotic Comedy",
-            "Fresh"
-          ],
-          "reddit_verdict": "r/ChitraLoka's breakout 2023 Kannada comedy hit—a wild, inventive one-night hostel-warden farce packed with energetic laughs.",
-          "scored_with": "gemini:gemini-4-neon",
-          "confidence": "high",
-          "is_recent_ott": false,
-          "reddit_threads": []
-        },
-        {
-          "imdb_id": "tt25376056",
-          "title": "Keedaa Cola",
-          "year": 2023,
-          "original_language": "te",
-          "original_language_name": "Telugu",
-          "audio_badge": "Telugu Audio",
-          "kannada_audio_confirmed": false,
-          "ott_providers": [
-            "Prime Video",
-            "aha"
-          ],
-          "poster": "https://images.justwatch.com/poster/320301095/s718/keedaa-cola.jpg",
-          "genres": [
-            "Action & Adventure",
-            "Comedy",
-            "Crime"
-          ],
-          "imdb_rating": 7.3,
-          "reddit_score": 8.0,
-          "entertainment_score": 8.3,
-          "mom_fit_score": 8.0,
-          "mood_buckets": [
-            "family_comedy",
-            "thrillers_mysteries"
-          ],
-          "tags": [
-            "Quirky Comedy",
-            "Tharun Bhascker",
-            "Fun Ensemble"
-          ],
-          "reddit_verdict": "r/tollywood loves Tharun Bhascker's insanely quirky, laugh-out-loud cockroach-in-soda crime caper with Vivek Sagar's killer music.",
-          "scored_with": "gemini:gemini-4-neon",
-          "confidence": "high",
-          "is_recent_ott": false,
-          "reddit_threads": [
-            {
-              "subreddit": "tollywood",
-              "title": "Keedaa Cola (2023) - Review/Discussion Thread. SPOILERS MUST BE TAGGED",
-              "permalink": "https://www.reddit.com/r/tollywood/comments/17ma7ij/keedaa_cola_2023_reviewdiscussion_thread_spoilers/",
-              "score": 115,
-              "num_comments": 185,
-              "is_official_megathread": true,
-              "fetched_comments": 20
-            }
-          ]
-        },
-        {
-          "imdb_id": "tt15600222",
-          "title": "An Action Hero",
-          "year": 2022,
-          "original_language": "hi",
-          "original_language_name": "Hindi",
-          "audio_badge": "Hindi Audio",
-          "kannada_audio_confirmed": false,
-          "ott_providers": [
-            "Netflix"
-          ],
-          "poster": "https://images.justwatch.com/poster/302594302/s718/an-action-hero.jpg",
-          "genres": [
-            "Action & Adventure",
-            "Comedy",
-            "Crime",
-            "Mystery & Thriller"
-          ],
-          "imdb_rating": 7,
-          "reddit_score": 8.2,
-          "entertainment_score": 8.5,
-          "mom_fit_score": 8.2,
-          "mood_buckets": [
-            "fun_action_horror",
-            "family_comedy"
-          ],
-          "tags": [
-            "Meta Comedy",
-            "Ayushmann & Jaideep",
-            "Clever"
-          ],
-          "reddit_verdict": "Ayushmann Khurrana & Jaideep Ahlawat light up this fast, hilarious, self-aware action-comedy thriller on Netflix.",
-          "scored_with": "gemini:gemini-4-neon",
-          "confidence": "high",
-          "is_recent_ott": false,
-          "reddit_threads": []
-        },
-        {
-          "imdb_id": "tt14099334",
-          "title": "Bhediya",
-          "year": 2022,
-          "original_language": "hi",
-          "original_language_name": "Hindi",
-          "audio_badge": "Hindi • Kannada Audio Available",
-          "kannada_audio_confirmed": true,
-          "ott_providers": [
-            "JioHotstar"
-          ],
-          "poster": "https://images.justwatch.com/poster/310328164/s718/bhediya.jpg",
-          "genres": [
-            "Comedy",
-            "Horror",
-            "Mystery & Thriller"
-          ],
-          "imdb_rating": 6.7,
-          "reddit_score": 7.8,
-          "entertainment_score": 8.2,
-          "mom_fit_score": 8.4,
-          "mood_buckets": [
-            "fun_action_horror",
-            "family_comedy"
-          ],
-          "tags": [
-            "Horror-Comedy",
-            "Stree Universe",
-            "Fun Watch"
-          ],
-          "reddit_verdict": "Varun Dhawan & Abhishek Banerjee deliver big laughs and spooky werewolf fun in this clean Stree-universe comedy on JioHotstar (with Kannada audio).",
-          "scored_with": "gemini:gemini-4-neon",
-          "confidence": "high",
-          "is_recent_ott": false,
-          "reddit_threads": []
         }
       ]
     },
@@ -23746,7 +24170,7 @@
             "Mystery & Thriller",
             "Romance"
           ],
-          "imdb_rating": 7.9,
+          "imdb_rating": 7.8,
           "reddit_score": 8.6,
           "entertainment_score": 8.8,
           "mom_fit_score": 8.7,
@@ -23979,6 +24403,51 @@
               "num_comments": 136,
               "is_official_megathread": true,
               "fetched_comments": 20
+            }
+          ]
+        },
+        {
+          "imdb_id": "tt28773062",
+          "title": "Prahaar: The Untold Story of Ujjwal Nikam",
+          "year": 2026,
+          "original_language": "hi",
+          "original_language_name": "Hindi",
+          "audio_badge": "Hindi Audio",
+          "kannada_audio_confirmed": false,
+          "ott_providers": [
+            "Netflix"
+          ],
+          "poster": "https://images.justwatch.com/poster/359158404/s718/prahaar.jpg",
+          "genres": [
+            "Crime",
+            "Drama",
+            "History"
+          ],
+          "imdb_rating": 8.3,
+          "reddit_score": 8.0,
+          "entertainment_score": 8.1,
+          "mom_fit_score": 8.3,
+          "mood_buckets": [
+            "thrillers_mysteries"
+          ],
+          "tags": [
+            "Courtroom Drama",
+            "Gripping",
+            "Powerhouse Acting"
+          ],
+          "reddit_verdict": "Reddit thoroughly enjoyed this gripping courtroom drama, highlighting Rajkummar Rao's powerful acting and thrilling legal battles.",
+          "scored_with": "gemini:gemini-3.8-flash",
+          "confidence": "high",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "bollywood",
+              "title": "Prahaar: The Untold Story of Ujjwal Nikam - Reviews and Discussions",
+              "permalink": "https://www.reddit.com/r/bollywood/comments/1x727ms/prahaar_the_untold_story_of_ujjwal_nikam_reviews/",
+              "score": 56,
+              "num_comments": 49,
+              "is_official_megathread": true,
+              "fetched_comments": 19
             }
           ]
         },
@@ -24923,6 +25392,96 @@
           ]
         },
         {
+          "imdb_id": "tt49855692",
+          "title": "John Doe",
+          "year": 2026,
+          "original_language": "ta",
+          "original_language_name": "Tamil",
+          "audio_badge": "Tamil • Kannada Audio Confirmed",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "Netflix"
+          ],
+          "poster": "https://images.justwatch.com/poster/359136330/s718/john-doe.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Crime",
+            "Horror",
+            "Mystery & Thriller"
+          ],
+          "imdb_rating": 7.9,
+          "reddit_score": 7.7,
+          "entertainment_score": 7.9,
+          "mom_fit_score": 7.6,
+          "mood_buckets": [
+            "thrillers_mysteries"
+          ],
+          "tags": [
+            "Gripping Whodunit",
+            "Great Suspense",
+            "Solid Investigation"
+          ],
+          "reddit_verdict": "Reddit praises it as an edge-of-the-seat investigative thriller with Por Thozhil vibes, great atmosphere, and strong twists.",
+          "scored_with": "gemini:gemini-3.8-flash",
+          "confidence": "high",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "kollywood",
+              "title": "John Doe Review Megathread",
+              "permalink": "https://www.reddit.com/r/kollywood/comments/1xwqdha/john_doe_review_megathread/",
+              "score": 253,
+              "num_comments": 49,
+              "is_official_megathread": true,
+              "fetched_comments": 20
+            }
+          ]
+        },
+        {
+          "imdb_id": "tt36201830",
+          "title": "System",
+          "year": 2026,
+          "original_language": "hi",
+          "original_language_name": "Hindi",
+          "audio_badge": "Hindi Audio",
+          "kannada_audio_confirmed": false,
+          "ott_providers": [
+            "Prime Video"
+          ],
+          "poster": "https://images.justwatch.com/poster/345718885/s718/system.jpg",
+          "genres": [
+            "Drama",
+            "Mystery & Thriller"
+          ],
+          "imdb_rating": 6,
+          "reddit_score": 7.2,
+          "entertainment_score": 7.5,
+          "mom_fit_score": 8.0,
+          "mood_buckets": [
+            "thrillers_mysteries"
+          ],
+          "tags": [
+            "Great Twists",
+            "Courtroom Drama",
+            "Strong Leads"
+          ],
+          "reddit_verdict": "Reddit enjoyed the gripping courtroom mystery and standout performances by Jyothika and Sonakshi, despite minor pacing and lighting complaints.",
+          "scored_with": "gemini:gemini-3.5-flash-lite",
+          "confidence": "high",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "bollywood",
+              "title": "System - Reviews and Discussions",
+              "permalink": "https://www.reddit.com/r/bollywood/comments/1tjtgid/system_reviews_and_discussions/",
+              "score": 24,
+              "num_comments": 7,
+              "is_official_megathread": true,
+              "fetched_comments": 16
+            }
+          ]
+        },
+        {
           "imdb_id": "tt9430780",
           "title": "Bell Bottom",
           "year": 2019,
@@ -25342,6 +25901,7 @@
           "poster": "https://images.justwatch.com/poster/341437868/s718/rao-bahadur.jpg",
           "genres": [
             "Drama",
+            "Fantasy",
             "Horror",
             "Mystery & Thriller"
           ],
@@ -25368,6 +25928,54 @@
               "permalink": "https://www.reddit.com/r/tollywood/comments/1ulozts/rao_bahadur_2026_reviewdiscussion_thread_spoilers/",
               "score": 90,
               "num_comments": 142,
+              "is_official_megathread": true,
+              "fetched_comments": 20
+            }
+          ]
+        },
+        {
+          "imdb_id": "tt36118360",
+          "title": "Tu Yaa Main",
+          "year": 2026,
+          "original_language": "hi",
+          "original_language_name": "Hindi",
+          "audio_badge": "Hindi Audio",
+          "kannada_audio_confirmed": false,
+          "ott_providers": [
+            "Netflix"
+          ],
+          "poster": "https://images.justwatch.com/poster/340952724/s718/tu-yaa-main.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Drama",
+            "Horror",
+            "Mystery & Thriller",
+            "Romance"
+          ],
+          "imdb_rating": 6.1,
+          "reddit_score": 7.6,
+          "entertainment_score": 7.8,
+          "mom_fit_score": 7.4,
+          "mood_buckets": [
+            "thrillers_mysteries",
+            "fun_action_horror"
+          ],
+          "tags": [
+            "Survival Thriller",
+            "Creature Feature",
+            "Gripping"
+          ],
+          "reddit_verdict": "Reddit found this creature-survival flick surprisingly fun and nail-biting, praising its brisk blend of quirky humor, tense crocodile action, and Adarsh Gourav's acting.",
+          "scored_with": "gemini:gemini-3.8-flash",
+          "confidence": "high",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "bollywood",
+              "title": "Tu Yaa Main - Reviews and Discussions",
+              "permalink": "https://www.reddit.com/r/bollywood/comments/1r2u4v6/tu_yaa_main_reviews_and_discussions/",
+              "score": 27,
+              "num_comments": 30,
               "is_official_megathread": true,
               "fetched_comments": 20
             }
@@ -26037,7 +26645,7 @@
             "Drama",
             "Mystery & Thriller"
           ],
-          "imdb_rating": 6.8,
+          "imdb_rating": 6.7,
           "reddit_score": 7.1,
           "entertainment_score": 7.3,
           "mom_fit_score": 7.5,
@@ -26237,52 +26845,6 @@
               "num_comments": 6,
               "is_official_megathread": false,
               "fetched_comments": 6
-            }
-          ]
-        },
-        {
-          "imdb_id": "tt38907386",
-          "title": "Jetlee",
-          "year": 2026,
-          "original_language": "te",
-          "original_language_name": "Telugu",
-          "audio_badge": "Telugu • Kannada Audio Available",
-          "kannada_audio_confirmed": true,
-          "ott_providers": [
-            "JioHotstar"
-          ],
-          "poster": "https://images.justwatch.com/poster/344692798/s718/jetlee.jpg",
-          "genres": [
-            "Action & Adventure",
-            "Comedy",
-            "Mystery & Thriller"
-          ],
-          "imdb_rating": 5.4,
-          "reddit_score": 7.3,
-          "entertainment_score": 7.3,
-          "mom_fit_score": 7.3,
-          "mood_buckets": [
-            "family_comedy",
-            "thrillers_mysteries"
-          ],
-          "tags": [
-            "Action & Adventure",
-            "Comedy",
-            "Mystery & Thriller"
-          ],
-          "reddit_verdict": "Discussed on r/tollywood (1 thread): positive audience buzz.",
-          "scored_with": "heuristic",
-          "confidence": "medium",
-          "is_recent_ott": true,
-          "reddit_threads": [
-            {
-              "subreddit": "tollywood",
-              "title": "Jetlee (2026) - Review/Discussion Thread. SPOILERS MUST BE TAGGED",
-              "permalink": "https://www.reddit.com/r/tollywood/comments/1t0jeh1/jetlee_2026_reviewdiscussion_thread_spoilers_must/",
-              "score": 54,
-              "num_comments": 66,
-              "is_official_megathread": true,
-              "fetched_comments": 20
             }
           ]
         },
@@ -27102,7 +27664,7 @@
             "Horror",
             "Mystery & Thriller"
           ],
-          "imdb_rating": 7,
+          "imdb_rating": 6.9,
           "reddit_score": 7.6,
           "entertainment_score": 7.7,
           "mom_fit_score": 7.6,
@@ -27394,6 +27956,51 @@
           "confidence": "medium",
           "is_recent_ott": false,
           "reddit_threads": []
+        },
+        {
+          "imdb_id": "tt39444607",
+          "title": "Second Case of Seetharam",
+          "year": 2026,
+          "original_language": "kn",
+          "original_language_name": "Kannada",
+          "audio_badge": "Kannada Original",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "Lionsgate Play",
+            "Prime Video"
+          ],
+          "poster": "https://images.justwatch.com/poster/342023493/s718/second-case-of-seetharam.jpg",
+          "genres": [
+            "Crime",
+            "Mystery & Thriller"
+          ],
+          "imdb_rating": 6.4,
+          "reddit_score": 6.8,
+          "entertainment_score": 7.0,
+          "mom_fit_score": 7.2,
+          "mood_buckets": [
+            "thrillers_mysteries"
+          ],
+          "tags": [
+            "Crime Thriller",
+            "Serial Killer",
+            "Plot Twists"
+          ],
+          "reddit_verdict": "ChitraLoka found it an engaging serial-killer whodunit with great twists and sound effects that keep you guessing.",
+          "scored_with": "gemini:gemini-3.8-flash",
+          "confidence": "high",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "ChitraLoka",
+              "title": "Review:The Second case of Seetharam",
+              "permalink": "https://www.reddit.com/r/ChitraLoka/comments/1rcm2nm/reviewthe_second_case_of_seetharam/",
+              "score": 45,
+              "num_comments": 13,
+              "is_official_megathread": false,
+              "fetched_comments": 4
+            }
+          ]
         },
         {
           "imdb_id": "tt26936666",
@@ -27781,6 +28388,54 @@
           "reddit_threads": []
         },
         {
+          "imdb_id": "tt35076553",
+          "title": "Inspector Zende",
+          "year": 2025,
+          "original_language": "hi",
+          "original_language_name": "Hindi",
+          "audio_badge": "Hindi Audio",
+          "kannada_audio_confirmed": false,
+          "ott_providers": [
+            "Netflix"
+          ],
+          "poster": "https://images.justwatch.com/poster/335062957/s718/inspector-zende.jpg",
+          "genres": [
+            "Comedy",
+            "Crime",
+            "Drama",
+            "Mystery & Thriller"
+          ],
+          "imdb_rating": 5.8,
+          "reddit_score": 7.1,
+          "entertainment_score": 7.3,
+          "mom_fit_score": 7.5,
+          "mood_buckets": [
+            "family_comedy",
+            "thrillers_mysteries"
+          ],
+          "tags": [
+            "Crime Comedy",
+            "Family Watch",
+            "Lighthearted",
+            "Fun Quirky"
+          ],
+          "reddit_verdict": "Reddit found it an enjoyable, lighthearted crime-comedy spoof elevated by Manoj Bajpayee and Bhau Kadam's comic timing, making for a breezy weekend watch.",
+          "scored_with": "gemini:gemini-3.8-flash",
+          "confidence": "high",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "bollywood",
+              "title": "Inspector Zende - Reviews and Discussions",
+              "permalink": "https://www.reddit.com/r/bollywood/comments/1n8xuv5/inspector_zende_reviews_and_discussions/",
+              "score": 17,
+              "num_comments": 13,
+              "is_official_megathread": true,
+              "fetched_comments": 11
+            }
+          ]
+        },
+        {
           "imdb_id": "tt25376056",
           "title": "Keedaa Cola",
           "year": 2023,
@@ -28078,98 +28733,6 @@
               "num_comments": 15,
               "is_official_megathread": false,
               "fetched_comments": 10
-            }
-          ]
-        },
-        {
-          "imdb_id": "tt23726308",
-          "title": "Masooda",
-          "year": 2022,
-          "original_language": "te",
-          "original_language_name": "Telugu",
-          "audio_badge": "Telugu Audio",
-          "kannada_audio_confirmed": false,
-          "ott_providers": [
-            "Prime Video",
-            "aha"
-          ],
-          "poster": "https://images.justwatch.com/poster/320569369/s718/masooda-2022.jpg",
-          "genres": [
-            "Horror",
-            "Mystery & Thriller"
-          ],
-          "imdb_rating": 7.2,
-          "reddit_score": 7.6,
-          "entertainment_score": 7.6,
-          "mom_fit_score": 7.6,
-          "mood_buckets": [
-            "thrillers_mysteries",
-            "fun_action_horror"
-          ],
-          "tags": [
-            "Horror",
-            "Mystery & Thriller"
-          ],
-          "reddit_verdict": "Discussed on r/tollywood (1 thread): positive audience buzz.",
-          "scored_with": "heuristic",
-          "confidence": "low",
-          "is_recent_ott": false,
-          "reddit_threads": [
-            {
-              "subreddit": "tollywood",
-              "title": "4 years later, and Masooda is still one of the most terrifying Telugu horror films I've watched.",
-              "permalink": "https://www.reddit.com/r/tollywood/comments/1yg9950/4_years_later_and_masooda_is_still_one_of_the/",
-              "score": 10,
-              "num_comments": 14,
-              "is_official_megathread": false,
-              "fetched_comments": 10
-            }
-          ]
-        },
-        {
-          "imdb_id": "tt16539454",
-          "title": "Pushpa: The Rule - Part 2",
-          "year": 2024,
-          "original_language": "te",
-          "original_language_name": "Telugu",
-          "audio_badge": "Telugu • Kannada Audio Available",
-          "kannada_audio_confirmed": true,
-          "ott_providers": [
-            "Netflix"
-          ],
-          "poster": "https://images.justwatch.com/poster/322095005/s718/pushpa-the-rule-part-2.jpg",
-          "genres": [
-            "Action & Adventure",
-            "Crime",
-            "Drama",
-            "Mystery & Thriller"
-          ],
-          "imdb_rating": 6,
-          "reddit_score": 7.0,
-          "entertainment_score": 7.0,
-          "mom_fit_score": 7.0,
-          "mood_buckets": [
-            "family_comedy",
-            "thrillers_mysteries"
-          ],
-          "tags": [
-            "Action & Adventure",
-            "Crime",
-            "Drama"
-          ],
-          "reddit_verdict": "Discussed on r/tollywood (1 thread): positive audience buzz.",
-          "scored_with": "heuristic",
-          "confidence": "medium",
-          "is_recent_ott": true,
-          "reddit_threads": [
-            {
-              "subreddit": "tollywood",
-              "title": "Pushpa 2: The Rule (2024) - Review/Discussion Thread. SPOILERS MUST BE TAGGED",
-              "permalink": "https://www.reddit.com/r/tollywood/comments/1h6jiqi/pushpa_2_the_rule_2024_reviewdiscussion_thread/",
-              "score": 697,
-              "num_comments": 934,
-              "is_official_megathread": true,
-              "fetched_comments": 20
             }
           ]
         }
@@ -28721,9 +29284,9 @@
           "imdb_id": "tt2631186",
           "title": "Bāhubali: The Beginning",
           "year": 2015,
-          "original_language": "te",
-          "original_language_name": "Telugu",
-          "audio_badge": "Telugu Audio",
+          "original_language": "hi",
+          "original_language_name": "Hindi",
+          "audio_badge": "Hindi Audio",
           "kannada_audio_confirmed": false,
           "ott_providers": [
             "JioHotstar",
@@ -29179,6 +29742,51 @@
           "reddit_threads": []
         },
         {
+          "imdb_id": "tt33242118",
+          "title": "Stree 2: Sarkate Ka Aatank",
+          "year": 2024,
+          "original_language": "hi",
+          "original_language_name": "Hindi",
+          "audio_badge": "Hindi Audio",
+          "kannada_audio_confirmed": false,
+          "ott_providers": [
+            "Prime Video"
+          ],
+          "poster": "https://images.justwatch.com/poster/321157289/s718/stree-2.jpg",
+          "genres": [
+            "Comedy",
+            "Horror"
+          ],
+          "imdb_rating": 6.9,
+          "reddit_score": 7.8,
+          "entertainment_score": 8.6,
+          "mom_fit_score": 8.9,
+          "mood_buckets": [
+            "fun_action_horror",
+            "family_comedy"
+          ],
+          "tags": [
+            "Spooky Fun",
+            "Laugh Riot",
+            "Family Watch"
+          ],
+          "reddit_verdict": "A certified laugh riot on Reddit with terrific comic timing from Rajkummar Rao and Pankaj Tripathi, delivering clean spooky entertainment.",
+          "scored_with": "gemini:gemini-3.8-flash",
+          "confidence": "high",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "bollywood",
+              "title": "Stree 2 - Reviews and Discussions",
+              "permalink": "https://www.reddit.com/r/bollywood/comments/1es4gf3/stree_2_reviews_and_discussions/",
+              "score": 38,
+              "num_comments": 49,
+              "is_official_megathread": true,
+              "fetched_comments": 20
+            }
+          ]
+        },
+        {
           "imdb_id": "tt30387012",
           "title": "Border 2",
           "year": 2026,
@@ -29414,6 +30022,54 @@
           "reddit_threads": []
         },
         {
+          "imdb_id": "tt36118360",
+          "title": "Tu Yaa Main",
+          "year": 2026,
+          "original_language": "hi",
+          "original_language_name": "Hindi",
+          "audio_badge": "Hindi Audio",
+          "kannada_audio_confirmed": false,
+          "ott_providers": [
+            "Netflix"
+          ],
+          "poster": "https://images.justwatch.com/poster/340952724/s718/tu-yaa-main.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Drama",
+            "Horror",
+            "Mystery & Thriller",
+            "Romance"
+          ],
+          "imdb_rating": 6.1,
+          "reddit_score": 7.6,
+          "entertainment_score": 7.8,
+          "mom_fit_score": 7.4,
+          "mood_buckets": [
+            "thrillers_mysteries",
+            "fun_action_horror"
+          ],
+          "tags": [
+            "Survival Thriller",
+            "Creature Feature",
+            "Gripping"
+          ],
+          "reddit_verdict": "Reddit found this creature-survival flick surprisingly fun and nail-biting, praising its brisk blend of quirky humor, tense crocodile action, and Adarsh Gourav's acting.",
+          "scored_with": "gemini:gemini-3.8-flash",
+          "confidence": "high",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "bollywood",
+              "title": "Tu Yaa Main - Reviews and Discussions",
+              "permalink": "https://www.reddit.com/r/bollywood/comments/1r2u4v6/tu_yaa_main_reviews_and_discussions/",
+              "score": 27,
+              "num_comments": 30,
+              "is_official_megathread": true,
+              "fetched_comments": 20
+            }
+          ]
+        },
+        {
           "imdb_id": "tt28102562",
           "title": "Thamma",
           "year": 2025,
@@ -29455,6 +30111,52 @@
               "permalink": "https://www.reddit.com/r/bollywood/comments/1obyns9/thamma_reviews_and_discussions/",
               "score": 189,
               "num_comments": 296,
+              "is_official_megathread": true,
+              "fetched_comments": 20
+            }
+          ]
+        },
+        {
+          "imdb_id": "tt38907386",
+          "title": "Jetlee",
+          "year": 2026,
+          "original_language": "te",
+          "original_language_name": "Telugu",
+          "audio_badge": "Telugu • Kannada Audio Available",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "JioHotstar"
+          ],
+          "poster": "https://images.justwatch.com/poster/344692798/s718/jetlee.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Comedy",
+            "Mystery & Thriller"
+          ],
+          "imdb_rating": 5.4,
+          "reddit_score": 7.3,
+          "entertainment_score": 7.8,
+          "mom_fit_score": 7.6,
+          "mood_buckets": [
+            "family_comedy",
+            "fun_action_horror"
+          ],
+          "tags": [
+            "Hilarious",
+            "Wacky Comedy",
+            "Satya Show"
+          ],
+          "reddit_verdict": "Reddit loved this quirky, fast-paced flight comedy powered by Satya's brilliant comedic timing and wacky situations.",
+          "scored_with": "gemini:gemini-3.8-flash",
+          "confidence": "high",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "tollywood",
+              "title": "Jetlee (2026) - Review/Discussion Thread. SPOILERS MUST BE TAGGED",
+              "permalink": "https://www.reddit.com/r/tollywood/comments/1t0jeh1/jetlee_2026_reviewdiscussion_thread_spoilers_must/",
+              "score": 54,
+              "num_comments": 66,
               "is_official_megathread": true,
               "fetched_comments": 20
             }
@@ -29508,6 +30210,52 @@
           ]
         },
         {
+          "imdb_id": "tt36408254",
+          "title": "Gangers",
+          "year": 2025,
+          "original_language": "ta",
+          "original_language_name": "Tamil",
+          "audio_badge": "Tamil • Kannada Audio Confirmed",
+          "kannada_audio_confirmed": true,
+          "ott_providers": [
+            "Prime Video"
+          ],
+          "poster": "https://images.justwatch.com/poster/331175723/s718/gangers.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Comedy",
+            "Crime"
+          ],
+          "imdb_rating": 5.7,
+          "reddit_score": 7.5,
+          "entertainment_score": 8.0,
+          "mom_fit_score": 8.2,
+          "mood_buckets": [
+            "family_comedy",
+            "fun_action_horror"
+          ],
+          "tags": [
+            "Family Watch",
+            "Hilarious",
+            "Fun Mass"
+          ],
+          "reddit_verdict": "Reddit warmly praises this Sundar C and Vadivelu caper as a fun, no-frills family entertainer with a riotous second half.",
+          "scored_with": "gemini:gemini-3.5-flash-lite",
+          "confidence": "high",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "kollywood",
+              "title": "Gangers | Review Megathread",
+              "permalink": "https://www.reddit.com/r/kollywood/comments/1k5yosi/gangers_review_megathread/",
+              "score": 15,
+              "num_comments": 11,
+              "is_official_megathread": true,
+              "fetched_comments": 12
+            }
+          ]
+        },
+        {
           "imdb_id": "tt30858568",
           "title": "Mirai",
           "year": 2025,
@@ -29548,6 +30296,53 @@
               "permalink": "https://www.reddit.com/r/tollywood/comments/1neehgg/mirai_2025_reviewdiscussion_thread_spoilers_must/",
               "score": 68,
               "num_comments": 213,
+              "is_official_megathread": true,
+              "fetched_comments": 20
+            }
+          ]
+        },
+        {
+          "imdb_id": "tt39008326",
+          "title": "Border 2",
+          "year": 2026,
+          "original_language": "hi",
+          "original_language_name": "Hindi",
+          "audio_badge": "Hindi Audio",
+          "kannada_audio_confirmed": false,
+          "ott_providers": [
+            "Netflix"
+          ],
+          "poster": "https://images.justwatch.com/poster/343729793/s718/border-2.jpg",
+          "genres": [
+            "Action & Adventure",
+            "Drama",
+            "History",
+            "War & Military"
+          ],
+          "imdb_rating": 5.8,
+          "reddit_score": 7.3,
+          "entertainment_score": 7.4,
+          "mom_fit_score": 7.5,
+          "mood_buckets": [
+            "fun_action_horror",
+            "family_comedy"
+          ],
+          "tags": [
+            "Patriotic Drama",
+            "Heartwarming",
+            "Sunny Deol"
+          ],
+          "reddit_verdict": "Redditors found it far better than its trailers, appreciating the emotional family drama, Diljit's humor, and Sunny Deol's mass appeal.",
+          "scored_with": "gemini:gemini-3.8-flash",
+          "confidence": "high",
+          "is_recent_ott": true,
+          "reddit_threads": [
+            {
+              "subreddit": "bollywood",
+              "title": "Border 2 - Reviews and Discussions",
+              "permalink": "https://www.reddit.com/r/bollywood/comments/1qkbu79/border_2_reviews_and_discussions/",
+              "score": 87,
+              "num_comments": 280,
               "is_official_megathread": true,
               "fetched_comments": 20
             }
@@ -30120,7 +30915,7 @@
             "Horror",
             "Mystery & Thriller"
           ],
-          "imdb_rating": 7,
+          "imdb_rating": 6.9,
           "reddit_score": 7.6,
           "entertainment_score": 7.7,
           "mom_fit_score": 7.6,
@@ -30823,44 +31618,46 @@
           "reddit_threads": []
         },
         {
-          "imdb_id": "tt33242118",
-          "title": "Stree 2: Sarkate Ka Aatank",
+          "imdb_id": "tt16539454",
+          "title": "Pushpa: The Rule - Part 2",
           "year": 2024,
-          "original_language": "hi",
-          "original_language_name": "Hindi",
-          "audio_badge": "Hindi Audio",
-          "kannada_audio_confirmed": false,
+          "original_language": "te",
+          "original_language_name": "Telugu",
+          "audio_badge": "Telugu • Kannada Audio Available",
+          "kannada_audio_confirmed": true,
           "ott_providers": [
-            "Prime Video"
+            "Netflix"
           ],
-          "poster": "https://images.justwatch.com/poster/321157289/s718/stree-2.jpg",
+          "poster": "https://images.justwatch.com/poster/322095005/s718/pushpa-the-rule-part-2.jpg",
           "genres": [
-            "Comedy",
-            "Horror"
+            "Action & Adventure",
+            "Crime",
+            "Drama",
+            "Mystery & Thriller"
           ],
-          "imdb_rating": 6.9,
-          "reddit_score": 7.3,
-          "entertainment_score": 7.3,
-          "mom_fit_score": 7.3,
+          "imdb_rating": 6,
+          "reddit_score": 7.6,
+          "entertainment_score": 7.9,
+          "mom_fit_score": 7.0,
           "mood_buckets": [
-            "family_comedy",
             "fun_action_horror"
           ],
           "tags": [
-            "Comedy",
-            "Horror"
+            "Mass Swagger",
+            "High Energy",
+            "Blockbuster"
           ],
-          "reddit_verdict": "Discussed on r/bollywood (1 thread): positive audience buzz.",
-          "scored_with": "heuristic",
-          "confidence": "medium",
+          "reddit_verdict": "Reddit found it a roaring commercial entertainer powered by Allu Arjun's commanding swagger and the standout Jaathara sequence.",
+          "scored_with": "gemini:gemini-3.8-flash",
+          "confidence": "high",
           "is_recent_ott": true,
           "reddit_threads": [
             {
-              "subreddit": "bollywood",
-              "title": "Stree 2 - Reviews and Discussions",
-              "permalink": "https://www.reddit.com/r/bollywood/comments/1es4gf3/stree_2_reviews_and_discussions/",
-              "score": 38,
-              "num_comments": 49,
+              "subreddit": "tollywood",
+              "title": "Pushpa 2: The Rule (2024) - Review/Discussion Thread. SPOILERS MUST BE TAGGED",
+              "permalink": "https://www.reddit.com/r/tollywood/comments/1h6jiqi/pushpa_2_the_rule_2024_reviewdiscussion_thread/",
+              "score": 697,
+              "num_comments": 934,
               "is_official_megathread": true,
               "fetched_comments": 20
             }
@@ -30910,51 +31707,6 @@
               "permalink": "https://www.reddit.com/r/IndianCinema/comments/1ydjz7u/vikram_was_a_characterdriven_film_while_leo_felt/",
               "score": 69,
               "num_comments": 15,
-              "is_official_megathread": false,
-              "fetched_comments": 10
-            }
-          ]
-        },
-        {
-          "imdb_id": "tt23726308",
-          "title": "Masooda",
-          "year": 2022,
-          "original_language": "te",
-          "original_language_name": "Telugu",
-          "audio_badge": "Telugu Audio",
-          "kannada_audio_confirmed": false,
-          "ott_providers": [
-            "Prime Video",
-            "aha"
-          ],
-          "poster": "https://images.justwatch.com/poster/320569369/s718/masooda-2022.jpg",
-          "genres": [
-            "Horror",
-            "Mystery & Thriller"
-          ],
-          "imdb_rating": 7.2,
-          "reddit_score": 7.6,
-          "entertainment_score": 7.6,
-          "mom_fit_score": 7.6,
-          "mood_buckets": [
-            "thrillers_mysteries",
-            "fun_action_horror"
-          ],
-          "tags": [
-            "Horror",
-            "Mystery & Thriller"
-          ],
-          "reddit_verdict": "Discussed on r/tollywood (1 thread): positive audience buzz.",
-          "scored_with": "heuristic",
-          "confidence": "low",
-          "is_recent_ott": false,
-          "reddit_threads": [
-            {
-              "subreddit": "tollywood",
-              "title": "4 years later, and Masooda is still one of the most terrifying Telugu horror films I've watched.",
-              "permalink": "https://www.reddit.com/r/tollywood/comments/1yg9950/4_years_later_and_masooda_is_still_one_of_the/",
-              "score": 10,
-              "num_comments": 14,
               "is_official_megathread": false,
               "fetched_comments": 10
             }

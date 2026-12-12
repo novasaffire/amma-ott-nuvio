@@ -112,7 +112,7 @@
       "poster": "https://images.justwatch.com/poster/347888402/s718/scene.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "7.9",
+      "imdbRating": "7.8",
       "genres": [
         "Tamil-Dub",
         "Action & Adventure",
@@ -216,7 +216,7 @@
       "poster": "https://images.justwatch.com/poster/356465901/s718/summer-holidays.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "9.1",
+      "imdbRating": "8.9",
       "genres": [
         "Telugu",
         "Comedy",
@@ -244,6 +244,23 @@
       ],
       "description": "★ Reddit: 7.8/10 | Mom Fit: 8.5/10\n🔊 Telugu • Kannada Audio Available | 📺 Netflix\n💬 r/tollywood celebrates Ravi Teja's grounded, tear-jerking comeback as a father taking Ayyappa Deeksha for his daughter—clean and heartfelt.\n\nAn alcoholic with a violent past—living peacefully with his daughter beside a waterfall—decides to take Ayyappa Deeksha (a 41-day spiritual vow and period of intense austerity) at her request.",
       "runtime": "152 min"
+    },
+    {
+      "id": "tt28773062",
+      "type": "movie",
+      "name": "Prahaar: The Untold Story of Ujjwal Nikam",
+      "poster": "https://images.justwatch.com/poster/359158404/s718/prahaar.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.3",
+      "genres": [
+        "Hindi",
+        "Crime",
+        "Drama",
+        "History"
+      ],
+      "description": "★ Reddit: 8.0/10 | Mom Fit: 8.3/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Reddit thoroughly enjoyed this gripping courtroom drama, highlighting Rajkummar Rao's powerful acting and thrilling legal battles.\n\nPublic prosecutor Ujjwal Nikam takes on one of the most high-profile criminal cases in India’s history, leading the prosecution in the trial of Ajmal Kasab following the 26/11 Mumbai terror attacks. As he battles to uncover the truth and secure justice, Nikam must confront the immense personal and professional burden of a case that will define his legacy.",
+      "runtime": "141 min"
     },
     {
       "id": "tt39536070",
@@ -362,6 +379,25 @@
       "runtime": "150 min"
     },
     {
+      "id": "tt34545743",
+      "type": "movie",
+      "name": "Godari Gattupaina",
+      "poster": "https://images.justwatch.com/poster/334837741/s718/godari-gattupaina.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama",
+        "Kids & Family",
+        "Romance"
+      ],
+      "description": "★ Reddit: 7.0/10 | Mom Fit: 8.5/10\n🔊 Telugu • Kannada Audio Available | 📺 JioHotstar, Prime Video, aha\n💬 A wholesome Godavari-set village romance and family entertainer that fits Mom's taste for feel-good stories and clean humor.\n\nIn the picturesque Godavari villages, a kind-hearted auto driver and a spirited college girl fall in love, but their bond is tested by her father's expectations and unforeseen challenges.",
+      "background": "https://live.metahub.space/background/medium/tt34545743/img",
+      "runtime": "145 min"
+    },
+    {
       "id": "tt38693888",
       "type": "movie",
       "name": "Youth",
@@ -433,6 +469,23 @@
       "runtime": "150 min"
     },
     {
+      "id": "tt43685971",
+      "type": "movie",
+      "name": "Pallaburusu",
+      "poster": "https://images.justwatch.com/poster/348435123/s718/pallaburusu.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 7.4/10 | Mom Fit: 8.0/10\n🔊 Telugu • Kannada Audio Available | 📺 Prime Video\n💬 A grounded and heartwarming rural comedy about a petty family dispute that spirals into court. Reddit audiences appreciate its rooted humor and relatable family dynamics.\n\nAn aged father in rural Telangana takes his son to court after the son refuses to buy him a toothbrush recommended by a doctor. The dispute escalates, dividing the family and their properties.",
+      "background": "https://live.metahub.space/background/medium/tt43685971/img",
+      "runtime": "145 min"
+    },
+    {
       "id": "tt37971394",
       "type": "movie",
       "name": "Blast",
@@ -483,6 +536,41 @@
       ],
       "description": "★ Reddit: 7.6/10 | Mom Fit: 7.7/10\n🔊 Hindi Audio | 📺 Netflix\n💬 r/bollywood appreciates this grounded, no-nonsense Netflix investigative thriller about fearless journalists tackling a sand-mining syndicate.\n\nA young reporter and her reluctant cameraman chase a story, only to get entangled in an illegal sand-mining racket run by a ruthless syndicate.",
       "runtime": "116 min"
+    },
+    {
+      "id": "tt49855692",
+      "type": "movie",
+      "name": "John Doe",
+      "poster": "https://images.justwatch.com/poster/359136330/s718/john-doe.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.9",
+      "genres": [
+        "Tamil-Dub",
+        "Action & Adventure",
+        "Crime",
+        "Horror",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.7/10 | Mom Fit: 7.6/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 Reddit praises it as an edge-of-the-seat investigative thriller with Por Thozhil vibes, great atmosphere, and strong twists.\n\nA police officer investigates a young boy's disappearance and uncovers a serial murder case involving 17 other missing children in a Tamil Nadu town.",
+      "runtime": "149 min"
+    },
+    {
+      "id": "tt36201830",
+      "type": "movie",
+      "name": "System",
+      "poster": "https://images.justwatch.com/poster/345718885/s718/system.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.0",
+      "genres": [
+        "Hindi",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.2/10 | Mom Fit: 8.0/10\n🔊 Hindi Audio | 📺 Prime Video\n💬 Reddit enjoyed the gripping courtroom mystery and standout performances by Jyothika and Sonakshi, despite minor pacing and lighting complaints.\n\nWhen Neha Rajvansh, a privileged public prosecutor, meets Sarika Rawat, a courtroom stenographer from a humble background, their lives are thrown into upheaval where power defines truth, blurring the system and raising a question of what justice truly means to them.",
+      "background": "https://images.metahub.space/background/medium/tt36201830/img",
+      "runtime": "124 min"
     },
     {
       "id": "tt35723557",
@@ -563,11 +651,47 @@
       "genres": [
         "Telugu",
         "Drama",
+        "Fantasy",
         "Horror",
         "Mystery & Thriller"
       ],
       "description": "★ Reddit: 7.8/10 | Mom Fit: 7.3/10\n🔊 Telugu • Kannada Audio Available | 📺 Netflix\n💬 r/tollywood praises Venkatesh Maha & Satyadev's ambitious aristocratic mystery for clever writing and a jaw-dropping final 30-minute reveal.\n\nSet against the backdrop of a fading aristocracy, Made in Telugu, for the world. Remember: Doubt is a Demon.",
       "runtime": "145 min"
+    },
+    {
+      "id": "tt36118360",
+      "type": "movie",
+      "name": "Tu Yaa Main",
+      "poster": "https://images.justwatch.com/poster/340952724/s718/tu-yaa-main.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.1",
+      "genres": [
+        "Hindi",
+        "Action & Adventure",
+        "Drama",
+        "Horror",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.6/10 | Mom Fit: 7.4/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Reddit found this creature-survival flick surprisingly fun and nail-biting, praising its brisk blend of quirky humor, tense crocodile action, and Adarsh Gourav's acting.\n\nTwo content creators' adventure becomes a deadly game of survival, forcing them to navigate both nature's dangers and their own rivalry.",
+      "runtime": "143 min"
+    },
+    {
+      "id": "tt38907386",
+      "type": "movie",
+      "name": "Jetlee",
+      "poster": "https://images.justwatch.com/poster/344692798/s718/jetlee.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.4",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Comedy",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.3/10 | Mom Fit: 7.6/10\n🔊 Telugu • Kannada Audio Available | 📺 JioHotstar\n💬 Reddit loved this quirky, fast-paced flight comedy powered by Satya's brilliant comedic timing and wacky situations.\n\nAn attendant on a flight from Dubai to Kochi gets caught up in a dangerous situation.",
+      "runtime": "132 min"
     },
     {
       "id": "tt36628923",
@@ -620,20 +744,22 @@
       "runtime": "161 min"
     },
     {
-      "id": "tt33737583",
+      "id": "tt39008326",
       "type": "movie",
-      "name": "Euphoria",
-      "poster": "https://images.justwatch.com/poster/337806627/s718/euphoria-2025.jpg",
+      "name": "Border 2",
+      "poster": "https://images.justwatch.com/poster/343729793/s718/border-2.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "7.3",
+      "imdbRating": "5.8",
       "genres": [
-        "Telugu",
-        "Drama"
+        "Hindi",
+        "Action & Adventure",
+        "Drama",
+        "History",
+        "War & Military"
       ],
-      "description": "★ Reddit: 7.4/10 | Mom Fit: 7.4/10\n🔊 Telugu • Kannada Audio Available | 📺 JioHotstar\n💬 Discussed on r/tollywood (1 thread): positive audience buzz.\n\nIn a time of rising youth crime and fading values, society confronts hard questions about raising children and seeking justice, as a new generation struggles with the costs of ambition and moral choices.",
-      "background": "https://live.metahub.space/background/medium/tt33737583/img",
-      "runtime": "150 min"
+      "description": "★ Reddit: 7.3/10 | Mom Fit: 7.5/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Redditors found it far better than its trailers, appreciating the emotional family drama, Diljit's humor, and Sunny Deol's mass appeal.\n\nYoung Indian fighters prepared to protect their homeland from a greater threat during the 1971 Indo-Pak war.",
+      "runtime": "200 min"
     },
     {
       "id": "tt37645628",
@@ -660,7 +786,7 @@
       "poster": "https://images.justwatch.com/poster/354913809/s718/rakkasapuradhol.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "6.8",
+      "imdbRating": "6.7",
       "genres": [
         "Kannada",
         "Drama",
@@ -668,23 +794,6 @@
       ],
       "description": "★ Reddit: 7.1/10 | Mom Fit: 7.5/10\n🔊 Kannada Original | 📺 Prime Video\n💬 r/ChitraLoka calls Raj B Shetty's compact village thriller a refreshing, engaging mystery watch with solid BGM and zero hero-glazing.\n\nInspector Shiva an alcoholic officer struggling with schizophrenia, is transferred to Rakkasapura, a seemingly quiet village with a low crime rate. Soon The village’s peace is shattered by a series of gruesome murders. Young women are found dead, dressed in bridal finery with their faces charred beyond recognition. Witness as a troubled cop in rural India confronts his own demons while pursuing a complex case that tests his moral boundaries and beliefs.",
       "runtime": "127 min"
-    },
-    {
-      "id": "tt38907386",
-      "type": "movie",
-      "name": "Jetlee",
-      "poster": "https://images.justwatch.com/poster/344692798/s718/jetlee.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "5.4",
-      "genres": [
-        "Telugu",
-        "Action & Adventure",
-        "Comedy",
-        "Mystery & Thriller"
-      ],
-      "description": "★ Reddit: 7.3/10 | Mom Fit: 7.3/10\n🔊 Telugu • Kannada Audio Available | 📺 JioHotstar\n💬 Discussed on r/tollywood (1 thread): positive audience buzz.\n\nAn attendant on a flight from Dubai to Kochi gets caught up in a dangerous situation.",
-      "runtime": "132 min"
     },
     {
       "id": "tt30176955",
@@ -702,6 +811,22 @@
       ],
       "description": "★ Reddit: 7.2/10 | Mom Fit: 7.2/10\n🔊 Hindi Audio | 📺 Netflix\n💬 r/bollywood appreciates the strong performances and cathartic poetic-justice payoff in this engaging Netflix crime mystery.\n\nA police officer's pursuit of truth in a shocking prison crime intertwines with the lives of a widowed prison guard and a soon to be released inmate, unravelling a web of morality and redemption.",
       "runtime": "131 min"
+    },
+    {
+      "id": "tt39444607",
+      "type": "movie",
+      "name": "Second Case of Seetharam",
+      "poster": "https://images.justwatch.com/poster/342023493/s718/second-case-of-seetharam.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "genres": [
+        "Kannada",
+        "Crime",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 6.8/10 | Mom Fit: 7.2/10\n🔊 Kannada Original | 📺 Lionsgate Play, Prime Video\n💬 ChitraLoka found it an engaging serial-killer whodunit with great twists and sound effects that keep you guessing.\n\nInspector Seetharam, hoping to reunite with his estranged sister after years apart, must track down a brutal, psychotic serial killer terrorising the town of Anegadde.",
+      "runtime": "120 min"
     },
     {
       "id": "tt35254624",
@@ -1228,7 +1353,7 @@
         "Sport"
       ],
       "description": "★ Reddit: 8.4/10 | Mom Fit: 8.0/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 r/kollywood calls Mari Selvaraj's kabaddi drama on Netflix a brilliant, mature sports entertainer anchored by Pasupathy's towering father role.\n\nA young man fights to overcome violence plaguing his village and succeed as a professional kabaddi player.",
-      "runtime": "166 min"
+      "runtime": "169 min"
     },
     {
       "id": "tt32080876",
@@ -1364,6 +1489,23 @@
       "runtime": "140 min"
     },
     {
+      "id": "tt36408254",
+      "type": "movie",
+      "name": "Gangers",
+      "poster": "https://images.justwatch.com/poster/331175723/s718/gangers.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "5.7",
+      "genres": [
+        "Tamil-Dub",
+        "Action & Adventure",
+        "Comedy",
+        "Crime"
+      ],
+      "description": "★ Reddit: 7.5/10 | Mom Fit: 8.2/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Prime Video\n💬 Reddit warmly praises this Sundar C and Vadivelu caper as a fun, no-frills family entertainer with a riotous second half.\n\nAn undercover cop teams up with a crooked PT Master to loot 100 crore from a corrupt politician.",
+      "runtime": "158 min"
+    },
+    {
       "id": "tt30858568",
       "type": "movie",
       "name": "Mirai",
@@ -1482,7 +1624,7 @@
         "Romance"
       ],
       "description": "★ Reddit: 7.7/10 | Mom Fit: 7.8/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 r/kollywood enjoys Pradeep Ranganathan & Mamitha Baiju's brisk, energetic commercial rom-com on Netflix that keeps the laughs and heart flowing.\n\nChildhood friends Agan and Kural are inseparable. When Kural encounters romantic troubles, Agan must balance his hidden feelings for her with his desire to ensure her happiness.",
-      "runtime": "140 min"
+      "runtime": "136 min"
     },
     {
       "id": "tt18926098",
@@ -1577,7 +1719,7 @@
       "poster": "https://images.justwatch.com/poster/338523494/s718/baramulla.jpg",
       "posterShape": "poster",
       "releaseInfo": "2025",
-      "imdbRating": "7.0",
+      "imdbRating": "6.9",
       "genres": [
         "Hindi",
         "Crime",
@@ -1586,6 +1728,23 @@
       ],
       "description": "★ Reddit: 7.6/10 | Mom Fit: 7.6/10\n🔊 Hindi Audio | 📺 Netflix\n💬 r/bollywood praises Manav Kaul's haunting Kashmir mystery on Netflix for weaving supernatural suspense into a deeply emotional climax.\n\nA police officer investigating missing children cases discovers disturbing truths while supernatural occurrences threaten his family and Baramulla's tranquility.",
       "runtime": "120 min"
+    },
+    {
+      "id": "tt35714800",
+      "type": "movie",
+      "name": "Badmashulu",
+      "poster": "https://images.justwatch.com/poster/331563999/s718/badmashulu.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.0",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 7.1/10 | Mom Fit: 8.0/10\n🔊 Telugu Audio | 📺 Prime Video\n💬 Muralidhar Goud shines in this breezy rural Telangana comedy about mischievous elders causing village chaos. Clean, lighthearted, and a great fit for Mom.\n\nTwo mischievous middle-aged friends regularly stir up trouble in their village, causing chaos. A police constable tries to keep their antics under control.",
+      "background": "https://live.metahub.space/background/medium/tt35714800/img",
+      "runtime": "118 min"
     },
     {
       "id": "tt33334230",
@@ -1605,6 +1764,24 @@
       "description": "★ Reddit: 7.4/10 | Mom Fit: 7.6/10\n🔊 Hindi Audio | 📺 Prime Video\n💬 r/bollywood appreciates Farhan Akhtar's crisp, respectful 1962 Rezang La war drama with strong second-half action and moving camaraderie.\n\nValiant Indian soldiers fight against Chinese troops during the 1962 Sino-Indian War, preventing a potential occupation of Ladakh region in the Battle of Rezang La.",
       "background": "https://m.media-amazon.com/images/M/MV5BZGQ5MTM2NjUtZTliZC00ODAyLTg0OGQtNjc3NmZiMTY2N2I0XkEyXkFqcGc@._V1_.jpg",
       "runtime": "137 min"
+    },
+    {
+      "id": "tt35076553",
+      "type": "movie",
+      "name": "Inspector Zende",
+      "poster": "https://images.justwatch.com/poster/335062957/s718/inspector-zende.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "5.8",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Crime",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.1/10 | Mom Fit: 7.5/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Reddit found it an enjoyable, lighthearted crime-comedy spoof elevated by Manoj Bajpayee and Bhau Kadam's comic timing, making for a breezy weekend watch.\n\nWhen serial killer Carl Bhojraj escapes prison and resurfaces in Mumbai, the determined Inspector Zende steps up to nab the cunning fugitive once more.",
+      "runtime": "112 min"
     },
     {
       "id": "tt26758372",
@@ -2093,6 +2270,22 @@
       ],
       "description": "★ Reddit: 7.9/10 | Mom Fit: 8.9/10\n🔊 Kannada Original | 📺 AP International South Cinema, Prime Video\n💬 Prabhu Mundkur & Roshni Prakash shine in this charming, inventive Kannada feel-good romance where a vintage radio bridges generations.\n\nOrdinary guy David's life takes an extraordinary turn after interacting with his late grandfather's peculiar radio.",
       "runtime": "136 min"
+    },
+    {
+      "id": "tt33242118",
+      "type": "movie",
+      "name": "Stree 2: Sarkate Ka Aatank",
+      "poster": "https://images.justwatch.com/poster/321157289/s718/stree-2.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "6.9",
+      "genres": [
+        "Hindi",
+        "Comedy",
+        "Horror"
+      ],
+      "description": "★ Reddit: 7.8/10 | Mom Fit: 8.9/10\n🔊 Hindi Audio | 📺 Prime Video\n💬 A certified laugh riot on Reddit with terrific comic timing from Rajkummar Rao and Pankaj Tripathi, delivering clean spooky entertainment.\n\nA village celebrating victory over one ghost faces a headless predator abducting women who defy its traditions, while Vicky must reunite his friends and find a way to fight back before Chanderi falls under a new supernatural reign.",
+      "runtime": "147 min"
     },
     {
       "id": "tt32843331",
@@ -2587,22 +2780,6 @@
       "runtime": "140 min"
     },
     {
-      "id": "tt33242118",
-      "type": "movie",
-      "name": "Stree 2: Sarkate Ka Aatank",
-      "poster": "https://images.justwatch.com/poster/321157289/s718/stree-2.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "6.9",
-      "genres": [
-        "Hindi",
-        "Comedy",
-        "Horror"
-      ],
-      "description": "★ Reddit: 7.3/10 | Mom Fit: 7.3/10\n🔊 Hindi Audio | 📺 Prime Video\n💬 Discussed on r/bollywood (1 thread): positive audience buzz.\n\nA village celebrating victory over one ghost faces a headless predator abducting women who defy its traditions, while Vicky must reunite his friends and find a way to fight back before Chanderi falls under a new supernatural reign.",
-      "runtime": "147 min"
-    },
-    {
       "id": "tt16539454",
       "type": "movie",
       "name": "Pushpa: The Rule - Part 2",
@@ -2617,7 +2794,7 @@
         "Drama",
         "Mystery & Thriller"
       ],
-      "description": "★ Reddit: 7.0/10 | Mom Fit: 7.0/10\n🔊 Telugu • Kannada Audio Available | 📺 Netflix\n💬 Discussed on r/tollywood (1 thread): positive audience buzz.\n\nAs his smuggling empire grows, a brazen Pushpa longs for power and respect on his vengeful journey, while facing old rivals and new.",
+      "description": "★ Reddit: 7.6/10 | Mom Fit: 7.0/10\n🔊 Telugu • Kannada Audio Available | 📺 Netflix\n💬 Reddit found it a roaring commercial entertainer powered by Allu Arjun's commanding swagger and the standout Jaathara sequence.\n\nAs his smuggling empire grows, a brazen Pushpa longs for power and respect on his vengeful journey, while facing old rivals and new.",
       "runtime": "201 min"
     }
   ]
