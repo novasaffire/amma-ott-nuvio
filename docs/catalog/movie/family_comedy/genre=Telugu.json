@@ -94,7 +94,7 @@
       "poster": "https://images.justwatch.com/poster/356465901/s718/summer-holidays.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "8.9",
+      "imdbRating": "8.6",
       "genres": [
         "Telugu",
         "Comedy",
@@ -303,7 +303,7 @@
         "Kids & Family",
         "Romance"
       ],
-      "description": "★ Reddit: 8.6/10 | Mom Fit: 9.5/10\n🔊 Telugu • Kannada Audio Available | 📺 Netflix\n💬 r/tollywood adores Nani & Mrunal Thakur's deeply moving father-daughter romance on Netflix—top-class performances, soulful music, and pure heart.\n\nSix-year-old Mahi, a spirited child with cystic fibrosis, shares a deep yet complex bond with her father, Viraj, a dedicated single parent and successful fashion photographer. Her curiosity about her absent mother leads to a journey of discovery when she runs away with her loyal dog, Pluto. A chance encounter with a kind woman named Yashna sparks unexpected revelations, intertwining their lives in ways they never anticipated. Set against a backdrop of love, sacrifice, and redemption, Mahi’s story is a heartfelt exploration of family, resilience, and the enduring power of connection.",
+      "description": "★ Reddit: 8.6/10 | Mom Fit: 9.5/10\n🔊 Telugu • Kannada Audio Available | 📺 Netflix\n💬 r/tollywood adores Nani & Mrunal Thakur's deeply moving father-daughter romance on Netflix—top-class performances, soulful music, and pure heart.\n\nA devoted single father's quiet life with his young daughter unravels when she befriends a stranger—forcing him to confront buried memories of her missing mother.",
       "runtime": "155 min"
     },
     {
@@ -718,6 +718,24 @@
       "runtime": "142 min"
     },
     {
+      "id": "tt5039054",
+      "type": "movie",
+      "name": "Oopiri",
+      "poster": "https://images.justwatch.com/poster/266157073/s718/oopiri.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.0",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama",
+        "Kids & Family",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.3/10 | Mom Fit: 9.2/10\n🔊 Telugu Audio | 📺 ManoramaMAX, Sun NXT, Vi Movies & TV\n💬 A deeply heartwarming adaptation of The Intouchables. Nagarjuna and Karthi share stellar chemistry that makes it an absolute delight for family viewing.\n\nImpressed by his carefree attitude, quadriplegic multi-billionaire Vikram hires a convict out on parole as his caretaker. What follows is a string of life lessons they learn from each other.",
+      "runtime": "158 min"
+    },
+    {
       "id": "tt11306376",
       "type": "movie",
       "name": "Jathi Ratnalu",
@@ -750,13 +768,29 @@
       "runtime": "135 min"
     },
     {
+      "id": "tt37501891",
+      "type": "movie",
+      "name": "ENE Repeat",
+      "poster": "https://images.justwatch.com/poster/357201929/s718/ene-repeat.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 7.6/10 | Mom Fit: 7.2/10\n🔊 Telugu • Kannada Audio Available | 📺 Netflix\n💬 Reddit cheered this as a hilarious, worthy sequel packed with laugh-out-loud buddy banter, great character chemistry, and entertaining chaos, even if a few found the plot thin.\n\nVivek and his friends reunite years after their Goa misadventure for a new journey. As they navigate life challenges, impulsive plans, and unexpected escapades, chaos ensues once again.",
+      "runtime": "155 min"
+    },
+    {
       "id": "tt37645628",
       "type": "movie",
       "name": "Garividi Lakshmi",
       "poster": "https://images.justwatch.com/poster/358231360/s718/garividi-lakshmi.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "8.0",
+      "imdbRating": "7.9",
       "genres": [
         "Telugu",
         "Drama",
@@ -935,40 +969,6 @@
       ],
       "description": "★ Reddit: 8.2/10 | Mom Fit: 8.7/10\n🔊 Telugu Audio | 📺 Netflix\n💬 Nani & Sai Pallavi shine in this sweeping, emotionally rich Kolkata reincarnation drama on Netflix.\n\nA young filmmaker is in a soup right when he’s about to find his footing in the film industry. When he sets out to find an answer, turns out it’s in the past.",
       "runtime": "157 min"
-    },
-    {
-      "id": "tt9851854",
-      "type": "movie",
-      "name": "Major",
-      "poster": "https://images.justwatch.com/poster/242799060/s718/major.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "8.1",
-      "genres": [
-        "Telugu",
-        "Action & Adventure",
-        "Drama",
-        "History",
-        "Mystery & Thriller"
-      ],
-      "description": "★ Reddit: 8.1/10 | Mom Fit: 8.6/10\n🔊 Telugu Audio | 📺 Netflix\n💬 Praised on Reddit as a sincere, emotionally moving tribute to Major Sandeep Unnikrishnan, balancing family warmth with a gripping 26/11 rescue climax.\n\nThis biopic follows the life of Indian Army officer Major Sandeep Unnikrishnan, from his childhood to his heroic actions during the 2008 Mumbai attacks.",
-      "runtime": "149 min"
-    },
-    {
-      "id": "tt13249198",
-      "type": "movie",
-      "name": "Raja Raja Chora",
-      "poster": "https://images.justwatch.com/poster/321373153/s718/raja-raja-chora.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2021",
-      "imdbRating": "7.5",
-      "genres": [
-        "Telugu",
-        "Comedy"
-      ],
-      "description": "★ Reddit: 8.1/10 | Mom Fit: 8.5/10\n🔊 Telugu Audio | 📺 JioHotstar, ZEE5\n💬 Sree Vishnu shines as a witty part-time thief in this charming, heartfelt Telugu comedy-drama with a satisfying moral arc.\n\nBhaskar, a Xerox shop helper and a part time burglar, whose greed for better settlement, he resorts to very risky and quick that lead him into trouble. To be with a software engineer he pretends to be a software engineer. One thing leads to another which becomes a cat-mouse chase.",
-      "background": "https://images.metahub.space/background/medium/tt13249198/img",
-      "runtime": "145 min"
     }
   ]
 }

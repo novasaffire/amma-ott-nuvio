@@ -60,7 +60,7 @@
       "poster": "https://images.justwatch.com/poster/356465901/s718/summer-holidays.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "8.9",
+      "imdbRating": "8.6",
       "genres": [
         "Telugu",
         "Comedy",
@@ -161,13 +161,29 @@
       "runtime": "132 min"
     },
     {
+      "id": "tt37501891",
+      "type": "movie",
+      "name": "ENE Repeat",
+      "poster": "https://images.justwatch.com/poster/357201929/s718/ene-repeat.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "genres": [
+        "Telugu",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 7.6/10 | Mom Fit: 7.2/10\n🔊 Telugu • Kannada Audio Available | 📺 Netflix\n💬 Reddit cheered this as a hilarious, worthy sequel packed with laugh-out-loud buddy banter, great character chemistry, and entertaining chaos, even if a few found the plot thin.\n\nVivek and his friends reunite years after their Goa misadventure for a new journey. As they navigate life challenges, impulsive plans, and unexpected escapades, chaos ensues once again.",
+      "runtime": "155 min"
+    },
+    {
       "id": "tt37645628",
       "type": "movie",
       "name": "Garividi Lakshmi",
       "poster": "https://images.justwatch.com/poster/358231360/s718/garividi-lakshmi.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "8.0",
+      "imdbRating": "7.9",
       "genres": [
         "Telugu",
         "Drama",
@@ -634,6 +650,39 @@
       ],
       "description": "★ Reddit: 7.9/10 | Mom Fit: 8.1/10\n🔊 Telugu Audio | 📺 JioHotstar, Prime Video\n💬 r/tollywood praises Satyadev, Dhananjaya & Satya in this crisp, cleverly plotted banking scam thriller with seamless setups and payoffs.\n\nSurya is a street-smart bank employee, in a bid to protect his loved one, gets entangled in a complex multi-crore scam. He must do whatever it takes to prove his innocence.",
       "runtime": "164 min"
+    },
+    {
+      "id": "tt32292009",
+      "type": "movie",
+      "name": "Laggam",
+      "poster": "https://images.justwatch.com/poster/321781382/s718/laggam.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.5",
+      "genres": [
+        "Telugu",
+        "Drama",
+        "Kids & Family"
+      ],
+      "description": "★ Reddit: 7.1/10 | Mom Fit: 8.3/10\n🔊 Telugu • Kannada Audio Available | 📺 Prime Video, aha\n💬 A wholesome, traditional Telugu family drama centered on wedding customs and emotional bonds, perfect for family viewing.\n\nA family who passes through various harsh situations in life. Every situation tests their bonding but the family tries to overcome every situation.",
+      "background": "https://live.metahub.space/background/medium/tt32292009/img",
+      "runtime": "130 min"
+    },
+    {
+      "id": "tt31100572",
+      "type": "movie",
+      "name": "Utsavam",
+      "poster": "https://images.justwatch.com/poster/320317751/s718/utsavam.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.6",
+      "genres": [
+        "Telugu",
+        "Drama"
+      ],
+      "description": "★ Reddit: 7.2/10 | Mom Fit: 8.0/10\n🔊 Telugu Audio | 📺 Prime Video, Sun NXT\n💬 A well-meaning, emotional tribute to stage drama backed by stalwarts Prakash Raj and Rajendra Prasad that hits home.\n\nFollows the story of Krishna, a passionate individual determined to revive the age-old tradition of theater plays in modern times.",
+      "background": "https://live.metahub.space/background/medium/tt31100572/img",
+      "runtime": "140 min"
     },
     {
       "id": "tt29041237",

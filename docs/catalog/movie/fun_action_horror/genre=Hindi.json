@@ -19,6 +19,24 @@
       "runtime": "130 min"
     },
     {
+      "id": "tt27988879",
+      "type": "movie",
+      "name": "Ramayana: Rise of a Legend",
+      "poster": "https://images.justwatch.com/poster/357176145/s718/ramayana.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "genres": [
+        "Hindi",
+        "Action & Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "description": "★ Reddit: 8.3/10 | Mom Fit: 8.8/10\n🔊 Hindi • Kannada Audio Available | 📺 JioHotstar\n💬 Viewers praised the breathtaking VFX, grand scale, and Yash's commanding presence as Ravana, making it a thrilling and reverent mythological spectacle for family viewing.\n\nAn ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+      "background": "https://images.metahub.space/background/medium/tt27988879/img",
+      "runtime": "195 min"
+    },
+    {
       "id": "tt2631186",
       "type": "movie",
       "name": "Bāhubali: The Beginning",
@@ -332,7 +350,7 @@
       ],
       "description": "★ Reddit: 7.7/10 | Mom Fit: 8.0/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Shah Rukh Khan & Atlee serve up a high-energy commercial spectacle on Netflix with Anirudh's thunderous music, humor, and social heart.\n\nAn emotional journey of a prison warden, driven by a personal vendetta while keeping up to a promise made years ago, recruits inmates to commit outrageous crimes that shed light on corruption and injustice, in an attempt to get even with his past,  and that leads him to an unexpected reunion.",
       "background": "https://images.metahub.space/background/medium/tt15354916/img",
-      "runtime": "170 min"
+      "runtime": "169 min"
     }
   ]
 }

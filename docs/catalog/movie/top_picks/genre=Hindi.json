@@ -46,10 +46,11 @@
       "genres": [
         "Hindi",
         "Comedy",
-        "Drama"
+        "Drama",
+        "Music & Musical"
       ],
       "description": "★ Reddit: 9.0/10 | Mom Fit: 9.8/10\n🔊 Hindi Audio | 📺 Netflix\n💬 One of Indian cinema's most heartwarming masterpieces—a pure-hearted devotee risks everything to reunite a mute little girl with her family.\n\nA young mute girl from Pakistan loses herself in India with no way to head back. A devoted man with a magnanimous spirit undertakes the task to get her back to her motherland and unite her with her family.",
-      "runtime": "154 min"
+      "runtime": "159 min"
     },
     {
       "id": "tt0242519",
@@ -70,36 +71,20 @@
       "runtime": "156 min"
     },
     {
-      "id": "tt2631186",
+      "id": "tt0374887",
       "type": "movie",
-      "name": "Bāhubali: The Beginning",
-      "poster": "https://images.justwatch.com/poster/37674527/s718/baahubali-the-beginning.jpg",
+      "name": "Munna Bhai M.B.B.S.",
+      "poster": "https://images.justwatch.com/poster/283429619/s718/munna-bhai-m-b-b-s.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "8.0",
-      "genres": [
-        "Hindi",
-        "Action & Adventure",
-        "Drama"
-      ],
-      "description": "★ Reddit: 9.0/10 | Mom Fit: 9.4/10\n🔊 Hindi Audio | 📺 JioHotstar, Netflix, SonyLIV\n💬 S. S. Rajamouli's awe-inspiring mythological kingdom epic—unforgettable visuals, towering drama, and pure big-screen magic at home.\n\nThe young Shivudu is left as a foundling in a small village by his mother. By the time he’s grown up, it has become apparent that he possesses exceptional gifts. He meets the beautiful warrior princess Avanthika and learns that her queen has been held captive for the last 25 years. Shividu sets off to rescue her, discovering his own origins in the process.",
-      "runtime": "158 min"
-    },
-    {
-      "id": "tt3322420",
-      "type": "movie",
-      "name": "Queen",
-      "poster": "https://images.justwatch.com/poster/312771458/s718/queen.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2014",
-      "imdbRating": "8.1",
+      "releaseInfo": "2003",
+      "imdbRating": "8.2",
       "genres": [
         "Hindi",
         "Comedy",
         "Drama"
       ],
-      "description": "★ Reddit: 8.9/10 | Mom Fit: 9.5/10\n🔊 Hindi Audio | 📺 Prime Video, Vi Movies & TV\n💬 Kangana Ranaut's joyous solo honeymoon adventure in Paris & Amsterdam—funny, empowering, and endlessly uplifting.\n\nRani, a 24-year-old homely girl, decides to go on her honeymoon alone when her fiancé calls off the wedding. Traveling around Europe, she finds joy, makes friends, and gains new-found independence.",
-      "runtime": "146 min"
+      "description": "★ Reddit: 9.1/10 | Mom Fit: 9.7/10\n🔊 Hindi Audio | 📺 ZEE5\n💬 Sanjay Dutt & Arshad Warsi's timeless Rajkumar Hirani comedy classic—endless laughs, golden heart, and pure living-room joy.\n\nA gangster sets out to fulfill his father's dream of becoming a doctor.",
+      "runtime": "155 min"
     }
   ]
 }

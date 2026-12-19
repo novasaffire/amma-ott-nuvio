@@ -93,10 +93,10 @@
       "id": "tt28773062",
       "type": "movie",
       "name": "Prahaar: The Untold Story of Ujjwal Nikam",
-      "poster": "https://images.justwatch.com/poster/359158404/s718/prahaar.jpg",
+      "poster": "https://images.justwatch.com/poster/359474022/s718/prahaar.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "8.3",
+      "imdbRating": "7.8",
       "genres": [
         "Hindi",
         "Crime",
@@ -123,6 +123,23 @@
       "description": "★ Reddit: 8.7/10 | Mom Fit: 8.5/10\n🔊 Malayalam • Kannada Audio Confirmed | 📺 JioHotstar\n💬 r/MalayalamMovies crowns Basil Joseph's crisp wedding-gold thriller one of 2025's best—superb acting, rising tension, and sharp writing.\n\nGold dealer Ajesh lends precious sovereigns for a village wedding, but finds himself in danger when the bride's criminal husband schemes to keep the gold and silence him forever.",
       "background": "https://images.metahub.space/background/medium/tt30089457/img",
       "runtime": "125 min"
+    },
+    {
+      "id": "tt31806773",
+      "type": "movie",
+      "name": "Udta Teer",
+      "poster": "https://images.justwatch.com/poster/356424375/s718/udta-teer-2026.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "genres": [
+        "Hindi",
+        "Action & Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "★ Reddit: 7.9/10 | Mom Fit: 8.3/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Reddit loved this refreshing spy-comedy for its sharp comedic timing, surprise twists, and Rahul Bose's hilarious turn, making it an easy, fun watch for the family.\n\nAn amnesiac Pakistani spy wakes up believing he is a patriotic Indian counter-terrorism officer.",
+      "runtime": "137 min"
     },
     {
       "id": "tt32284154",
@@ -209,6 +226,22 @@
       ],
       "description": "★ Reddit: 8.4/10 | Mom Fit: 8.4/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 r/kollywood calls Fahadh Faasil & Vadivelu's road-trip mystery a sleeper hit packed with smart twists, heart, and standout Yuvan BGM.\n\nA petty thief embarks on a road trip with an elderly man suffering from memory loss under deceptive pretenses. As they journey across Tamil Nadu, the promise of an easy con unravels into a quietly shifting connection, with both men hiding secrets of their own.",
       "runtime": "152 min"
+    },
+    {
+      "id": "tt33245951",
+      "type": "movie",
+      "name": "Interrogation",
+      "poster": "https://images.justwatch.com/poster/320323745/s718/interrogation-2025.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.8",
+      "genres": [
+        "Hindi",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 8.4/10 | Mom Fit: 8.4/10\n🔊 Hindi Audio | 📺 ZEE5\n💬 Discussed on r/bollywood (2 threads): positive audience buzz.\n\nRetired judge found dead, police interrogate 4 associates who met him that fateful day. Unimaginable twists unfold in this gripping tale.",
+      "background": "https://live.metahub.space/background/medium/tt33245951/img",
+      "runtime": "122 min"
     },
     {
       "id": "tt26458038",
@@ -488,7 +521,7 @@
       "poster": "https://images.justwatch.com/poster/359136330/s718/john-doe.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "7.9",
+      "imdbRating": "7.0",
       "genres": [
         "Tamil-Dub",
         "Action & Adventure",
@@ -515,6 +548,40 @@
       "description": "★ Reddit: 7.2/10 | Mom Fit: 8.0/10\n🔊 Hindi Audio | 📺 Prime Video\n💬 Reddit enjoyed the gripping courtroom mystery and standout performances by Jyothika and Sonakshi, despite minor pacing and lighting complaints.\n\nWhen Neha Rajvansh, a privileged public prosecutor, meets Sarika Rawat, a courtroom stenographer from a humble background, their lives are thrown into upheaval where power defines truth, blurring the system and raising a question of what justice truly means to them.",
       "background": "https://images.metahub.space/background/medium/tt36201830/img",
       "runtime": "124 min"
+    },
+    {
+      "id": "tt38354266",
+      "type": "movie",
+      "name": "Chor Nikal Ke Bhaga 2",
+      "poster": "https://images.justwatch.com/poster/357758301/s718/chor-nikal-ke-bhaga-2.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "genres": [
+        "Hindi",
+        "Action & Adventure",
+        "Crime",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.2/10 | Mom Fit: 8.0/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Reddit viewers are excited for this sequel following the hit first film, praising Yami Gautam's engaging performance and clever cruise heist thrills.\n\nCornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
+      "runtime": "112 min"
+    },
+    {
+      "id": "tt30521753",
+      "type": "movie",
+      "name": "Shesha 2016",
+      "poster": "https://images.justwatch.com/poster/345672941/s718/shesha-2016-2026.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "genres": [
+        "Kannada",
+        "Crime",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.2/10 | Mom Fit: 8.0/10\n🔊 Kannada Original | 📺 Prime Video, Sun NXT\n💬 A gripping, fast-paced police station thriller with strong suspense and a cat-and-mouse game that thriller-loving moms will thoroughly enjoy.\n\nShesha 2016 is a gripping crime thriller set over one chaotic night at a remote police station on the Karnataka-Kerala border. When an abusive officer is brutally murdered, a lone female cop gets trapped in a deadly cat-and-mouse game with a cryptic caller. It’s a gritty, fast-paced watch filled with intense suspense and dark secrets.",
+      "runtime": "122 min"
     },
     {
       "id": "tt9430780",
@@ -908,6 +975,24 @@
       ],
       "description": "★ Reddit: 7.5/10 | Mom Fit: 8.1/10\n🔊 Hindi Audio | 📺 Netflix\n💬 John Abraham delivers a poised, jingoism-free performance in this tense true-story Netflix rescue thriller about bringing an Indian woman home safely.\n\nFollows an Indian diplomat who tries to repatriate an Indian girl from Pakistan, where she was presumably forced and deceived into marrying against her will.",
       "runtime": "130 min"
+    },
+    {
+      "id": "tt37544992",
+      "type": "movie",
+      "name": "Baby Do Die Do",
+      "poster": "https://images.justwatch.com/poster/346827389/s718/baby-do-die-do.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.9",
+      "genres": [
+        "Hindi",
+        "Action & Adventure",
+        "Comedy",
+        "Crime",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.2/10 | Mom Fit: 7.5/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Reddit praised its quirky dark humor, witty dialogue, and engaging neo-noir tone. A fun, light crime thriller.\n\nA deaf and mute serial killer in Mumbai can only hear her dead sister's voice as she commits murders for mysterious reasons.",
+      "runtime": "125 min"
     },
     {
       "id": "tt33294533",
@@ -1586,7 +1671,7 @@
         "Crime",
         "Drama"
       ],
-      "description": "★ Reddit: 7.8/10 | Mom Fit: 7.9/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Amazon MX Player, Amazon Prime Video Free, Prime Video\n💬 r/kollywood enjoys Rajinikanth & Fahadh Faasil's racy investigative thriller—FaFa brings great humor while Anirudh's score keeps tension high.\n\nRuthless criminal activity is met with force from a maverick police officer with a disregard for the rules as he confronts an outbreak of lawlessness.",
+      "description": "★ Reddit: 7.8/10 | Mom Fit: 7.9/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Amazon MX Player, Amazon Prime Video Free, MX Player\n💬 r/kollywood enjoys Rajinikanth & Fahadh Faasil's racy investigative thriller—FaFa brings great humor while Anirudh's score keeps tension high.\n\nRuthless criminal activity is met with force from a maverick police officer with a disregard for the rules as he confronts an outbreak of lawlessness.",
       "background": "https://images.metahub.space/background/medium/tt26936666/img",
       "runtime": "163 min"
     },
@@ -1815,6 +1900,24 @@
       "runtime": "117 min"
     },
     {
+      "id": "tt6826438",
+      "type": "movie",
+      "name": "Parmanu: The Story of Pokhran",
+      "poster": "https://images.justwatch.com/poster/63956404/s718/parmanu-the-story-of-pokhran.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "7.6",
+      "genres": [
+        "Hindi",
+        "Drama",
+        "History",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.7/10 | Mom Fit: 8.5/10\n🔊 Hindi Audio | 📺 ZEE5\n💬 Reddit praises this well-paced, gripping historical espionage thriller that keeps you on edge without jingoistic melodrama.\n\nA look at India's second confidential nuclear test series at Pokhran lead by Dr. APJ Abdul Kalam, during the time of PM Atal Bihari Vajpayee's tenure.",
+      "background": "https://images.metahub.space/background/medium/tt6826438/img",
+      "runtime": "124 min"
+    },
+    {
       "id": "tt4501268",
       "type": "movie",
       "name": "Maharaj",
@@ -1864,6 +1967,23 @@
       ],
       "description": "★ Reddit: 8.4/10 | Mom Fit: 7.7/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 SonyLIV, Vi Movies & TV\n💬 Praised on Reddit for Sai Pallavi's stellar acting and a taut courtroom mystery with a stunning twist. Note: deals with a sensitive, emotionally heavy case.\n\nWhen a schoolteacher's father is arrested for the rape of a 10-year-old girl, the media storm surrounding the case has lawyers reluctant about defending the accused. An inexperienced advocate with a speech disability agrees to take up the case despite the stiff opposition and ridicule from his association. It is now up to them to build their defence and prove that the man accused of committing the crime did not do it.",
       "runtime": "137 min"
+    },
+    {
+      "id": "tt5098128",
+      "type": "movie",
+      "name": "Nannaku Prematho...",
+      "poster": "https://images.justwatch.com/poster/305345910/s718/nannaku-prematho.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "7.5",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.6/10 | Mom Fit: 8.0/10\n🔊 Telugu Audio | 📺 Sun NXT, Vi Movies & TV, ZEE5\n💬 Praised on r/tollywood for its stylish intellect, engaging mind games, and an emotional father-son core that elevates it above typical revenge dramas.\n\nSubramanyam, a businessman, is on his deathbed when he tells his sons about a cunning man who stole most of his wealth. Hearing this, Abhiram, the youngest son, lays out a plan to seek his revenge.",
+      "runtime": "168 min"
     },
     {
       "id": "tt9179430",

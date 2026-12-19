@@ -72,21 +72,20 @@
       "runtime": "180 min"
     },
     {
-      "id": "tt2926068",
+      "id": "tt26690825",
       "type": "movie",
-      "name": "Manam",
-      "poster": "https://images.justwatch.com/poster/339953769/s718/manam.jpg",
+      "name": "Balagam",
+      "poster": "https://images.justwatch.com/poster/320896876/s718/balagam.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2014",
-      "imdbRating": "8.0",
+      "releaseInfo": "2023",
+      "imdbRating": "7.9",
       "genres": [
         "Telugu",
-        "Comedy",
         "Drama",
-        "Fantasy"
+        "Kids & Family"
       ],
-      "description": "★ Reddit: 8.8/10 | Mom Fit: 9.6/10\n🔊 Telugu Audio | 📺 JioHotstar, Sun NXT, ZEE5\n💬 Three generations of the Akkineni family sparkle in this magical, tear-jerking, hilarious Telugu reincarnation family classic.\n\nA married couple die in an accident, leaving behind a son. As he grows up and becomes successful, he comes across reincarnations of his father and mother as youngsters, and vows to bring them back together.",
-      "runtime": "163 min"
+      "description": "★ Reddit: 8.8/10 | Mom Fit: 9.5/10\n🔊 Telugu • Kannada Audio Available | 📺 Prime Video, Sun NXT\n💬 Beloved across Telugu Reddit—a deeply authentic, funny, and tear-jerking Telangana family drama about bonds that heal after a patriarch's passing.\n\nA boisterous, bawdy, meddling village patriarch Komurayya’s death just before the engagement changes the course of  his grandson Saayilu's life and the other family members, rattling some skeletons in the closet, exposing the rifts present within the family, causing bigger sociological calamities in the small village.",
+      "runtime": "131 min"
     }
   ]
 }
