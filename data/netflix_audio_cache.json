@@ -2957,5 +2957,83 @@
       "hi"
     ],
     "checked_at": "2026-12-19"
+  },
+  "81917391": {
+    "orig_lang": "ml",
+    "audios": [
+      "kn"
+    ],
+    "checked_at": "2026-12-23"
+  },
+  "81699651": {
+    "orig_lang": "te",
+    "audios": [
+      "kn"
+    ],
+    "checked_at": "2026-12-23"
+  },
+  "81682028": {
+    "orig_lang": "te",
+    "audios": [
+      "kn"
+    ],
+    "checked_at": "2026-12-23"
+  },
+  "82813816": {
+    "orig_lang": "hi",
+    "audios": [
+      "hi",
+      "ta",
+      "te"
+    ],
+    "checked_at": "2026-12-23"
+  },
+  "81637263": {
+    "orig_lang": null,
+    "audios": [
+      "kn"
+    ],
+    "checked_at": "2026-12-23"
+  },
+  "81582588": {
+    "orig_lang": null,
+    "audios": [
+      "kn"
+    ],
+    "checked_at": "2026-12-23"
+  },
+  "81318112": {
+    "orig_lang": "hi",
+    "audios": [
+      "hi",
+      "ta",
+      "te"
+    ],
+    "checked_at": "2026-12-23"
+  },
+  "70054084": {
+    "orig_lang": "hi",
+    "audios": [
+      "hi"
+    ],
+    "checked_at": "2026-12-23"
+  },
+  "81144150": {
+    "orig_lang": "hi",
+    "audios": [
+      "hi",
+      "kn",
+      "ml",
+      "ta",
+      "te"
+    ],
+    "checked_at": "2026-12-23"
+  },
+  "83345212": {
+    "orig_lang": "te",
+    "audios": [
+      "te"
+    ],
+    "checked_at": "2026-12-23"
   }
 }

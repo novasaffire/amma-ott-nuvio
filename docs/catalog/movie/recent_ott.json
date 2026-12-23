@@ -234,7 +234,7 @@
       "poster": "https://images.justwatch.com/poster/356465901/s718/summer-holidays.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "8.6",
+      "imdbRating": "8.5",
       "genres": [
         "Telugu",
         "Comedy",
@@ -270,7 +270,7 @@
       "poster": "https://images.justwatch.com/poster/359474022/s718/prahaar.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "7.8",
+      "imdbRating": "7.7",
       "genres": [
         "Hindi",
         "Crime",
@@ -320,7 +320,7 @@
       "poster": "https://images.justwatch.com/poster/356424375/s718/udta-teer-2026.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "6.7",
+      "imdbRating": "6.6",
       "genres": [
         "Hindi",
         "Action & Adventure",
@@ -382,6 +382,24 @@
       "runtime": "153 min"
     },
     {
+      "id": "tt28666886",
+      "type": "movie",
+      "name": "Vrushakarma",
+      "poster": "https://images.justwatch.com/poster/330095908/s718/vrushakarma.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "genres": [
+        "Telugu",
+        "Action & Adventure",
+        "Fantasy",
+        "Horror",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.9/10 | Mom Fit: 8.0/10\n🔊 Telugu • Kannada Audio Available | 📺 ZEE5\n💬 Reddit enjoyed this supernatural thriller for its gripping mystery and engaging pacing. Great spooky entertainment that Mom will love without excessive gore.\n\nIn a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
+      "runtime": "174 min"
+    },
+    {
       "id": "tt38267486",
       "type": "movie",
       "name": "Nooru Sami",
@@ -412,6 +430,23 @@
       ],
       "description": "★ Reddit: 7.2/10 | Mom Fit: 8.4/10\n🔊 Hindi Audio | 📺 Netflix\n💬 r/bollywood calls Neetu Kapoor & Kapil Sharma's Netflix comedy a simple, warm family entertainer with genuine household charm.\n\nA grandmother’s mishap with a social media post causes consternation amongst her children and threatens the prospect of her granddaughter’s wedding.",
       "runtime": "150 min"
+    },
+    {
+      "id": "tt39313548",
+      "type": "movie",
+      "name": "Seat Edge",
+      "poster": "https://images.justwatch.com/poster/341571812/s718/seat-edge.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "genres": [
+        "Kannada",
+        "Comedy",
+        "Horror"
+      ],
+      "description": "★ Reddit: 7.4/10 | Mom Fit: 8.2/10\n🔊 Kannada Original | 📺 Prime Video, Ultraplaybox\n💬 A fun horror-comedy about a ghost-hunting livestream that goes hilariously wrong. Great lighthearted spooky entertainment for Mom.\n\nA social media star livestreams paranormal investigations until real supernatural forces turn his comedic ghost hunting channel into a fight for survival.",
+      "background": "https://live.metahub.space/background/medium/tt39313548/img",
+      "runtime": "128 min"
     },
     {
       "id": "tt34545743",
@@ -477,13 +512,13 @@
       "imdbRating": "7.1",
       "genres": [
         "Tamil-Dub",
-        "Comedy",
         "Drama",
         "Kids & Family",
-        "Romance"
+        "Romance",
+        "Sport"
       ],
       "description": "★ Reddit: 7.2/10 | Mom Fit: 8.2/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 Reddit praised this Suriya family drama for big laughs and warm emotion despite a slight second-half lag. Clean, funny, and great for Mom.\n\nA celebrated Olympian shooter travels to America looking for a donor to help his sick child — but unexpected romance complicates his search.",
-      "runtime": "160 min"
+      "runtime": "161 min"
     },
     {
       "id": "tt39300072",
@@ -579,7 +614,7 @@
       "poster": "https://images.justwatch.com/poster/359136330/s718/john-doe.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "7.0",
+      "imdbRating": "6.8",
       "genres": [
         "Tamil-Dub",
         "Action & Adventure",
@@ -597,7 +632,7 @@
       "poster": "https://images.justwatch.com/poster/357758301/s718/chor-nikal-ke-bhaga-2.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "6.5",
+      "imdbRating": "7.8",
       "genres": [
         "Hindi",
         "Action & Adventure",
@@ -785,7 +820,7 @@
       "poster": "https://images.justwatch.com/poster/347823052/s718/habeebi.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "7.5",
+      "imdbRating": "7.4",
       "genres": [
         "Tamil-Dub",
         "Drama",
@@ -837,7 +872,7 @@
       "poster": "https://images.justwatch.com/poster/357201929/s718/ene-repeat.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "7.1",
+      "imdbRating": "6.8",
       "genres": [
         "Telugu",
         "Comedy",
@@ -1223,7 +1258,7 @@
         "Mystery & Thriller"
       ],
       "description": "★ Reddit: 8.4/10 | Mom Fit: 8.6/10\n🔊 Kannada Original | 📺 Prime Video\n💬 r/ChitraLoka hails Rishab Shetty's spellbinding mythological prequel for breathtaking visuals, cultural roots, and towering performance.\n\nWhile exploring Kantara's mystical forest, Bangra's King Vijayendra dies during the Kadamba reign. Rajashekara seals their realm. Prince Kulashekara massacres to reopen it. Berme, seeking wealth, crosses the divide.",
-      "runtime": "165 min"
+      "runtime": "160 min"
     },
     {
       "id": "tt33888205",
@@ -1342,22 +1377,6 @@
       "runtime": "152 min"
     },
     {
-      "id": "tt33245951",
-      "type": "movie",
-      "name": "Interrogation",
-      "poster": "https://images.justwatch.com/poster/320323745/s718/interrogation-2025.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.8",
-      "genres": [
-        "Hindi",
-        "Mystery & Thriller"
-      ],
-      "description": "★ Reddit: 8.4/10 | Mom Fit: 8.4/10\n🔊 Hindi Audio | 📺 ZEE5\n💬 Discussed on r/bollywood (2 threads): positive audience buzz.\n\nRetired judge found dead, police interrogate 4 associates who met him that fateful day. Unimaginable twists unfold in this gripping tale.",
-      "background": "https://live.metahub.space/background/medium/tt33245951/img",
-      "runtime": "122 min"
-    },
-    {
       "id": "tt36616410",
       "type": "movie",
       "name": "Eko",
@@ -1456,6 +1475,22 @@
       ],
       "description": "★ Reddit: 8.5/10 | Mom Fit: 8.0/10\n🔊 Tamil • Kannada Audio Confirmed | 📺 Netflix\n💬 r/kollywood hails Dulquer Salmaan's 1950s Madras film-studio drama as one of 2025's best Tamil films with stunning craft and a killer ending.\n\nSet in the backdrop of a film set, in the 1950’s in post colonial Madras, the film is centred around the professional rivalry between a film-maker trying to make his seminal film and the top reigning actor who the director once introduced. The rivalry spirals around the leading actress, a debutante and as the relationship between the three.",
       "runtime": "150 min"
+    },
+    {
+      "id": "tt36372377",
+      "type": "movie",
+      "name": "Zakir Khan: Delulu Express",
+      "poster": "https://images.justwatch.com/poster/328637349/s718/delulu-express.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.5",
+      "genres": [
+        "Hindi",
+        "Comedy"
+      ],
+      "description": "★ Reddit: 7.8/10 | Mom Fit: 8.5/10\n🔊 Hindi Audio | 📺 Prime Video\n💬 Zakir Khan's signature nostalgic, relatable storytelling makes for a thoroughly entertaining and clean standup special.\n\nZakir Khan is back with his hysterical new special! Go on a wild ride with stories about friendship and love, first jobs and quitting them, eventful train journeys, and the amusing retelling of the longest day of his life.",
+      "background": "https://live.metahub.space/background/medium/tt36372377/img",
+      "runtime": "94 min"
     },
     {
       "id": "tt15097358",
@@ -1915,6 +1950,25 @@
       "description": "★ Reddit: 7.2/10 | Mom Fit: 7.6/10\n🔊 Kannada Original | 📺 Prime Video\n💬 A rooted, sincere Malnad drama about a father's devotion to his family, blending rich nature with emotional depth that Mom will enjoy.\n\nTimma, a Western Ghat local, seeks funds for his son's education and a new home. Disrupting his belief in spirituality, he goes on to find king cobra's eggs (considered divine) for money on behest of outsiders (Snake Research team).",
       "background": "https://live.metahub.space/background/medium/tt24225038/img",
       "runtime": "98 min"
+    },
+    {
+      "id": "tt27056066",
+      "type": "movie",
+      "name": "Sky Force",
+      "poster": "https://images.justwatch.com/poster/329685873/s718/sky-force.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.8",
+      "genres": [
+        "Hindi",
+        "Action & Adventure",
+        "Drama",
+        "History",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.2/10 | Mom Fit: 7.5/10\n🔊 Hindi Audio | 📺 Prime Video\n💬 A gripping war-action drama centered on bravery and sacrifice. Engaging aerial action with strong emotional stakes.\n\nA gripping tale inspired by true events from one of the deadliest air strikes between India and Pakistan. A hero lost, a comrade's quest for truth-an epic tribute to bravery, sacrifice, and unbreakable courage.",
+      "background": "https://images.metahub.space/background/medium/tt27056066/img",
+      "runtime": "125 min"
     },
     {
       "id": "tt35076553",
@@ -2877,6 +2931,23 @@
       ],
       "description": "★ Reddit: 7.7/10 | Mom Fit: 7.8/10\n🔊 Kannada Original | 📺 JioHotstar, MX Player, Netflix\n💬 Sriimurali & Rukmini Vasanth headline this slick, energetic Kannada masked-vigilante action entertainer penned by Prashanth Neel.\n\nDismayed by corruption and violence, a virtuous police officer becomes a masked vigilante to dliver lethal justice to criminals and crooked cops alike.",
       "runtime": "158 min"
+    },
+    {
+      "id": "tt26658272",
+      "type": "movie",
+      "name": "Amar Singh Chamkila",
+      "poster": "https://images.justwatch.com/poster/314358784/s718/amar-singh-chamkila.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.8",
+      "genres": [
+        "Hindi",
+        "Drama",
+        "Music & Musical",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.4/10 | Mom Fit: 7.2/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Reddit praised Diljit Dosanjh's stellar performance and A.R. Rahman's vibrant soundtrack. It is an engaging, soulful musical biopic, though it features rustic double-meaning lyrics and a tragic end.\n\nFollows the life of pop star duo Amar Singh Chamkila and Amarjot Kaur, whose songs that were social commentaries or devotionals became massive hits in the 80's.",
+      "runtime": "145 min"
     },
     {
       "id": "tt31188121",

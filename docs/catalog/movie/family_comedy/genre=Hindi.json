@@ -163,7 +163,7 @@
       "poster": "https://images.justwatch.com/poster/356424375/s718/udta-teer-2026.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "6.7",
+      "imdbRating": "6.6",
       "genres": [
         "Hindi",
         "Action & Adventure",
@@ -588,6 +588,22 @@
       ],
       "description": "★ Reddit: 8.5/10 | Mom Fit: 8.7/10\n🔊 Hindi Audio | 📺 Prime Video\n💬 Kunal Kemmu's directorial debut is a beloved Reddit comedy hit—Divyenndu, Pratik Gandhi & Avinash Tiwary deliver non-stop Goa-trip chaos and laughs.\n\nThe journey of three childhood friends who embark on a trip to Goa that goes completely off-track.",
       "runtime": "143 min"
+    },
+    {
+      "id": "tt36372377",
+      "type": "movie",
+      "name": "Zakir Khan: Delulu Express",
+      "poster": "https://images.justwatch.com/poster/328637349/s718/delulu-express.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.5",
+      "genres": [
+        "Hindi",
+        "Comedy"
+      ],
+      "description": "★ Reddit: 7.8/10 | Mom Fit: 8.5/10\n🔊 Hindi Audio | 📺 Prime Video\n💬 Zakir Khan's signature nostalgic, relatable storytelling makes for a thoroughly entertaining and clean standup special.\n\nZakir Khan is back with his hysterical new special! Go on a wild ride with stories about friendship and love, first jobs and quitting them, eventful train journeys, and the amusing retelling of the longest day of his life.",
+      "background": "https://live.metahub.space/background/medium/tt36372377/img",
+      "runtime": "94 min"
     },
     {
       "id": "tt2283748",
@@ -1136,23 +1152,6 @@
       "description": "★ Reddit: 8.0/10 | Mom Fit: 8.8/10\n🔊 Hindi Audio | 📺 Vi Movies & TV, ZEE5\n💬 Pankaj Tripathi is brilliant as a real-life farmer declared dead on paper fighting hilarious bureaucratic absurdity to prove he's alive.\n\nKaagaz (transl. Paper) is a biographical drama about a farmer, Lal Bihari's 19-year struggle to make himself come alive again when he is declared dead in Government records by interests keen to take over his assets.",
       "background": "https://images.metahub.space/background/medium/tt9569610/img",
       "runtime": "109 min"
-    },
-    {
-      "id": "tt27930683",
-      "type": "movie",
-      "name": "Agni",
-      "poster": "https://images.justwatch.com/poster/322476076/s718/agni.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "7.1",
-      "genres": [
-        "Hindi",
-        "Action & Adventure",
-        "Drama"
-      ],
-      "description": "★ Reddit: 7.6/10 | Mom Fit: 8.2/10\n🔊 Hindi Audio | 📺 Prime Video\n💬 r/bollywood praises Pratik Gandhi & Divyenndu's gripping firefighter mystery-drama on Prime Video—fast-paced with the right dose of heart.\n\nIn a city plagued by a strange rise in fires, fireman Vithal and his policeman brother-in-law Samit reluctantly team up to solve the escalating crisis. Battling personal conflicts, they race against time to crack the case and save Mumbai.",
-      "background": "https://images.metahub.space/background/medium/tt27930683/img",
-      "runtime": "122 min"
     }
   ]
 }

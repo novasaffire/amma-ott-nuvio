@@ -60,7 +60,7 @@
       "poster": "https://images.justwatch.com/poster/359474022/s718/prahaar.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "7.8",
+      "imdbRating": "7.7",
       "genres": [
         "Hindi",
         "Crime",
@@ -110,7 +110,7 @@
       "poster": "https://images.justwatch.com/poster/356424375/s718/udta-teer-2026.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "6.7",
+      "imdbRating": "6.6",
       "genres": [
         "Hindi",
         "Action & Adventure",
@@ -195,7 +195,7 @@
       "poster": "https://images.justwatch.com/poster/357758301/s718/chor-nikal-ke-bhaga-2.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "6.5",
+      "imdbRating": "7.8",
       "genres": [
         "Hindi",
         "Action & Adventure",
@@ -382,22 +382,6 @@
       "runtime": "155 min"
     },
     {
-      "id": "tt33245951",
-      "type": "movie",
-      "name": "Interrogation",
-      "poster": "https://images.justwatch.com/poster/320323745/s718/interrogation-2025.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.8",
-      "genres": [
-        "Hindi",
-        "Mystery & Thriller"
-      ],
-      "description": "★ Reddit: 8.4/10 | Mom Fit: 8.4/10\n🔊 Hindi Audio | 📺 ZEE5\n💬 Discussed on r/bollywood (2 threads): positive audience buzz.\n\nRetired judge found dead, police interrogate 4 associates who met him that fateful day. Unimaginable twists unfold in this gripping tale.",
-      "background": "https://live.metahub.space/background/medium/tt33245951/img",
-      "runtime": "122 min"
-    },
-    {
       "id": "tt3562110",
       "type": "movie",
       "name": "Kesari Chapter 2: The Untold Story of Jallianwala Bagh",
@@ -427,6 +411,22 @@
       ],
       "description": "★ Reddit: 8.1/10 | Mom Fit: 8.4/10\n🔊 Hindi Audio | 📺 Netflix\n💬 r/bollywood hails Yami Gautam's towering performance in this gripping, empowering 1980s women's rights courtroom drama on Netflix.\n\nIn 1980s India, Shazia Bano takes her husband to court after he abandons her and their children, sparking a national battle over faith, women’s rights, and justice.",
       "runtime": "134 min"
+    },
+    {
+      "id": "tt36372377",
+      "type": "movie",
+      "name": "Zakir Khan: Delulu Express",
+      "poster": "https://images.justwatch.com/poster/328637349/s718/delulu-express.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.5",
+      "genres": [
+        "Hindi",
+        "Comedy"
+      ],
+      "description": "★ Reddit: 7.8/10 | Mom Fit: 8.5/10\n🔊 Hindi Audio | 📺 Prime Video\n💬 Zakir Khan's signature nostalgic, relatable storytelling makes for a thoroughly entertaining and clean standup special.\n\nZakir Khan is back with his hysterical new special! Go on a wild ride with stories about friendship and love, first jobs and quitting them, eventful train journeys, and the amusing retelling of the longest day of his life.",
+      "background": "https://live.metahub.space/background/medium/tt36372377/img",
+      "runtime": "94 min"
     },
     {
       "id": "tt26733325",
@@ -529,6 +529,25 @@
       "description": "★ Reddit: 7.4/10 | Mom Fit: 7.6/10\n🔊 Hindi Audio | 📺 Prime Video\n💬 r/bollywood appreciates Farhan Akhtar's crisp, respectful 1962 Rezang La war drama with strong second-half action and moving camaraderie.\n\nValiant Indian soldiers fight against Chinese troops during the 1962 Sino-Indian War, preventing a potential occupation of Ladakh region in the Battle of Rezang La.",
       "background": "https://m.media-amazon.com/images/M/MV5BZGQ5MTM2NjUtZTliZC00ODAyLTg0OGQtNjc3NmZiMTY2N2I0XkEyXkFqcGc@._V1_.jpg",
       "runtime": "137 min"
+    },
+    {
+      "id": "tt27056066",
+      "type": "movie",
+      "name": "Sky Force",
+      "poster": "https://images.justwatch.com/poster/329685873/s718/sky-force.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.8",
+      "genres": [
+        "Hindi",
+        "Action & Adventure",
+        "Drama",
+        "History",
+        "Mystery & Thriller"
+      ],
+      "description": "★ Reddit: 7.2/10 | Mom Fit: 7.5/10\n🔊 Hindi Audio | 📺 Prime Video\n💬 A gripping war-action drama centered on bravery and sacrifice. Engaging aerial action with strong emotional stakes.\n\nA gripping tale inspired by true events from one of the deadliest air strikes between India and Pakistan. A hero lost, a comrade's quest for truth-an epic tribute to bravery, sacrifice, and unbreakable courage.",
+      "background": "https://images.metahub.space/background/medium/tt27056066/img",
+      "runtime": "125 min"
     },
     {
       "id": "tt35076553",
@@ -764,6 +783,23 @@
       ],
       "description": "★ Reddit: 7.6/10 | Mom Fit: 8.0/10\n🔊 Hindi Audio | 📺 Netflix\n💬 R. Madhavan is chillingly brilliant opposite Ajay Devgn & Jyotika in this nail-biting supernatural home-invasion family thriller on Netflix.\n\nKabir and his family's fun weekend retreat takes terrifying turn when an intruder takes over the control of the  body of his teenage daughter, putting her at the mercy of his increasingly sinister orders.",
       "runtime": "132 min"
+    },
+    {
+      "id": "tt26658272",
+      "type": "movie",
+      "name": "Amar Singh Chamkila",
+      "poster": "https://images.justwatch.com/poster/314358784/s718/amar-singh-chamkila.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.8",
+      "genres": [
+        "Hindi",
+        "Drama",
+        "Music & Musical",
+        "Romance"
+      ],
+      "description": "★ Reddit: 8.4/10 | Mom Fit: 7.2/10\n🔊 Hindi Audio | 📺 Netflix\n💬 Reddit praised Diljit Dosanjh's stellar performance and A.R. Rahman's vibrant soundtrack. It is an engaging, soulful musical biopic, though it features rustic double-meaning lyrics and a tragic end.\n\nFollows the life of pop star duo Amar Singh Chamkila and Amarjot Kaur, whose songs that were social commentaries or devotionals became massive hits in the 80's.",
+      "runtime": "145 min"
     },
     {
       "id": "tt4501268",
